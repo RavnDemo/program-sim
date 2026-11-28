@@ -605,8 +605,9 @@
       "report_id": "4247593",
       "filed_at": "2026-11-28T10:19:43.134Z",
       "speed": 1,
-      "next_step": 0,
-      "last_at": "2026-11-28T10:19:43.134Z"
+      "next_step": 1,
+      "last_at": "2026-11-28T18:19:43.134Z",
+      "failures": 0
     }
   },
   "log": [
@@ -3196,6 +3197,12 @@
       "at": "2026-11-28T14:29:44.866Z",
       "id": "BRM-068",
       "action": "team severity → high",
+      "ok": true
+    },
+    {
+      "at": "2026-11-28T19:54:47.651Z",
+      "id": "BRM-069",
+      "action": "team state → needs-more-info",
       "ok": true
     }
   ],
