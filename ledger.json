@@ -613,8 +613,9 @@
       "report_id": "4250127",
       "filed_at": "2026-11-29T09:30:43.675Z",
       "speed": 1,
-      "next_step": 0,
-      "last_at": "2026-11-29T09:30:43.675Z"
+      "next_step": 1,
+      "last_at": "2026-11-29T14:30:43.675Z",
+      "failures": 0
     }
   },
   "log": [
@@ -3218,6 +3219,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4250127 as slopstorm"
+    },
+    {
+      "at": "2026-11-29T14:43:24.175Z",
+      "id": "BRM-070",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 46965700"
     }
   ],
   "last_arrival_at": "2026-11-29T09:30:43.675Z",
