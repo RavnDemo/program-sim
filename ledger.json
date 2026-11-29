@@ -605,8 +605,8 @@
       "report_id": "4247593",
       "filed_at": "2026-11-28T10:19:43.134Z",
       "speed": 1,
-      "next_step": 3,
-      "last_at": "2026-11-29T21:19:43.134Z",
+      "next_step": 4,
+      "last_at": "2026-11-29T21:59:43.134Z",
       "failures": 0
     },
     "BRM-070": {
@@ -3265,6 +3265,12 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 46973782"
+    },
+    {
+      "at": "2026-11-29T22:10:32.141Z",
+      "id": "BRM-069",
+      "action": "team state → triaged",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-11-29T09:30:43.675Z",
