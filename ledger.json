@@ -608,6 +608,13 @@
       "next_step": 1,
       "last_at": "2026-11-28T18:19:43.134Z",
       "failures": 0
+    },
+    "BRM-070": {
+      "report_id": "4250127",
+      "filed_at": "2026-11-29T09:30:43.675Z",
+      "speed": 1,
+      "next_step": 0,
+      "last_at": "2026-11-29T09:30:43.675Z"
     }
   },
   "log": [
@@ -3204,9 +3211,16 @@
       "id": "BRM-069",
       "action": "team state → needs-more-info",
       "ok": true
+    },
+    {
+      "at": "2026-11-29T10:12:06.756Z",
+      "id": "BRM-070",
+      "action": "file",
+      "ok": true,
+      "detail": "#4250127 as slopstorm"
     }
   ],
-  "last_arrival_at": "2026-11-28T10:19:43.134Z",
+  "last_arrival_at": "2026-11-29T09:30:43.675Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
