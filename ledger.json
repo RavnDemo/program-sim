@@ -613,8 +613,8 @@
       "report_id": "4250127",
       "filed_at": "2026-11-29T09:30:43.675Z",
       "speed": 1,
-      "next_step": 1,
-      "last_at": "2026-11-29T14:30:43.675Z",
+      "next_step": 2,
+      "last_at": "2026-11-29T15:30:43.675Z",
       "failures": 0
     }
   },
@@ -3226,6 +3226,12 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 46965700"
+    },
+    {
+      "at": "2026-11-29T15:43:37.529Z",
+      "id": "BRM-070",
+      "action": "team severity → medium",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-11-29T09:30:43.675Z",
