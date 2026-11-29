@@ -8270,6 +8270,44 @@
           "version": "bramble-agent/1"
         }
       }
+    },
+    "5d86bfb1-0013-452a-af7d-39a0969a3501": {
+      "stage": "assess",
+      "stageRunId": "5d86bfb1-0013-452a-af7d-39a0969a3501",
+      "attempt": 1,
+      "reportId": "821cffe2-9547-4456-ad4c-5b1a0213b505",
+      "externalRef": "4250127",
+      "at": "2026-11-29T10:42:32.132Z",
+      "code": "accepted",
+      "route": {
+        "value": {
+          "track": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "action": "escalate",
+          "reasons": {
+            "value": [
+              "escalate"
+            ]
+          }
+        }
+      },
+      "out": {
+        "proposed": {
+          "value": "duplicate"
+        },
+        "severity": {
+          "value": "medium"
+        },
+        "ranBy": {
+          "tool": "bramble-agent",
+          "version": "1"
+        },
+        "card": {
+          "value": "https://hackerone.com/reports/4250127"
+        }
+      }
     }
   }
 }
