@@ -623,8 +623,9 @@
       "report_id": "4253490",
       "filed_at": "2026-11-30T08:37:47.960Z",
       "speed": 1,
-      "next_step": 0,
-      "last_at": "2026-11-30T08:37:47.960Z"
+      "next_step": 1,
+      "last_at": "2026-11-30T15:37:47.960Z",
+      "failures": 0
     }
   },
   "log": [
@@ -3299,6 +3300,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4253490 as quillfeather"
+    },
+    {
+      "at": "2026-11-30T15:43:28.224Z",
+      "id": "BRM-071",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47003219"
     }
   ],
   "last_arrival_at": "2026-11-30T08:37:47.960Z",
