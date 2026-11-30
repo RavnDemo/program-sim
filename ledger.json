@@ -618,6 +618,13 @@
       "last_at": "2026-11-29T16:00:43.675Z",
       "failures": 0,
       "done": true
+    },
+    "BRM-071": {
+      "report_id": "4253490",
+      "filed_at": "2026-11-30T08:37:47.960Z",
+      "speed": 1,
+      "next_step": 0,
+      "last_at": "2026-11-30T08:37:47.960Z"
     }
   },
   "log": [
@@ -3285,9 +3292,16 @@
       "action": "team bounty $3000",
       "ok": true,
       "detail": "skipped: bounties disabled in config/cadence.yml ($3000)"
+    },
+    {
+      "at": "2026-11-30T08:51:06.832Z",
+      "id": "BRM-071",
+      "action": "file",
+      "ok": true,
+      "detail": "#4253490 as quillfeather"
     }
   ],
-  "last_arrival_at": "2026-11-29T09:30:43.675Z",
+  "last_arrival_at": "2026-11-30T08:37:47.960Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
