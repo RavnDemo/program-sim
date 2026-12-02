@@ -574,9 +574,10 @@
       "report_id": "4235426",
       "filed_at": "2026-11-24T13:12:11.723Z",
       "speed": 1,
-      "next_step": 4,
-      "last_at": "2026-11-30T18:12:11.723Z",
-      "failures": 0
+      "next_step": 5,
+      "last_at": "2026-12-01T18:12:11.723Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-066": {
       "report_id": "4238360",
@@ -633,8 +634,10 @@
       "report_id": "4257550",
       "filed_at": "2026-12-01T07:40:55.989Z",
       "speed": 1,
-      "next_step": 0,
-      "last_at": "2026-12-01T07:40:55.989Z"
+      "next_step": 3,
+      "last_at": "2026-12-01T15:00:55.989Z",
+      "failures": 0,
+      "done": true
     }
   },
   "log": [
@@ -3348,6 +3351,32 @@
       "action": "file",
       "ok": true,
       "detail": "#4257550 as nightjar"
+    },
+    {
+      "at": "2026-12-02T05:41:25.071Z",
+      "id": "BRM-072",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47071964"
+    },
+    {
+      "at": "2026-12-02T05:41:25.071Z",
+      "id": "BRM-072",
+      "action": "team severity → medium",
+      "ok": true
+    },
+    {
+      "at": "2026-12-02T05:41:25.071Z",
+      "id": "BRM-072",
+      "action": "team state → duplicate",
+      "ok": true
+    },
+    {
+      "at": "2026-12-02T05:41:25.071Z",
+      "id": "BRM-065",
+      "action": "team bounty $500",
+      "ok": true,
+      "detail": "skipped: bounties disabled in config/cadence.yml ($500)"
     }
   ],
   "last_arrival_at": "2026-12-01T07:40:55.989Z",
