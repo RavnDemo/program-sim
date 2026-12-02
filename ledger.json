@@ -638,6 +638,13 @@
       "last_at": "2026-12-01T15:00:55.989Z",
       "failures": 0,
       "done": true
+    },
+    "BRM-073": {
+      "report_id": "4260913",
+      "filed_at": "2026-12-02T06:40:07.763Z",
+      "speed": 1,
+      "next_step": 0,
+      "last_at": "2026-12-02T06:40:07.763Z"
     }
   },
   "log": [
@@ -3377,9 +3384,16 @@
       "action": "team bounty $500",
       "ok": true,
       "detail": "skipped: bounties disabled in config/cadence.yml ($500)"
+    },
+    {
+      "at": "2026-12-02T06:41:46.756Z",
+      "id": "BRM-073",
+      "action": "file",
+      "ok": true,
+      "detail": "#4260913 as slopstorm"
     }
   ],
-  "last_arrival_at": "2026-12-01T07:40:55.989Z",
+  "last_arrival_at": "2026-12-02T06:40:07.763Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
