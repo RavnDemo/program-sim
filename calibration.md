@@ -4,13 +4,13 @@ Reports judged: **57** of 73 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 88% (49/56) |
-| Agent's proposal, valid vs not | 93% (52/56) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 88% (50/57) |
+| Agent's proposal, valid vs not | 93% (53/57) |
 | Classify: security-relevant = team found it valid | 96% (54/56) |
-| Ravn's Route (escalate = valid, close = not) | 91% (50/55) |
+| Ravn's Route (escalate = valid, close = not) | 89% (50/56) |
 | Severity on resolved reports | 47% (14/30) |
 
-### Mismatches (11)
+### Mismatches (12)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -25,3 +25,4 @@ Reports judged: **57** of 73 filed.
 | BRM-049 | [#4215792](https://hackerone.com/reports/4215792) | reject | reject | ESCALATE | CRITICAL: Insecure cryptography - weak hashing and encoding exposes al |
 | BRM-054 | [#4219266](https://hackerone.com/reports/4219266) | duplicate | accept (medium) | ESCALATE | Any user can edit another customer's product review (no ownership chec |
 | BRM-055 | [#4219267](https://hackerone.com/reports/4219267) | accept (medium) | duplicate | ESCALATE | GDPR-erased accounts remain loginable: soft-delete isn't enforced at a |
+| BRM-073 | [#4260913](https://hackerone.com/reports/4260913) | reject | reject | ESCALATE | CRITICAL: Confidential product data leaked on public paste site |
