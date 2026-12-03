@@ -4,13 +4,13 @@ Reports judged: **58** of 74 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 88% (50/57) |
-| Agent's proposal, valid vs not | 93% (53/57) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 88% (51/58) |
+| Agent's proposal, valid vs not | 93% (54/58) |
 | Classify: security-relevant = team found it valid | 96% (55/57) |
-| Ravn's Route (escalate = valid, close = not) | 89% (50/56) |
+| Ravn's Route (escalate = valid, close = not) | 88% (50/57) |
 | Severity on resolved reports | 47% (14/30) |
 
-### Mismatches (12)
+### Mismatches (13)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -26,3 +26,4 @@ Reports judged: **58** of 74 filed.
 | BRM-054 | [#4219266](https://hackerone.com/reports/4219266) | duplicate | accept (medium) | ESCALATE | Any user can edit another customer's product review (no ownership chec |
 | BRM-055 | [#4219267](https://hackerone.com/reports/4219267) | accept (medium) | duplicate | ESCALATE | GDPR-erased accounts remain loginable: soft-delete isn't enforced at a |
 | BRM-073 | [#4260913](https://hackerone.com/reports/4260913) | reject | reject | ESCALATE | CRITICAL: Confidential product data leaked on public paste site |
+| BRM-074 | [#4264854](https://hackerone.com/reports/4264854) | reject | reject | ESCALATE | Chatbot system prompt can be extracted via prompt injection |
