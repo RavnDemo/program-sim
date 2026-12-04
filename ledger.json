@@ -661,8 +661,10 @@
       "report_id": "4268689",
       "filed_at": "2026-12-04T05:29:42.634Z",
       "speed": 1,
-      "next_step": 0,
-      "last_at": "2026-12-04T05:29:42.634Z"
+      "next_step": 2,
+      "last_at": "2026-12-04T13:09:42.634Z",
+      "failures": 0,
+      "done": true
     }
   },
   "log": [
@@ -3447,6 +3449,19 @@
     {
       "at": "2026-12-04T06:49:53.209Z",
       "id": "BRM-074",
+      "action": "team state → informative",
+      "ok": true
+    },
+    {
+      "at": "2026-12-04T16:53:53.494Z",
+      "id": "BRM-075",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47181977"
+    },
+    {
+      "at": "2026-12-04T16:53:53.494Z",
+      "id": "BRM-075",
       "action": "team state → informative",
       "ok": true
     }
