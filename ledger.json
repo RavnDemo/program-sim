@@ -592,8 +592,8 @@
       "report_id": "4241146",
       "filed_at": "2026-11-26T11:38:04.917Z",
       "speed": 1,
-      "next_step": 3,
-      "last_at": "2026-11-27T13:58:04.917Z",
+      "next_step": 4,
+      "last_at": "2026-12-05T13:58:04.917Z",
       "failures": 0
     },
     "BRM-068": {
@@ -3478,6 +3478,12 @@
       "action": "file",
       "ok": true,
       "detail": "#4271907 as quillfeather"
+    },
+    {
+      "at": "2026-12-05T14:03:18.230Z",
+      "id": "BRM-067",
+      "action": "team state → resolved",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-05T04:48:35.686Z",
