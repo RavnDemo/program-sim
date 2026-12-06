@@ -1,6 +1,6 @@
 ## Calibration — Ravn with bramble-agent vs the team
 
-Reports judged: **60** of 76 filed.
+Reports judged: **60** of 77 filed.
 
 | measure | match |
 | --- | --- |
