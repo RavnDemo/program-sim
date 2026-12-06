@@ -670,8 +670,8 @@
       "report_id": "4271907",
       "filed_at": "2026-12-05T04:48:35.686Z",
       "speed": 1,
-      "next_step": 1,
-      "last_at": "2026-12-06T04:48:35.686Z",
+      "next_step": 2,
+      "last_at": "2026-12-06T05:13:35.686Z",
       "failures": 0
     },
     "BRM-077": {
@@ -3504,6 +3504,12 @@
       "at": "2026-12-06T04:55:20.499Z",
       "id": "BRM-076",
       "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-06T05:25:30.005Z",
+      "id": "BRM-076",
+      "action": "team severity → low",
       "ok": true
     }
   ],
