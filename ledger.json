@@ -670,8 +670,9 @@
       "report_id": "4271907",
       "filed_at": "2026-12-05T04:48:35.686Z",
       "speed": 1,
-      "next_step": 0,
-      "last_at": "2026-12-05T04:48:35.686Z"
+      "next_step": 1,
+      "last_at": "2026-12-06T04:48:35.686Z",
+      "failures": 0
     },
     "BRM-077": {
       "report_id": "4274396",
@@ -3498,6 +3499,12 @@
       "action": "file",
       "ok": true,
       "detail": "#4274396 as slopstorm"
+    },
+    {
+      "at": "2026-12-06T04:55:20.499Z",
+      "id": "BRM-076",
+      "action": "team state → triaged",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-06T04:03:32.482Z",
