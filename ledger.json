@@ -678,8 +678,10 @@
       "report_id": "4274396",
       "filed_at": "2026-12-06T04:03:32.482Z",
       "speed": 1,
-      "next_step": 0,
-      "last_at": "2026-12-06T04:03:32.482Z"
+      "next_step": 1,
+      "last_at": "2026-12-06T06:03:32.482Z",
+      "failures": 0,
+      "done": true
     }
   },
   "log": [
@@ -3510,6 +3512,12 @@
       "at": "2026-12-06T05:25:30.005Z",
       "id": "BRM-076",
       "action": "team severity → low",
+      "ok": true
+    },
+    {
+      "at": "2026-12-06T06:10:41.629Z",
+      "id": "BRM-077",
+      "action": "team state → spam",
       "ok": true
     }
   ],
