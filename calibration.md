@@ -4,13 +4,13 @@ Reports judged: **61** of 77 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 88% (53/60) |
-| Agent's proposal, valid vs not | 93% (56/60) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 89% (54/61) |
+| Agent's proposal, valid vs not | 93% (57/61) |
 | Classify: security-relevant = team found it valid | 97% (58/60) |
-| Ravn's Route (escalate = valid, close = not) | 88% (52/59) |
+| Ravn's Route (escalate = valid, close = not) | 87% (52/60) |
 | Severity on resolved reports | 48% (15/31) |
 
-### Mismatches (13)
+### Mismatches (14)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -27,3 +27,4 @@ Reports judged: **61** of 77 filed.
 | BRM-055 | [#4219267](https://hackerone.com/reports/4219267) | accept (medium) | duplicate | ESCALATE | GDPR-erased accounts remain loginable: soft-delete isn't enforced at a |
 | BRM-073 | [#4260913](https://hackerone.com/reports/4260913) | reject | reject | ESCALATE | CRITICAL: Confidential product data leaked on public paste site |
 | BRM-074 | [#4264854](https://hackerone.com/reports/4264854) | reject | reject | ESCALATE | Chatbot system prompt can be extracted via prompt injection |
+| BRM-077 | [#4274396](https://hackerone.com/reports/4274396) | reject | reject | ESCALATE | Double your crypto with the BrambleCoin presale - guaranteed 10x retur |
