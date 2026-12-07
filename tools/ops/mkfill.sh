@@ -3,6 +3,7 @@
 set -e
 who=$1
 export OP_SERVICE_ACCOUNT_TOKEN="$(security find-generic-password -a "$USER" -s op-ravn-demo -w)"
+mkdir -p "$(cd "$(dirname "$0")" && pwd)/.secrets"
 pw="$(op read "op://RavnDemo/H1 ravndemo_$who/password")"
 python3 - "$who" "$pw" > "$(cd "$(dirname "$0")" && pwd)/.secrets/fill-$who.js <<'PY'
 import json,sys
