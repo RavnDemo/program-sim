@@ -1,11 +1,11 @@
 #!/bin/bash
-# usage: mkfill.sh <who>  → "$(cd "$(dirname "$0")" && pwd)/.secrets/fill-<who>.js that fills H1 sign-up/sign-in password fields without the password passing through the agent
+# usage: mkfill.sh <who>  → tools/ops/.secrets/fill-<who>.js, which fills H1 sign-up/sign-in password fields without the password passing through the agent
 set -e
 who=$1
 export OP_SERVICE_ACCOUNT_TOKEN="$(security find-generic-password -a "$USER" -s op-ravn-demo -w)"
-mkdir -p "$(cd "$(dirname "$0")" && pwd)/.secrets"
+OUT="$(cd "$(dirname "$0")" && pwd)/.secrets"; mkdir -p "$OUT"
 pw="$(op read "op://RavnDemo/H1 ravndemo_$who/password")"
-python3 - "$who" "$pw" > "$(cd "$(dirname "$0")" && pwd)/.secrets/fill-$who.js <<'PY'
+python3 - "$who" "$pw" > "$OUT/fill-$who.js" <<'PY'
 import json,sys
 who,pw=sys.argv[1],sys.argv[2]
 print("""() => {
@@ -16,5 +16,5 @@ print("""() => {
   return { filled: fields.length };
 }""" % json.dumps(pw))
 PY
-chmod 600 "$(cd "$(dirname "$0")" && pwd)/.secrets/fill-$who.js
-echo ""$(cd "$(dirname "$0")" && pwd)/.secrets/fill-$who.js"
+chmod 600 "$OUT/fill-$who.js"
+echo "$OUT/fill-$who.js"
