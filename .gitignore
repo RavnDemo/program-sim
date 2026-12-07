@@ -1,3 +1,4 @@
 node_modules/
 .ledger/
 *.log
+tools/ops/.secrets/
