@@ -683,6 +683,13 @@
       "last_at": "2026-12-06T06:03:32.482Z",
       "failures": 0,
       "done": true
+    },
+    "BRM-078": {
+      "report_id": "4277014",
+      "filed_at": "2026-12-07T03:46:03.068Z",
+      "speed": 1,
+      "next_step": 0,
+      "last_at": "2026-12-07T03:46:03.068Z"
     }
   },
   "log": [
@@ -3533,9 +3540,16 @@
       "id": "BRM-069",
       "action": "team state → resolved",
       "ok": true
+    },
+    {
+      "at": "2026-12-07T03:49:41.315Z",
+      "id": "BRM-078",
+      "action": "file",
+      "ok": true,
+      "detail": "#4277014 as quillfeather"
     }
   ],
-  "last_arrival_at": "2026-12-06T04:03:32.482Z",
+  "last_arrival_at": "2026-12-07T03:46:03.068Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
