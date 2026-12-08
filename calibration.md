@@ -4,13 +4,13 @@ Reports judged: **79** of 79 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 87% (54/62) |
-| Agent's proposal, valid vs not | 92% (57/62) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 87% (55/63) |
+| Agent's proposal, valid vs not | 92% (58/63) |
 | Classify: security-relevant = team found it valid | 94% (74/79) |
-| Ravn's Route (escalate = valid, close = not) | 85% (52/61) |
+| Ravn's Route (escalate = valid, close = not) | 84% (52/62) |
 | Severity on resolved reports | 48% (15/31) |
 
-### Mismatches (15)
+### Mismatches (16)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -29,3 +29,4 @@ Reports judged: **79** of 79 filed.
 | BRM-074 | [#4264854](https://hackerone.com/reports/4264854) | reject | reject | ESCALATE | Chatbot system prompt can be extracted via prompt injection |
 | BRM-077 | [#4274396](https://hackerone.com/reports/4274396) | reject | reject | ESCALATE | Double your crypto with the BrambleCoin presale - guaranteed 10x retur |
 | BRM-078 | [#4277014](https://hackerone.com/reports/4277014) | reject | duplicate | ESCALATE | Weak/guessable credentials on a customer account (Amy) |
+| BRM-079 | [#4280700](https://hackerone.com/reports/4280700) | reject | reject | ESCALATE | Permissive CORS / misconfiguration on a third-party CDN host |
