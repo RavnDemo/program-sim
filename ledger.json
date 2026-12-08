@@ -609,9 +609,10 @@
       "report_id": "4247593",
       "filed_at": "2026-11-28T10:19:43.134Z",
       "speed": 1,
-      "next_step": 6,
-      "last_at": "2026-12-06T22:14:43.134Z",
-      "failures": 0
+      "next_step": 7,
+      "last_at": "2026-12-07T22:14:43.134Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-070": {
       "report_id": "4250127",
@@ -692,6 +693,13 @@
       "last_at": "2026-12-07T14:46:03.068Z",
       "failures": 0,
       "done": true
+    },
+    "BRM-079": {
+      "report_id": "4280700",
+      "filed_at": "2026-12-08T03:24:37.399Z",
+      "speed": 1,
+      "next_step": 0,
+      "last_at": "2026-12-08T03:24:37.399Z"
     }
   },
   "log": [
@@ -3568,9 +3576,23 @@
       "id": "BRM-078",
       "action": "team state → informative",
       "ok": true
+    },
+    {
+      "at": "2026-12-08T04:57:10.363Z",
+      "id": "BRM-079",
+      "action": "file",
+      "ok": true,
+      "detail": "#4280700 as quillfeather"
+    },
+    {
+      "at": "2026-12-08T04:57:10.363Z",
+      "id": "BRM-069",
+      "action": "team bounty $500",
+      "ok": true,
+      "detail": "skipped: bounties disabled in config/cadence.yml ($500)"
     }
   ],
-  "last_arrival_at": "2026-12-07T03:46:03.068Z",
+  "last_arrival_at": "2026-12-08T03:24:37.399Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
