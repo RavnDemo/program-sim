@@ -21,6 +21,8 @@ export interface LedgerEntry {
   filed_at: string
   /** Timelines of reports filed during backfill run faster; fixed at filing. */
   speed: number
+  /** Per-scenario delay multiplier, fixed at filing (`lagFor`). Absent on entries filed before it existed = 1. */
+  lag?: number
   /** Index of the next timeline step to run. */
   next_step: number
   /** When the previous step (or the filing) happened — the next step's `after` counts from here. */

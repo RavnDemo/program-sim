@@ -11,7 +11,7 @@ export interface Persona { h1_username: string; email: string }
 export interface Personas { hackers: Record<string, Persona>; team: Record<string, Persona> }
 export interface Cadence {
   arrivals: { enabled: boolean; per_week: number; jitter: number; max_per_tick: number }
-  steps: { enabled: boolean; speed: number; max_per_tick: number }
+  steps: { enabled: boolean; speed: number; max_per_tick: number; lag?: boolean }
   backfill: { count: number; speed: number; gap: string; max_per_tick?: number }
   bounties?: { enabled: boolean }
 }

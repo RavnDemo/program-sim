@@ -4,7 +4,7 @@ import type { Config } from '../src/config.ts'
 import type { Corpus, IndexRow, Scenario } from '../src/corpus.ts'
 import { validate } from '../src/corpus.ts'
 import { emptyLedger } from '../src/ledger.ts'
-import { tick, arrivalGap, PARK_AFTER } from '../src/engine.ts'
+import { tick, arrivalGap, lagFor, stepDue, PARK_AFTER } from '../src/engine.ts'
 import type { H1 } from '../src/h1.ts'
 import { parseDuration, unit } from '../src/util.ts'
 
@@ -13,7 +13,7 @@ const cfg: Config = {
   root: '.',
   program: { program: { handle: 'p', name: 'P', base_url: 'https://b.example', source_url: 'https://g/x' }, assets: { web: 'https://b.example' }, team: { api_identifier: 't' } },
   personas: { hackers: { a: { h1_username: 'a', email: 'a@x' } }, team: {} },
-  cadence: { arrivals: { enabled: true, per_week: 7, jitter: 0, max_per_tick: 1 }, steps: { enabled: true, speed: 1, max_per_tick: 50 }, backfill: { count: 2, speed: 0.5, gap: '1h' }, bounties: { enabled: true } },
+  cadence: { arrivals: { enabled: true, per_week: 7, jitter: 0, max_per_tick: 1 }, steps: { enabled: true, speed: 1, max_per_tick: 50, lag: false }, backfill: { count: 2, speed: 0.5, gap: '1h' }, bounties: { enabled: true } },
 }
 
 function corpus(): Corpus {
@@ -134,4 +134,31 @@ test('bounties are skipped, not sent, when disabled', async () => {
   assert.ok(!calls.some((x) => x.startsWith('bounty')))
   assert.ok(l.scenarios['T-001'].done)
   assert.ok(l.log.some((x) => x.detail?.startsWith('skipped: bounties disabled')))
+})
+
+test('lag: deterministic per id, the documented mix, and only on entries that carry it', () => {
+  assert.equal(lagFor('BRM-200'), lagFor('BRM-200'))
+  const ids = Array.from({ length: 4000 }, (_, i) => `BRM-${i}`)
+  const share = (v: number) => ids.filter((id) => lagFor(id) === v).length / ids.length
+  assert.ok(Math.abs(share(0.3) - 0.3) < 0.03, `×0.3 share ${share(0.3)}`)
+  assert.ok(Math.abs(share(1) - 0.45) < 0.03, `×1 share ${share(1)}`)
+  assert.ok(Math.abs(share(3) - 0.2) < 0.03, `×3 share ${share(3)}`)
+  assert.ok(Math.abs(share(10) - 0.05) < 0.02, `×10 share ${share(10)}`)
+  const step = { after: '2h', by: 'team', do: 'comment', message: 'x' } as const
+  const base = { filed_at: '2026-11-10T00:00:00Z', speed: 1, next_step: 0, last_at: '2026-11-10T00:00:00Z' }
+  const t0 = Date.parse(base.last_at)
+  assert.equal(stepDue(cfg, base, step) - t0, 2 * H, 'an entry filed before lag existed keeps its timing')
+  assert.equal(stepDue(cfg, { ...base, lag: 3 }, step) - t0, 6 * H)
+})
+
+test('a filed scenario carries its lag', async () => {
+  const c = corpus()
+  const l = emptyLedger('p')
+  const { h1 } = recorder()
+  const on = { ...cfg, cadence: { ...cfg.cadence, steps: { ...cfg.cadence.steps, lag: true } } }
+  await tick(Date.parse('2026-11-10T00:00:00Z'), c, on, l, h1, { dryRun: true })
+  assert.equal(l.scenarios['T-001'].lag, lagFor('T-001'))
+  const off = emptyLedger('p')
+  await tick(Date.parse('2026-11-10T00:00:00Z'), c, cfg, off, h1, { dryRun: true })
+  assert.equal(off.scenarios['T-001'].lag, 1)
 })

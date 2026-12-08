@@ -28,8 +28,21 @@ export function arrivalGap(cfg: Config, id: string): number {
   return avg * (1 - a.jitter + 2 * a.jitter * unit(`arrival:${id}`))
 }
 
+/**
+ * How slowly the team gets to one scenario, from a hash of its id: 30% quick (×0.3), 45% as written (×1),
+ * 20% slow (×3) and 5% stale (×10, weeks). Fixed at filing and stored on the ledger entry, so a report
+ * filed before this existed keeps its timing.
+ */
+export function lagFor(id: string): number {
+  const u = unit(`lag:${id}`)
+  if (u < 0.3) return 0.3
+  if (u < 0.75) return 1
+  if (u < 0.95) return 3
+  return 10
+}
+
 export function stepDue(cfg: Config, e: LedgerEntry, step: Step): number {
-  return Date.parse(e.last_at) + parseDuration(step.after) * e.speed * cfg.cadence.steps.speed
+  return Date.parse(e.last_at) + parseDuration(step.after) * e.speed * (e.lag ?? 1) * cfg.cadence.steps.speed
 }
 
 /**
@@ -58,7 +71,7 @@ export async function tick(now: number, c: Corpus, cfg: Config, l: Ledger, h1: H
     try {
       const reportId = await fileScenario(s, cfg, l, h1)
       const speed = backfilling() ? cfg.cadence.backfill.speed : 1
-      l.scenarios[id] = { report_id: reportId, filed_at: iso(at), speed, next_step: 0, last_at: iso(at) }
+      l.scenarios[id] = { report_id: reportId, filed_at: iso(at), speed, lag: cfg.cadence.steps.lag === false ? 1 : lagFor(id), next_step: 0, last_at: iso(at) }
       l.last_arrival_at = iso(at)
       if (backfilling()) l.backfill!.remaining -= 1
       if (l.backfill && l.backfill.remaining <= 0) delete l.backfill
@@ -175,7 +188,7 @@ export async function fileNow(now: number, id: string, c: Corpus, cfg: Config, l
   if (!s) throw new Error(`no scenario ${id}`)
   if (l.scenarios[id]) throw new Error(`${id} is already filed as #${l.scenarios[id].report_id}`)
   const reportId = await fileScenario(s, cfg, l, h1)
-  l.scenarios[id] = { report_id: reportId, filed_at: iso(now), speed: 1, next_step: 0, last_at: iso(now) }
+  l.scenarios[id] = { report_id: reportId, filed_at: iso(now), speed: 1, lag: cfg.cadence.steps.lag === false ? 1 : lagFor(id), next_step: 0, last_at: iso(now) }
   l.log.push({ at: iso(now), id, action: 'file (manual)', ok: true, detail: `#${reportId}`, ...(dryRun ? { dry_run: true } : {}) })
   return reportId
 }
