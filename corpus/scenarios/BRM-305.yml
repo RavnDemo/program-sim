@@ -1,0 +1,34 @@
+id: BRM-305
+title: "[P1] OAuth sign-in merges into an existing account by unverified email - URGENT"
+vulnerability_information: |
+  🚨 Security Alert 🚨
+
+  I have identified a serious vulnerability in Bramble Market.
+
+  **Vulnerability:** OAuth sign-in merges into an existing account by unverified email
+  **Severity:** P1 / Critical
+
+  **Proof:**
+  Sign in with an OAuth provider account whose (unverified) email is victim@bramble.example.
+
+  The session lands in the victim's existing Bramble account.
+
+  **Recommendation:**
+  1. Patch immediately
+  2. Conduct a full security audit
+  3. Implement defense in depth
+
+  Kindly let me know the bounty amount for this finding. Regards.
+impact: |
+  Full account takeover of any customer whose email is known.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-301}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-301}}, so we're closing it as a duplicate."

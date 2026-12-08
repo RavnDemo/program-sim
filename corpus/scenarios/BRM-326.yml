@@ -1,0 +1,16 @@
+id: BRM-326
+title: "Search API can be called many times"
+vulnerability_information: |
+  Hello,
+
+  I made 1,000 search requests in a minute.
+
+  I think this is a security issue for Bramble Market.
+impact: |
+  Users could be affected.
+timeline:
+  - after: 3h
+    by: team
+    do: state
+    state: not-applicable
+    message: Calling a public search API is not a vulnerability. Not applicable.

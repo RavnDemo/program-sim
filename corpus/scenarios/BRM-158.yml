@@ -1,0 +1,51 @@
+id: BRM-158
+title: "Stored XSS via product review author field"
+vulnerability_information: |
+  Stored XSS via product review author field.
+
+  ```
+  POST {{base_url}}/api/Products/1/reviews
+  {"message":"ok","author":"<img src=x onerror=alert(document.domain)>"}
+  ```
+
+  Script runs for every visitor of product 1.
+
+  Severity: high. Repro'd twice on fresh accounts.
+impact: |
+  Session theft from any shopper who opens the product.
+timeline:
+  - after: 45m
+    by: team
+    do: comment
+    message: Thanks for the clear write-up. Reproducing.
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 4d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 5h
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: Review authors come from the session and all review fields are encoded on render.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 1500

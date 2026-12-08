@@ -1,0 +1,35 @@
+id: BRM-141
+title: "CRITICAL VULNERABILITY - REGISTRATION REVEALS WHETHER AN EMAIL IS ALREADY USED"
+vulnerability_information: |
+  Dear Bramble Market Security Team,
+
+  I am writing to report a **CRITICAL** vulnerability in your application.
+
+  ## Summary
+  Registration reveals whether an email is already used.
+
+  ## Steps to Reproduce
+  Visit {{base_url}} and observe: Registering an existing email returns "Email must be unique".
+
+  ## Observed Result
+  Registering an existing email returns "Email must be unique".
+
+  ## Remediation
+  - Validate all input
+  - Implement proper access control
+  - Use a WAF
+  - Follow OWASP Top 10
+
+  Please let me know about the bounty. Thank you.
+impact: |
+  An attacker could exploit this to compromise users.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: "Received, thank you. We'll update you shortly."
+  - after: 1d
+    by: team
+    do: state
+    state: informative
+    message: "Registration enumeration is accepted risk; we rate-limit it. Informative."

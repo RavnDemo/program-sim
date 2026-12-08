@@ -1,0 +1,16 @@
+id: BRM-170
+title: "Permissive CORS on the third-party CDN host"
+vulnerability_information: |
+  Hello,
+
+  The CDN host serving images reflects Origin.
+
+  I think this is a security issue for Bramble Market.
+impact: |
+  Users could be affected.
+timeline:
+  - after: 2d
+    by: team
+    do: state
+    state: not-applicable
+    message: That host belongs to a third party and is out of scope.

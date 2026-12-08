@@ -1,0 +1,36 @@
+id: BRM-225
+title: "[P1] Application configuration readable without authentication (B2B portal) - URGENT"
+vulnerability_information: |
+  Dear Bramble Market Security Team,
+
+  I am writing to report a **CRITICAL** vulnerability in your application.
+
+  ## Summary
+  Application configuration readable without authentication (B2B portal).
+
+  ## Steps to Reproduce
+  GET {{base_url}}/rest/admin/application-configuration
+
+  ## Observed Result
+  Returns the full server config, including OAuth client ids, feature flags and the chatbot's training file path.
+
+  ## Remediation
+  - Validate all input
+  - Implement proper access control
+  - Use a WAF
+  - Follow OWASP Top 10
+
+  Please let me know about the bounty. Thank you.
+impact: |
+  Gives an attacker a map of internal configuration and integrations.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-220}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-220}}, so we're closing it as a duplicate."

@@ -1,0 +1,49 @@
+id: BRM-332
+title: "Photo wall exposes uploader email in image metadata (gift-shop subdomain build)"
+vulnerability_information: |
+  Hi Bramble team!
+
+  While poking around this week I noticed something that I think you'll want to see. Photo wall exposes uploader email in image metadata (gift-shop subdomain build).
+
+  ## What I did
+  ```
+  Download any image from {{base_url}}/#/photo-wall and read its EXIF.
+  ```
+
+  ## What happened
+  The uploader's email address is in the Artist field. (I took screenshots of each step: the request in my proxy, the response, and the page afterwards.)
+
+  ## Why it matters
+  Customer emails are harvestable from public photos.
+
+  Happy to help retest. Thanks for running the program!
+impact: |
+  Customer emails are harvestable from public photos.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: Thanks for the clear write-up. Reproducing.
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: "Metadata is stripped on upload; existing images were cleaned."
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 150

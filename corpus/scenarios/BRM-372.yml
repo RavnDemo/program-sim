@@ -1,0 +1,36 @@
+id: BRM-372
+title: "CRITICAL VULNERABILITY - CI WORKFLOW PRINTS A DEPLOY TOKEN IN PUBLIC BUILD LOGS (MOBILE API)"
+vulnerability_information: |
+  Dear Bramble Market Security Team,
+
+  I am writing to report a **CRITICAL** vulnerability in your application.
+
+  ## Summary
+  CI workflow prints a deploy token in public build logs (mobile API).
+
+  ## Steps to Reproduce
+  Open the public CI log for any recent build of {{source_url}}; step "deploy" echoes `DEPLOY_TOKEN`.
+
+  ## Observed Result
+  The token is visible in plain text.
+
+  ## Remediation
+  - Validate all input
+  - Implement proper access control
+  - Use a WAF
+  - Follow OWASP Top 10
+
+  Please let me know about the bounty. Thank you.
+impact: |
+  Anyone could deploy to Bramble's storefront.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-361}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-361}}, so we're closing it as a duplicate."

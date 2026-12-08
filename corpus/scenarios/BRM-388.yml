@@ -1,0 +1,50 @@
+id: BRM-388
+title: "Single-use coupon can be redeemed many times with parallel requests (mobile API)"
+vulnerability_information: |
+  ## TL;DR
+  Single-use coupon can be redeemed many times with parallel requests (mobile API).
+
+  ## Request
+  ```
+  20 parallel requests:
+  PUT {{base_url}}/rest/basket/6/coupon/WMNSDY2026
+  ```
+
+  ## Result
+  14 of 20 succeed; the discount is applied to 14 separate orders.
+
+  ## Root cause
+  Input reaches the sink without validation.
+
+  ## Severity
+  CVSS 3.1 ~6.5 (medium). Tested against my own test accounts only.
+impact: |
+  One-time promotional codes can be reused, costing the business money.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: "Got it, thanks. Checking on our side."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-362. Rating medium."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: Coupon redemption is now an atomic conditional update.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 500

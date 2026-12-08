@@ -1,0 +1,50 @@
+id: BRM-145
+title: "SSRF via product image URL import (gift-shop subdomain build)"
+vulnerability_information: |
+  ## TL;DR
+  SSRF via product image URL import (gift-shop subdomain build).
+
+  ## Request
+  ```
+  POST {{base_url}}/profile/image/url
+  {"imageUrl":"http://169.254.169.254/latest/meta-data/"}
+  ```
+
+  ## Result
+  The fetched metadata is stored as the profile image and can be read back.
+
+  ## Root cause
+  Authorisation is checked on the route, not on the object.
+
+  ## Severity
+  CVSS 3.1 ~8.1 (high). Tested against my own test accounts only.
+impact: |
+  Reach into the internal network and cloud metadata.
+timeline:
+  - after: 45m
+    by: team
+    do: comment
+    message: Thanks for the clear write-up. Reproducing.
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, high. Owner: storefront team."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: URL imports go through an egress proxy that blocks internal ranges.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 1500

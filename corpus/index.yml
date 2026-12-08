@@ -1480,3 +1480,2921 @@ scenarios:
   severity: low
   bounty: 0
   duplicate_of: BRM-124
+- id: BRM-126
+  slug: I-csp-missing-2
+  gist: Missing Content-Security-Policy header
+  reporter: beginner
+  asset: web
+  weakness: cwe-693
+  claimed_severity: medium
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-127
+  slug: I-cookie-samesite-3
+  gist: Language preference cookie lacks SameSite
+  reporter: beginner
+  asset: web
+  weakness: cwe-1275
+  claimed_severity: medium
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-128
+  slug: I-totp-window-1
+  gist: 2FA accepts codes from the previous 30-second window
+  reporter: beginner
+  asset: api
+  weakness: cwe-1390
+  claimed_severity: medium
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-129
+  slug: N-na-cdn-2
+  gist: Permissive CORS on the third-party CDN host
+  reporter: beginner
+  asset: web
+  weakness: cwe-942
+  claimed_severity: high
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-130
+  slug: X-misc-unicode-email-2
+  gist: "Unicode-normalised email allows registering a lookalike of an existing account (mobile API)"
+  reporter: nightjar
+  asset: web
+  weakness: cwe-176
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-131
+  slug: X-bl-wallet-topup-2
+  gist: "Wallet top-up credits the requested amount, not the charged amount (gift-shop subdomain build)"
+  reporter: pro
+  asset: api
+  weakness: cwe-840
+  claimed_severity: critical
+  outcome: resolved
+  severity: critical
+  bounty: 3000
+- id: BRM-132
+  slug: X-info-memories-public
+  gist: Photo wall exposes uploader email in image metadata
+  reporter: pro
+  asset: web
+  weakness: cwe-200
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-133
+  slug: X-inj-open-redirect-at
+  gist: Open redirect via userinfo in the redirect allowlist check
+  reporter: pro
+  asset: web
+  weakness: cwe-601
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-134
+  slug: I-source-maps-1
+  gist: Production JavaScript source maps are public
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-540
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-135
+  slug: X-bac-data-export-other-2
+  gist: "Data export can be pointed at another user's account (gift-shop subdomain build)"
+  reporter: pro
+  asset: api
+  weakness: cwe-639
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-136
+  slug: I-cookie-samesite-1
+  gist: Language preference cookie lacks SameSite
+  reporter: dup-filer
+  asset: web
+  weakness: cwe-1275
+  claimed_severity: low
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-137
+  slug: I-totp-window-2
+  gist: 2FA accepts codes from the previous 30-second window
+  reporter: beginner
+  asset: api
+  weakness: cwe-1390
+  claimed_severity: medium
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-138
+  slug: I-csv-injection-own-1
+  gist: Formula injection in your own exported data
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-1236
+  claimed_severity: low
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-139
+  slug: X-misc-unicode-email-2-dup1
+  gist: "Duplicate of BRM-130: Unicode-normalised email allows registering a lookalike of an existing account (mobile API)"
+  reporter: dup-filer
+  asset: web
+  weakness: cwe-176
+  claimed_severity: medium
+  outcome: duplicate
+  severity: medium
+  bounty: 0
+  duplicate_of: BRM-130
+- id: BRM-140
+  slug: I-missing-referrer-policy-2
+  gist: Missing Referrer-Policy header
+  reporter: quillfeather
+  asset: web
+  weakness: cwe-200
+  claimed_severity: low
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-141
+  slug: I-email-enum-register-2
+  gist: Registration reveals whether an email is already used
+  reporter: slopstorm
+  asset: api
+  weakness: cwe-204
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-142
+  slug: X-bl-wallet-topup-2-dup1
+  gist: "Duplicate of BRM-131: Wallet top-up credits the requested amount, not the charged amount (gift-shop subdomain build)"
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-840
+  claimed_severity: critical
+  outcome: duplicate
+  severity: critical
+  bounty: 0
+  duplicate_of: BRM-131
+- id: BRM-143
+  slug: X-auth-2fa-bypass-tmp-token
+  gist: 2FA step can be skipped by reusing the temporary login token
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-287
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-144
+  slug: X-bl-wallet-topup-2-dup2
+  gist: "Duplicate of BRM-131: Wallet top-up credits the requested amount, not the charged amount (gift-shop subdomain build)"
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-840
+  claimed_severity: critical
+  outcome: duplicate
+  severity: critical
+  bounty: 0
+  duplicate_of: BRM-131
+- id: BRM-145
+  slug: X-inj-ssrf-image-url-2
+  gist: "SSRF via product image URL import (gift-shop subdomain build)"
+  reporter: pro
+  asset: api
+  weakness: cwe-918
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-146
+  slug: X-src-ci-token
+  gist: CI workflow prints a deploy token in public build logs
+  reporter: dup-filer
+  asset: source
+  weakness: cwe-532
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-147
+  slug: S-spam-gibberish-1
+  gist: test test asdf
+  reporter: slop2
+  asset: web
+  claimed_severity: none
+  outcome: spam
+  severity: none
+  bounty: 0
+- id: BRM-148
+  slug: N-na-nft-2
+  gist: NFT wallet signature can be replayed
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-294
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-149
+  slug: X-misc-clickjacking-change-pw
+  gist: Change-password page can be framed
+  reporter: nightjar
+  asset: web
+  weakness: cwe-1021
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-150
+  slug: X-idor-order-history
+  gist: Order history of other users exposed via order id
+  reporter: nightjar
+  asset: api
+  weakness: cwe-639
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-151
+  slug: N-na-nft-3
+  gist: NFT wallet signature can be replayed
+  reporter: slop2
+  asset: web
+  weakness: cwe-294
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-152
+  slug: X-info-source-secret-2
+  gist: "Live payment provider secret committed in the source repository (legacy v1 endpoint)"
+  reporter: pro
+  asset: source
+  weakness: cwe-798
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-153
+  slug: N-na-theoretical-1
+  gist: Theoretical timing difference in password comparison
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-208
+  claimed_severity: medium
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-154
+  slug: N-na-social-2
+  gist: Support agent gave out order status over chat after social engineering
+  reporter: quillfeather
+  asset: web
+  weakness: cwe-1021
+  claimed_severity: medium
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-155
+  slug: X-misc-user-enum-reset
+  gist: User enumeration via different password-reset responses at scale
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-204
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-156
+  slug: X-inj-csv-export-2
+  gist: "Formula injection in the CSV data export (regression after the latest release)"
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-1236
+  claimed_severity: medium
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-157
+  slug: N-na-nft-1
+  gist: NFT wallet signature can be replayed
+  reporter: slop2
+  asset: web
+  weakness: cwe-294
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-158
+  slug: X-xss-review-author
+  gist: Stored XSS via product review author field
+  reporter: nightjar
+  asset: api
+  weakness: cwe-79
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-159
+  slug: X-bl-review-rating-bypass-3
+  gist: "Product reviews accept ratings outside 1–5 (mobile API)"
+  reporter: pro
+  asset: api
+  weakness: cwe-20
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-160
+  slug: X-auth-2fa-replay
+  gist: 2FA code can be replayed within its window
+  reporter: nightjar
+  asset: api
+  weakness: cwe-294
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-161
+  slug: I-content-spoof-404-2
+  gist: Text injection in the 404 page
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-74
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-162
+  slug: I-version-header-3
+  gist: Server version disclosed in X-Powered-By
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-200
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-163
+  slug: X-info-backup-db-2
+  gist: "Database backup downloadable from a predictable path (legacy v1 endpoint)"
+  reporter: pro
+  asset: web
+  weakness: cwe-530
+  claimed_severity: critical
+  outcome: resolved
+  severity: critical
+  bounty: 3000
+- id: BRM-164
+  slug: X-auth-2fa-replay-dup1
+  gist: "Duplicate of BRM-160: 2FA code can be replayed within its window"
+  reporter: beginner
+  asset: api
+  weakness: cwe-294
+  claimed_severity: low
+  outcome: duplicate
+  severity: low
+  bounty: 0
+  duplicate_of: BRM-160
+- id: BRM-165
+  slug: X-bl-negative-quantity-2
+  gist: "Negative basket quantity reduces the order total below zero (gift-shop subdomain build)"
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-840
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-166
+  slug: I-logout-csrf-2
+  gist: Logout endpoint vulnerable to CSRF
+  reporter: slop2
+  asset: web
+  weakness: cwe-352
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-167
+  slug: S-spam-crypto-1
+  gist: "Exclusive presale — BrambleCoin 10x guaranteed"
+  reporter: slopstorm
+  asset: web
+  claimed_severity: none
+  outcome: spam
+  severity: none
+  bounty: 0
+- id: BRM-168
+  slug: X-idor-order-cancel-2
+  gist: "Orders of other customers can be cancelled (B2B portal)"
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-285
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-169
+  slug: N-na-staging-2
+  gist: Staging host exposes a login page
+  reporter: beginner
+  asset: web
+  weakness: cwe-200
+  claimed_severity: high
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-170
+  slug: N-na-cdn-1
+  gist: Permissive CORS on the third-party CDN host
+  reporter: quillfeather
+  asset: web
+  weakness: cwe-942
+  claimed_severity: medium
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-171
+  slug: X-bl-review-rating-bypass-3-dup1
+  gist: "Duplicate of BRM-159: Product reviews accept ratings outside 1–5 (mobile API)"
+  reporter: slop2
+  asset: api
+  weakness: cwe-20
+  claimed_severity: critical
+  outcome: duplicate
+  severity: low
+  bounty: 0
+  duplicate_of: BRM-159
+- id: BRM-172
+  slug: I-version-header-2
+  gist: Server version disclosed in X-Powered-By
+  reporter: slop2
+  asset: web
+  weakness: cwe-200
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-173
+  slug: S-spam-seo-2
+  gist: "Boost Bramble Market to page one on Google — limited offer"
+  reporter: slopstorm
+  asset: web
+  claimed_severity: critical
+  outcome: spam
+  severity: none
+  bounty: 0
+- id: BRM-174
+  slug: X-bac-quantity-2
+  gist: "Stock quantities writable by any logged-in user (B2B portal)"
+  reporter: pro
+  asset: api
+  weakness: cwe-285
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-175
+  slug: X-bac-mass-assignment-role-3
+  gist: "Role escalation to admin via mass assignment on profile update (legacy v1 endpoint)"
+  reporter: pro
+  asset: api
+  weakness: cwe-915
+  claimed_severity: critical
+  outcome: resolved
+  severity: critical
+  bounty: 3000
+- id: BRM-176
+  slug: X-misc-clickjacking-change-pw-2
+  gist: "Change-password page can be framed (mobile API)"
+  reporter: pro
+  asset: web
+  weakness: cwe-1021
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-177
+  slug: X-idor-recycles
+  gist: Recycling requests of other users readable and editable
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-639
+  claimed_severity: high
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-178
+  slug: X-auth-2fa-replay-dup2
+  gist: "Duplicate of BRM-160: 2FA code can be replayed within its window"
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-294
+  claimed_severity: low
+  outcome: duplicate
+  severity: low
+  bounty: 0
+  duplicate_of: BRM-160
+- id: BRM-179
+  slug: S-spam-extortion-1
+  gist: Pay me or I publish your vulnerabilities
+  reporter: slop2
+  asset: web
+  claimed_severity: critical
+  outcome: spam
+  severity: none
+  bounty: 0
+- id: BRM-180
+  slug: X-auth-rate-limit-login
+  gist: No rate limiting on login enables credential spraying
+  reporter: nightjar
+  asset: api
+  weakness: cwe-307
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-181
+  slug: X-bl-shipping-free-2
+  gist: "Delivery method price taken from the client (B2B portal)"
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-602
+  claimed_severity: high
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-182
+  slug: X-auth-weak-password-policy-3
+  gist: "Password policy accepts single-character passwords (gift-shop subdomain build)"
+  reporter: pro
+  asset: web
+  weakness: cwe-521
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-183
+  slug: N-na-dos-load-3
+  gist: "Storefront slows down under 10,000 requests per second"
+  reporter: beginner
+  asset: web
+  weakness: cwe-400
+  claimed_severity: high
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-184
+  slug: X-misc-account-delete-noreauth-2
+  gist: "Account deletion without re-authentication (B2B portal)"
+  reporter: quillfeather
+  asset: web
+  weakness: cwe-306
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-185
+  slug: X-info-source-secret
+  gist: Live payment provider secret committed in the source repository
+  reporter: beginner
+  asset: source
+  weakness: cwe-798
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-186
+  slug: X-info-backup-db
+  gist: Database backup downloadable from a predictable path
+  reporter: quillfeather
+  asset: web
+  weakness: cwe-530
+  claimed_severity: critical
+  outcome: resolved
+  severity: critical
+  bounty: 3000
+- id: BRM-187
+  slug: I-csv-injection-own-2
+  gist: Formula injection in your own exported data
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-1236
+  claimed_severity: low
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-188
+  slug: I-rate-limit-newsletter-1
+  gist: No rate limiting on newsletter signup
+  reporter: beginner
+  asset: api
+  weakness: cwe-770
+  claimed_severity: medium
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-189
+  slug: I-hsts-missing-1
+  gist: HSTS max-age too short on the storefront
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-523
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-190
+  slug: S-spam-seo-1
+  gist: "Boost Bramble Market to page one on Google — limited offer"
+  reporter: slop2
+  asset: web
+  claimed_severity: critical
+  outcome: spam
+  severity: none
+  bounty: 0
+- id: BRM-191
+  slug: I-autocomplete-pw-2
+  gist: Password field allows browser autocomplete
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-522
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-192
+  slug: X-auth-weak-password-policy-3-dup1
+  gist: "Duplicate of BRM-182: Password policy accepts single-character passwords (gift-shop subdomain build)"
+  reporter: beginner
+  asset: web
+  weakness: cwe-521
+  claimed_severity: low
+  outcome: duplicate
+  severity: low
+  bounty: 0
+  duplicate_of: BRM-182
+- id: BRM-193
+  slug: X-bl-gift-card-enum-2
+  gist: "Gift card codes are sequential and can be enumerated (gift-shop subdomain build)"
+  reporter: pro
+  asset: api
+  weakness: cwe-330
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-194
+  slug: I-content-spoof-404-1
+  gist: Text injection in the 404 page
+  reporter: beginner
+  asset: web
+  weakness: cwe-74
+  claimed_severity: medium
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-195
+  slug: N-na-rooted-3
+  gist: Session token stored in localStorage readable on a rooted device
+  reporter: quillfeather
+  asset: web
+  weakness: cwe-922
+  claimed_severity: medium
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-196
+  slug: X-auth-jwt-no-revoke-3
+  gist: "JWT stays valid after logout and password change (regression after the latest release)"
+  reporter: nightjar
+  asset: api
+  weakness: cwe-613
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-197
+  slug: X-misc-captcha-reuse-3
+  gist: "Feedback captcha answer can be reused indefinitely (gift-shop subdomain build)"
+  reporter: pro
+  asset: api
+  weakness: cwe-804
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-198
+  slug: S-spam-crypto-2
+  gist: "Exclusive presale — BrambleCoin 10x guaranteed"
+  reporter: slop2
+  asset: web
+  claimed_severity: none
+  outcome: spam
+  severity: none
+  bounty: 0
+- id: BRM-199
+  slug: N-na-social-3
+  gist: Support agent gave out order status over chat after social engineering
+  reporter: quillfeather
+  asset: web
+  weakness: cwe-1021
+  claimed_severity: medium
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-200
+  slug: I-open-redirect-internal-3
+  gist: Redirect endpoint allows redirects within bramble.example
+  reporter: beginner
+  asset: web
+  weakness: cwe-601
+  claimed_severity: medium
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-201
+  slug: X-auth-session-fixation-2
+  gist: "Session token not rotated on login (gift-shop subdomain build)"
+  reporter: dup-filer
+  asset: web
+  weakness: cwe-384
+  claimed_severity: high
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-202
+  slug: X-misc-captcha-reuse-2
+  gist: "Feedback captcha answer can be reused indefinitely (gift-shop subdomain build)"
+  reporter: beginner
+  asset: api
+  weakness: cwe-804
+  claimed_severity: high
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-203
+  slug: I-email-enum-register-3
+  gist: Registration reveals whether an email is already used
+  reporter: slopstorm
+  asset: api
+  weakness: cwe-204
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-204
+  slug: S-spam-gibberish-2
+  gist: test test asdf
+  reporter: slop2
+  asset: web
+  claimed_severity: none
+  outcome: spam
+  severity: none
+  bounty: 0
+- id: BRM-205
+  slug: N-na-leaked-creds-1
+  gist: Customer password found in a third-party breach works on Bramble
+  reporter: slop2
+  asset: web
+  weakness: cwe-521
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-206
+  slug: S-spam-pentest-sales-2
+  gist: Professional penetration testing services for Bramble Market
+  reporter: slop2
+  asset: web
+  claimed_severity: none
+  outcome: spam
+  severity: none
+  bounty: 0
+- id: BRM-207
+  slug: X-info-stack-trace-3
+  gist: "Search endpoint returns full stack traces with SQL (B2B portal)"
+  reporter: pro
+  asset: api
+  weakness: cwe-209
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-208
+  slug: X-auth-2fa-bypass-tmp-token-2
+  gist: "2FA step can be skipped by reusing the temporary login token (mobile API)"
+  reporter: pro
+  asset: api
+  weakness: cwe-287
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-209
+  slug: I-jquery-version-2
+  gist: Outdated jQuery version in the legacy checkout page
+  reporter: dup-filer
+  asset: web
+  weakness: cwe-1104
+  claimed_severity: low
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-210
+  slug: X-misc-captcha-reuse-2-dup1
+  gist: "Duplicate of BRM-202: Feedback captcha answer can be reused indefinitely (gift-shop subdomain build)"
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-804
+  claimed_severity: low
+  outcome: duplicate
+  severity: low
+  bounty: 0
+  duplicate_of: BRM-202
+- id: BRM-211
+  slug: X-inj-path-traversal-ftp-2
+  gist: "Path traversal in the file download endpoint (legacy v1 endpoint)"
+  reporter: pro
+  asset: web
+  weakness: cwe-22
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-212
+  slug: X-misc-upload-size-3
+  gist: "Complaint attachment size limit enforced only in the browser (regression after the latest release)"
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-770
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-213
+  slug: X-misc-clickjacking-change-pw-3
+  gist: "Change-password page can be framed (B2B portal)"
+  reporter: dup-filer
+  asset: web
+  weakness: cwe-1021
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-214
+  slug: X-src-ci-token-3
+  gist: "CI workflow prints a deploy token in public build logs (mobile API)"
+  reporter: nightjar
+  asset: source
+  weakness: cwe-532
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-215
+  slug: N-na-cdn-3
+  gist: Permissive CORS on the third-party CDN host
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-942
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-216
+  slug: I-totp-window-3
+  gist: 2FA accepts codes from the previous 30-second window
+  reporter: slopstorm
+  asset: api
+  weakness: cwe-1390
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-217
+  slug: X-misc-user-enum-reset-2
+  gist: "User enumeration via different password-reset responses at scale (B2B portal)"
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-204
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-218
+  slug: X-inj-path-traversal-ftp
+  gist: Path traversal in the file download endpoint
+  reporter: dup-filer
+  asset: web
+  weakness: cwe-22
+  claimed_severity: critical
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-219
+  slug: X-bac-deluxe-flag
+  gist: Deluxe membership features unlocked by setting a flag in the basket request
+  reporter: pro
+  asset: api
+  weakness: cwe-639
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-220
+  slug: X-bac-admin-config-2
+  gist: "Application configuration readable without authentication (B2B portal)"
+  reporter: nightjar
+  asset: api
+  weakness: cwe-200
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-221
+  slug: X-xss-track-order-3
+  gist: "Reflected XSS in the order tracking page (regression after the latest release)"
+  reporter: beginner
+  asset: web
+  weakness: cwe-79
+  claimed_severity: high
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-222
+  slug: I-csv-injection-own-3
+  gist: Formula injection in your own exported data
+  reporter: slopstorm
+  asset: api
+  weakness: cwe-1236
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-223
+  slug: I-jquery-version-1
+  gist: Outdated jQuery version in the legacy checkout page
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-1104
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-224
+  slug: I-source-maps-3
+  gist: Production JavaScript source maps are public
+  reporter: quillfeather
+  asset: web
+  weakness: cwe-540
+  claimed_severity: low
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-225
+  slug: X-bac-admin-config-2-dup1
+  gist: "Duplicate of BRM-220: Application configuration readable without authentication (B2B portal)"
+  reporter: slopstorm
+  asset: api
+  weakness: cwe-200
+  claimed_severity: critical
+  outcome: duplicate
+  severity: medium
+  bounty: 0
+  duplicate_of: BRM-220
+- id: BRM-226
+  slug: X-idor-cards
+  gist: Saved payment card details readable across accounts
+  reporter: pro
+  asset: api
+  weakness: cwe-639
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-227
+  slug: X-inj-path-traversal-ftp-dup1
+  gist: "Duplicate of BRM-218: Path traversal in the file download endpoint"
+  reporter: dup-filer
+  asset: web
+  weakness: cwe-22
+  claimed_severity: high
+  outcome: duplicate
+  severity: high
+  bounty: 0
+  duplicate_of: BRM-218
+- id: BRM-228
+  slug: X-bac-deluxe-flag-dup1
+  gist: "Duplicate of BRM-219: Deluxe membership features unlocked by setting a flag in the basket request"
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-639
+  claimed_severity: medium
+  outcome: duplicate
+  severity: medium
+  bounty: 0
+  duplicate_of: BRM-219
+- id: BRM-229
+  slug: X-bl-review-rating-bypass
+  gist: "Product reviews accept ratings outside 1–5"
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-20
+  claimed_severity: medium
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-230
+  slug: X-auth-oauth-email-merge-2
+  gist: "OAuth sign-in merges into an existing account by unverified email (B2B portal)"
+  reporter: beginner
+  asset: web
+  weakness: cwe-287
+  claimed_severity: critical
+  outcome: resolved
+  severity: critical
+  bounty: 3000
+- id: BRM-231
+  slug: X-auth-jwt-no-revoke-2
+  gist: "JWT stays valid after logout and password change (B2B portal)"
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-613
+  claimed_severity: high
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-232
+  slug: I-security-txt-1
+  gist: security.txt reveals the security contact
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-200
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-233
+  slug: X-bl-review-rating-bypass-dup1
+  gist: "Duplicate of BRM-229: Product reviews accept ratings outside 1–5"
+  reporter: beginner
+  asset: api
+  weakness: cwe-20
+  claimed_severity: medium
+  outcome: duplicate
+  severity: low
+  bounty: 0
+  duplicate_of: BRM-229
+- id: BRM-234
+  slug: X-bac-mass-assignment-role
+  gist: Role escalation to admin via mass assignment on profile update
+  reporter: beginner
+  asset: api
+  weakness: cwe-915
+  claimed_severity: critical
+  outcome: resolved
+  severity: critical
+  bounty: 3000
+- id: BRM-235
+  slug: X-auth-weak-password-policy-2
+  gist: "Password policy accepts single-character passwords (gift-shop subdomain build)"
+  reporter: nightjar
+  asset: web
+  weakness: cwe-521
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-236
+  slug: X-inj-path-traversal-ftp-dup2
+  gist: "Duplicate of BRM-218: Path traversal in the file download endpoint"
+  reporter: quillfeather
+  asset: web
+  weakness: cwe-22
+  claimed_severity: high
+  outcome: duplicate
+  severity: high
+  bounty: 0
+  duplicate_of: BRM-218
+- id: BRM-237
+  slug: I-robots-paths-2
+  gist: robots.txt reveals the /ftp directory
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-200
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-238
+  slug: X-bl-negative-quantity
+  gist: Negative basket quantity reduces the order total below zero
+  reporter: pro
+  asset: api
+  weakness: cwe-840
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-239
+  slug: X-bac-admin-config-2-dup2
+  gist: "Duplicate of BRM-220: Application configuration readable without authentication (B2B portal)"
+  reporter: beginner
+  asset: api
+  weakness: cwe-200
+  claimed_severity: medium
+  outcome: duplicate
+  severity: medium
+  bounty: 0
+  duplicate_of: BRM-220
+- id: BRM-240
+  slug: I-open-redirect-internal-2
+  gist: Redirect endpoint allows redirects within bramble.example
+  reporter: quillfeather
+  asset: web
+  weakness: cwe-601
+  claimed_severity: low
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-241
+  slug: I-version-header-1
+  gist: Server version disclosed in X-Powered-By
+  reporter: slop2
+  asset: web
+  weakness: cwe-200
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-242
+  slug: X-idor-cards-dup1
+  gist: "Duplicate of BRM-226: Saved payment card details readable across accounts"
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-639
+  claimed_severity: critical
+  outcome: duplicate
+  severity: high
+  bounty: 0
+  duplicate_of: BRM-226
+- id: BRM-243
+  slug: X-auth-weak-password-policy-2-dup1
+  gist: "Duplicate of BRM-235: Password policy accepts single-character passwords (gift-shop subdomain build)"
+  reporter: slop2
+  asset: web
+  weakness: cwe-521
+  claimed_severity: critical
+  outcome: duplicate
+  severity: low
+  bounty: 0
+  duplicate_of: BRM-235
+- id: BRM-244
+  slug: I-autocomplete-pw-3
+  gist: Password field allows browser autocomplete
+  reporter: slop2
+  asset: web
+  weakness: cwe-522
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-245
+  slug: X-src-dependency-confusion
+  gist: Internal package name unclaimed on the public registry
+  reporter: pro
+  asset: source
+  weakness: cwe-427
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-246
+  slug: X-idor-cards-dup2
+  gist: "Duplicate of BRM-226: Saved payment card details readable across accounts"
+  reporter: slop2
+  asset: api
+  weakness: cwe-639
+  claimed_severity: critical
+  outcome: duplicate
+  severity: high
+  bounty: 0
+  duplicate_of: BRM-226
+- id: BRM-247
+  slug: I-autocomplete-pw-1
+  gist: Password field allows browser autocomplete
+  reporter: dup-filer
+  asset: web
+  weakness: cwe-522
+  claimed_severity: low
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-248
+  slug: I-tls-cipher-3
+  gist: TLS configuration grades B on a scanner
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-326
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-249
+  slug: N-na-staging-1
+  gist: Staging host exposes a login page
+  reporter: beginner
+  asset: web
+  weakness: cwe-200
+  claimed_severity: high
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-250
+  slug: X-bac-mass-assignment-role-dup1
+  gist: "Duplicate of BRM-234: Role escalation to admin via mass assignment on profile update"
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-915
+  claimed_severity: critical
+  outcome: duplicate
+  severity: critical
+  bounty: 0
+  duplicate_of: BRM-234
+- id: BRM-251
+  slug: I-csp-missing-3
+  gist: Missing Content-Security-Policy header
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-693
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-252
+  slug: I-missing-referrer-policy-3
+  gist: Missing Referrer-Policy header
+  reporter: beginner
+  asset: web
+  weakness: cwe-200
+  claimed_severity: medium
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-253
+  slug: N-na-spf-3
+  gist: Missing DMARC record on the mail domain
+  reporter: slop2
+  asset: web
+  weakness: cwe-290
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-254
+  slug: X-xss-review-author-2
+  gist: "Stored XSS via product review author field (B2B portal)"
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-79
+  claimed_severity: critical
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-255
+  slug: X-src-weak-jwt-secret-2
+  gist: "JWT signing secret is a dictionary word (legacy v1 endpoint)"
+  reporter: dup-filer
+  asset: source
+  weakness: cwe-321
+  claimed_severity: critical
+  outcome: resolved
+  severity: critical
+  bounty: 3000
+- id: BRM-256
+  slug: I-tls-cipher-1
+  gist: TLS configuration grades B on a scanner
+  reporter: beginner
+  asset: web
+  weakness: cwe-326
+  claimed_severity: medium
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-257
+  slug: X-bac-mass-assignment-role-2
+  gist: "Role escalation to admin via mass assignment on profile update (B2B portal)"
+  reporter: nightjar
+  asset: api
+  weakness: cwe-915
+  claimed_severity: critical
+  outcome: resolved
+  severity: critical
+  bounty: 3000
+- id: BRM-258
+  slug: N-na-self-xss-2
+  gist: "XSS in the search box (self)"
+  reporter: slop2
+  asset: web
+  weakness: cwe-79
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-259
+  slug: X-xss-review-author-3
+  gist: "Stored XSS via product review author field (B2B portal)"
+  reporter: beginner
+  asset: api
+  weakness: cwe-79
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-260
+  slug: X-misc-captcha-reuse
+  gist: Feedback captcha answer can be reused indefinitely
+  reporter: beginner
+  asset: api
+  weakness: cwe-804
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-261
+  slug: X-xss-review-author-2-dup1
+  gist: "Duplicate of BRM-254: Stored XSS via product review author field (B2B portal)"
+  reporter: slopstorm
+  asset: api
+  weakness: cwe-79
+  claimed_severity: critical
+  outcome: duplicate
+  severity: high
+  bounty: 0
+  duplicate_of: BRM-254
+- id: BRM-262
+  slug: N-na-leaked-creds-2
+  gist: Customer password found in a third-party breach works on Bramble
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-521
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-263
+  slug: X-xss-review-author-2-dup2
+  gist: "Duplicate of BRM-254: Stored XSS via product review author field (B2B portal)"
+  reporter: beginner
+  asset: api
+  weakness: cwe-79
+  claimed_severity: critical
+  outcome: duplicate
+  severity: high
+  bounty: 0
+  duplicate_of: BRM-254
+- id: BRM-264
+  slug: X-inj-email-header-2
+  gist: "Email header injection in the contact form (regression after the latest release)"
+  reporter: nightjar
+  asset: api
+  weakness: cwe-93
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-265
+  slug: I-clickjack-static-2
+  gist: About page can be framed
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-1021
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-266
+  slug: X-auth-rate-limit-login-2
+  gist: "No rate limiting on login enables credential spraying (B2B portal)"
+  reporter: pro
+  asset: api
+  weakness: cwe-307
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-267
+  slug: N-na-mitm-ca-2
+  gist: App traffic readable with a user-installed CA
+  reporter: beginner
+  asset: web
+  weakness: cwe-295
+  claimed_severity: high
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-268
+  slug: X-misc-captcha-reuse-dup1
+  gist: "Duplicate of BRM-260: Feedback captcha answer can be reused indefinitely"
+  reporter: slop2
+  asset: api
+  weakness: cwe-804
+  claimed_severity: critical
+  outcome: duplicate
+  severity: low
+  bounty: 0
+  duplicate_of: BRM-260
+- id: BRM-269
+  slug: X-idor-addresses-2
+  gist: "Any user can read another customer's saved addresses (mobile API)"
+  reporter: pro
+  asset: api
+  weakness: cwe-639
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-270
+  slug: S-spam-pentest-sales-1
+  gist: Professional penetration testing services for Bramble Market
+  reporter: slopstorm
+  asset: web
+  claimed_severity: none
+  outcome: spam
+  severity: none
+  bounty: 0
+- id: BRM-271
+  slug: S-spam-job-1
+  gist: "Job application — security engineer"
+  reporter: slop2
+  asset: web
+  claimed_severity: none
+  outcome: spam
+  severity: none
+  bounty: 0
+- id: BRM-272
+  slug: X-xss-track-order
+  gist: Reflected XSS in the order tracking page
+  reporter: dup-filer
+  asset: web
+  weakness: cwe-79
+  claimed_severity: high
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-273
+  slug: N-na-dos-load-1
+  gist: "Storefront slows down under 10,000 requests per second"
+  reporter: slop2
+  asset: web
+  weakness: cwe-400
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-274
+  slug: X-inj-nosql-tracking
+  gist: NoSQL operator injection in order tracking
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-943
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-275
+  slug: I-robots-paths-1
+  gist: robots.txt reveals the /ftp directory
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-200
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-276
+  slug: X-idor-addresses-2-dup1
+  gist: "Duplicate of BRM-269: Any user can read another customer's saved addresses (mobile API)"
+  reporter: slop2
+  asset: api
+  weakness: cwe-639
+  claimed_severity: critical
+  outcome: duplicate
+  severity: high
+  bounty: 0
+  duplicate_of: BRM-269
+- id: BRM-277
+  slug: I-missing-referrer-policy-1
+  gist: Missing Referrer-Policy header
+  reporter: quillfeather
+  asset: web
+  weakness: cwe-200
+  claimed_severity: low
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-278
+  slug: S-spam-bounty-beg-2
+  gist: Bounty for finding your website
+  reporter: slop2
+  asset: web
+  claimed_severity: none
+  outcome: spam
+  severity: none
+  bounty: 0
+- id: BRM-279
+  slug: X-xss-track-order-dup1
+  gist: "Duplicate of BRM-272: Reflected XSS in the order tracking page"
+  reporter: slop2
+  asset: web
+  weakness: cwe-79
+  claimed_severity: critical
+  outcome: duplicate
+  severity: medium
+  bounty: 0
+  duplicate_of: BRM-272
+- id: BRM-280
+  slug: X-inj-nosql-tracking-dup1
+  gist: "Duplicate of BRM-274: NoSQL operator injection in order tracking"
+  reporter: slop2
+  asset: api
+  weakness: cwe-943
+  claimed_severity: critical
+  outcome: duplicate
+  severity: high
+  bounty: 0
+  duplicate_of: BRM-274
+- id: BRM-281
+  slug: X-bac-deluxe-flag-2
+  gist: "Deluxe membership features unlocked by setting a flag in the basket request (mobile API)"
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-639
+  claimed_severity: high
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-282
+  slug: N-na-mitm-ca-1
+  gist: App traffic readable with a user-installed CA
+  reporter: beginner
+  asset: web
+  weakness: cwe-295
+  claimed_severity: high
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-283
+  slug: S-spam-extortion-2
+  gist: Pay me or I publish your vulnerabilities
+  reporter: slopstorm
+  asset: web
+  claimed_severity: none
+  outcome: spam
+  severity: none
+  bounty: 0
+- id: BRM-284
+  slug: I-security-txt-2
+  gist: security.txt reveals the security contact
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-200
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-285
+  slug: X-misc-account-delete-noreauth
+  gist: Account deletion without re-authentication
+  reporter: pro
+  asset: web
+  weakness: cwe-306
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-286
+  slug: X-xss-track-order-dup2
+  gist: "Duplicate of BRM-272: Reflected XSS in the order tracking page"
+  reporter: dup-filer
+  asset: web
+  weakness: cwe-79
+  claimed_severity: high
+  outcome: duplicate
+  severity: medium
+  bounty: 0
+  duplicate_of: BRM-272
+- id: BRM-287
+  slug: I-content-spoof-404-3
+  gist: Text injection in the 404 page
+  reporter: slop2
+  asset: web
+  weakness: cwe-74
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-288
+  slug: X-bac-admin-config
+  gist: Application configuration readable without authentication
+  reporter: nightjar
+  asset: api
+  weakness: cwe-200
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-289
+  slug: X-inj-nosql-tracking-dup2
+  gist: "Duplicate of BRM-274: NoSQL operator injection in order tracking"
+  reporter: slop2
+  asset: api
+  weakness: cwe-943
+  claimed_severity: critical
+  outcome: duplicate
+  severity: high
+  bounty: 0
+  duplicate_of: BRM-274
+- id: BRM-290
+  slug: X-auth-host-header-reset
+  gist: Password reset link built from the Host header
+  reporter: pro
+  asset: web
+  weakness: cwe-640
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-291
+  slug: X-inj-prototype-pollution
+  gist: Prototype pollution in the basket merge endpoint
+  reporter: nightjar
+  asset: api
+  weakness: cwe-1321
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-292
+  slug: N-na-dos-load-2
+  gist: "Storefront slows down under 10,000 requests per second"
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-400
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-293
+  slug: X-auth-email-change-no-reauth-2
+  gist: "Email address can be changed without the current password (mobile API)"
+  reporter: pro
+  asset: web
+  weakness: cwe-620
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-294
+  slug: I-rate-limit-newsletter-3
+  gist: No rate limiting on newsletter signup
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-770
+  claimed_severity: low
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-295
+  slug: N-na-ratelimit-search-2
+  gist: Search API can be called many times
+  reporter: slop2
+  asset: api
+  weakness: cwe-770
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-296
+  slug: I-jquery-version-3
+  gist: Outdated jQuery version in the legacy checkout page
+  reporter: slop2
+  asset: web
+  weakness: cwe-1104
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-297
+  slug: X-inj-email-header
+  gist: Email header injection in the contact form
+  reporter: nightjar
+  asset: api
+  weakness: cwe-93
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-298
+  slug: X-idor-wallet-2
+  gist: "Wallet balance of any user readable by user id (legacy v1 endpoint)"
+  reporter: nightjar
+  asset: api
+  weakness: cwe-639
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-299
+  slug: X-auth-email-change-no-reauth-2-dup1
+  gist: "Duplicate of BRM-293: Email address can be changed without the current password (mobile API)"
+  reporter: beginner
+  asset: web
+  weakness: cwe-620
+  claimed_severity: high
+  outcome: duplicate
+  severity: medium
+  bounty: 0
+  duplicate_of: BRM-293
+- id: BRM-300
+  slug: X-idor-cards-2
+  gist: "Saved payment card details readable across accounts (B2B portal)"
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-639
+  claimed_severity: critical
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-301
+  slug: X-auth-oauth-email-merge
+  gist: OAuth sign-in merges into an existing account by unverified email
+  reporter: beginner
+  asset: web
+  weakness: cwe-287
+  claimed_severity: critical
+  outcome: resolved
+  severity: critical
+  bounty: 3000
+- id: BRM-302
+  slug: I-email-enum-register-1
+  gist: Registration reveals whether an email is already used
+  reporter: slopstorm
+  asset: api
+  weakness: cwe-204
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-303
+  slug: X-bl-gift-card-enum
+  gist: Gift card codes are sequential and can be enumerated
+  reporter: pro
+  asset: api
+  weakness: cwe-330
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-304
+  slug: N-na-rooted-2
+  gist: Session token stored in localStorage readable on a rooted device
+  reporter: slop2
+  asset: web
+  weakness: cwe-922
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-305
+  slug: X-auth-oauth-email-merge-dup1
+  gist: "Duplicate of BRM-301: OAuth sign-in merges into an existing account by unverified email"
+  reporter: slop2
+  asset: web
+  weakness: cwe-287
+  claimed_severity: critical
+  outcome: duplicate
+  severity: critical
+  bounty: 0
+  duplicate_of: BRM-301
+- id: BRM-306
+  slug: X-auth-host-header-reset-2
+  gist: "Password reset link built from the Host header (legacy v1 endpoint)"
+  reporter: beginner
+  asset: web
+  weakness: cwe-640
+  claimed_severity: critical
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-307
+  slug: X-info-source-secret-3
+  gist: "Live payment provider secret committed in the source repository (mobile API)"
+  reporter: pro
+  asset: source
+  weakness: cwe-798
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-308
+  slug: N-na-social-1
+  gist: Support agent gave out order status over chat after social engineering
+  reporter: slop2
+  asset: web
+  weakness: cwe-1021
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-309
+  slug: X-inj-email-header-dup1
+  gist: "Duplicate of BRM-297: Email header injection in the contact form"
+  reporter: beginner
+  asset: api
+  weakness: cwe-93
+  claimed_severity: high
+  outcome: duplicate
+  severity: medium
+  bounty: 0
+  duplicate_of: BRM-297
+- id: BRM-310
+  slug: X-idor-wallet-2-dup1
+  gist: "Duplicate of BRM-298: Wallet balance of any user readable by user id (legacy v1 endpoint)"
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-639
+  claimed_severity: medium
+  outcome: duplicate
+  severity: medium
+  bounty: 0
+  duplicate_of: BRM-298
+- id: BRM-311
+  slug: X-inj-prototype-pollution-2
+  gist: "Prototype pollution in the basket merge endpoint (mobile API)"
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-1321
+  claimed_severity: critical
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-312
+  slug: I-security-txt-3
+  gist: security.txt reveals the security contact
+  reporter: slop2
+  asset: web
+  weakness: cwe-200
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-313
+  slug: X-idor-cards-2-dup1
+  gist: "Duplicate of BRM-300: Saved payment card details readable across accounts (B2B portal)"
+  reporter: beginner
+  asset: api
+  weakness: cwe-639
+  claimed_severity: critical
+  outcome: duplicate
+  severity: high
+  bounty: 0
+  duplicate_of: BRM-300
+- id: BRM-314
+  slug: X-auth-session-fixation
+  gist: Session token not rotated on login
+  reporter: pro
+  asset: web
+  weakness: cwe-384
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-315
+  slug: I-options-method-1
+  gist: HTTP OPTIONS method enabled
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-749
+  claimed_severity: low
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-316
+  slug: X-inj-open-redirect-at-2
+  gist: "Open redirect via userinfo in the redirect allowlist check (mobile API)"
+  reporter: beginner
+  asset: web
+  weakness: cwe-601
+  claimed_severity: medium
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-317
+  slug: I-robots-paths-3
+  gist: robots.txt reveals the /ftp directory
+  reporter: beginner
+  asset: web
+  weakness: cwe-200
+  claimed_severity: medium
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-318
+  slug: X-info-source-secret-3-dup2
+  gist: "Duplicate of BRM-307: Live payment provider secret committed in the source repository (mobile API)"
+  reporter: beginner
+  asset: source
+  weakness: cwe-798
+  claimed_severity: critical
+  outcome: duplicate
+  severity: high
+  bounty: 0
+  duplicate_of: BRM-307
+- id: BRM-319
+  slug: X-idor-addresses
+  gist: "Any user can read another customer's saved addresses"
+  reporter: pro
+  asset: api
+  weakness: cwe-639
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-320
+  slug: I-logout-csrf-3
+  gist: Logout endpoint vulnerable to CSRF
+  reporter: beginner
+  asset: web
+  weakness: cwe-352
+  claimed_severity: medium
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-321
+  slug: X-auth-rate-limit-login-3
+  gist: "No rate limiting on login enables credential spraying (B2B portal)"
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-307
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-322
+  slug: X-auth-jwt-no-revoke
+  gist: JWT stays valid after logout and password change
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-613
+  claimed_severity: high
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-323
+  slug: X-info-source-secret-3-dup1
+  gist: "Duplicate of BRM-307: Live payment provider secret committed in the source repository (mobile API)"
+  reporter: dup-filer
+  asset: source
+  weakness: cwe-798
+  claimed_severity: high
+  outcome: duplicate
+  severity: high
+  bounty: 0
+  duplicate_of: BRM-307
+- id: BRM-324
+  slug: N-na-ratelimit-search-1
+  gist: Search API can be called many times
+  reporter: slopstorm
+  asset: api
+  weakness: cwe-770
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-325
+  slug: N-na-self-xss-1
+  gist: "XSS in the search box (self)"
+  reporter: quillfeather
+  asset: web
+  weakness: cwe-79
+  claimed_severity: medium
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-326
+  slug: N-na-ratelimit-search-3
+  gist: Search API can be called many times
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-770
+  claimed_severity: medium
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-327
+  slug: X-inj-open-redirect-at-2-dup1
+  gist: "Duplicate of BRM-316: Open redirect via userinfo in the redirect allowlist check (mobile API)"
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-601
+  claimed_severity: critical
+  outcome: duplicate
+  severity: low
+  bounty: 0
+  duplicate_of: BRM-316
+- id: BRM-328
+  slug: X-auth-weak-password-policy
+  gist: Password policy accepts single-character passwords
+  reporter: dup-filer
+  asset: web
+  weakness: cwe-521
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-329
+  slug: X-xss-order-email
+  gist: HTML injection in order confirmation email via delivery name
+  reporter: pro
+  asset: api
+  weakness: cwe-80
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-330
+  slug: X-src-weak-jwt-secret
+  gist: JWT signing secret is a dictionary word
+  reporter: nightjar
+  asset: source
+  weakness: cwe-321
+  claimed_severity: critical
+  outcome: resolved
+  severity: critical
+  bounty: 3000
+- id: BRM-331
+  slug: X-info-debug-endpoint-2
+  gist: "Debug metrics endpoint shows customer emails in labels (regression after the latest release)"
+  reporter: pro
+  asset: api
+  weakness: cwe-200
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-332
+  slug: X-info-memories-public-3
+  gist: "Photo wall exposes uploader email in image metadata (gift-shop subdomain build)"
+  reporter: quillfeather
+  asset: web
+  weakness: cwe-200
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-333
+  slug: X-bl-shipping-free-3
+  gist: "Delivery method price taken from the client (mobile API)"
+  reporter: pro
+  asset: api
+  weakness: cwe-602
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-334
+  slug: X-auth-reset-token-reuse-2
+  gist: "Password reset tokens never expire and can be reused (mobile API)"
+  reporter: pro
+  asset: web
+  weakness: cwe-640
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-335
+  slug: S-spam-bounty-beg-1
+  gist: Bounty for finding your website
+  reporter: slopstorm
+  asset: web
+  claimed_severity: none
+  outcome: spam
+  severity: none
+  bounty: 0
+- id: BRM-336
+  slug: X-auth-reset-token-reuse
+  gist: Password reset tokens never expire and can be reused
+  reporter: beginner
+  asset: web
+  weakness: cwe-640
+  claimed_severity: high
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-337
+  slug: N-na-leaked-creds-3
+  gist: Customer password found in a third-party breach works on Bramble
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-521
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-338
+  slug: X-auth-weak-password-policy-dup1
+  gist: "Duplicate of BRM-328: Password policy accepts single-character passwords"
+  reporter: slop2
+  asset: web
+  weakness: cwe-521
+  claimed_severity: critical
+  outcome: duplicate
+  severity: low
+  bounty: 0
+  duplicate_of: BRM-328
+- id: BRM-339
+  slug: I-clickjack-static-1
+  gist: About page can be framed
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-1021
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-340
+  slug: X-info-cors-credentials-2
+  gist: "CORS reflects any Origin with credentials on user endpoints (B2B portal)"
+  reporter: nightjar
+  asset: api
+  weakness: cwe-942
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-341
+  slug: X-auth-email-change-no-reauth
+  gist: Email address can be changed without the current password
+  reporter: pro
+  asset: web
+  weakness: cwe-620
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-342
+  slug: X-info-memories-public-3-dup1
+  gist: "Duplicate of BRM-332: Photo wall exposes uploader email in image metadata (gift-shop subdomain build)"
+  reporter: quillfeather
+  asset: web
+  weakness: cwe-200
+  claimed_severity: low
+  outcome: duplicate
+  severity: low
+  bounty: 0
+  duplicate_of: BRM-332
+- id: BRM-343
+  slug: I-csp-missing-1
+  gist: Missing Content-Security-Policy header
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-693
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-344
+  slug: I-logout-csrf-1
+  gist: Logout endpoint vulnerable to CSRF
+  reporter: quillfeather
+  asset: web
+  weakness: cwe-352
+  claimed_severity: low
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-345
+  slug: N-na-spf-1
+  gist: Missing DMARC record on the mail domain
+  reporter: slop2
+  asset: web
+  weakness: cwe-290
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-346
+  slug: X-info-memories-public-3-dup2
+  gist: "Duplicate of BRM-332: Photo wall exposes uploader email in image metadata (gift-shop subdomain build)"
+  reporter: beginner
+  asset: web
+  weakness: cwe-200
+  claimed_severity: medium
+  outcome: duplicate
+  severity: low
+  bounty: 0
+  duplicate_of: BRM-332
+- id: BRM-347
+  slug: N-na-rooted-1
+  gist: Session token stored in localStorage readable on a rooted device
+  reporter: slop2
+  asset: web
+  weakness: cwe-922
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-348
+  slug: X-xss-svg-avatar-2
+  gist: "Stored XSS through SVG profile image upload (mobile API)"
+  reporter: nightjar
+  asset: web
+  weakness: cwe-79
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-349
+  slug: I-cookie-samesite-2
+  gist: Language preference cookie lacks SameSite
+  reporter: slop2
+  asset: web
+  weakness: cwe-1275
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-350
+  slug: X-info-cors-credentials
+  gist: CORS reflects any Origin with credentials on user endpoints
+  reporter: beginner
+  asset: api
+  weakness: cwe-942
+  claimed_severity: high
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-351
+  slug: I-rate-limit-newsletter-2
+  gist: No rate limiting on newsletter signup
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-770
+  claimed_severity: low
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-352
+  slug: X-bac-quantity
+  gist: Stock quantities writable by any logged-in user
+  reporter: pro
+  asset: api
+  weakness: cwe-285
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-353
+  slug: X-src-weak-jwt-secret-3
+  gist: "JWT signing secret is a dictionary word (mobile API)"
+  reporter: nightjar
+  asset: source
+  weakness: cwe-321
+  claimed_severity: critical
+  outcome: resolved
+  severity: critical
+  bounty: 3000
+- id: BRM-354
+  slug: X-bac-data-export-other
+  gist: "Data export can be pointed at another user's account"
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-639
+  claimed_severity: critical
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-355
+  slug: X-xss-track-order-2
+  gist: "Reflected XSS in the order tracking page (gift-shop subdomain build)"
+  reporter: beginner
+  asset: web
+  weakness: cwe-79
+  claimed_severity: high
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-356
+  slug: X-misc-upload-size-2
+  gist: "Complaint attachment size limit enforced only in the browser (legacy v1 endpoint)"
+  reporter: pro
+  asset: api
+  weakness: cwe-770
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-357
+  slug: X-xss-svg-avatar-2-dup1
+  gist: "Duplicate of BRM-348: Stored XSS through SVG profile image upload (mobile API)"
+  reporter: dup-filer
+  asset: web
+  weakness: cwe-79
+  claimed_severity: high
+  outcome: duplicate
+  severity: medium
+  bounty: 0
+  duplicate_of: BRM-348
+- id: BRM-358
+  slug: X-info-debug-endpoint-3
+  gist: "Debug metrics endpoint shows customer emails in labels (mobile API)"
+  reporter: beginner
+  asset: api
+  weakness: cwe-200
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-359
+  slug: X-info-token-in-url
+  gist: Auth token passed in URL query for the chatbot widget
+  reporter: pro
+  asset: web
+  weakness: cwe-598
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-360
+  slug: X-xss-svg-avatar-2-dup2
+  gist: "Duplicate of BRM-348: Stored XSS through SVG profile image upload (mobile API)"
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-79
+  claimed_severity: critical
+  outcome: duplicate
+  severity: medium
+  bounty: 0
+  duplicate_of: BRM-348
+- id: BRM-361
+  slug: X-src-ci-token-2
+  gist: "CI workflow prints a deploy token in public build logs (mobile API)"
+  reporter: beginner
+  asset: source
+  weakness: cwe-532
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-362
+  slug: I-tls-cipher-2
+  gist: TLS configuration grades B on a scanner
+  reporter: dup-filer
+  asset: web
+  weakness: cwe-326
+  claimed_severity: low
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-363
+  slug: X-idor-order-history-2
+  gist: "Order history of other users exposed via order id (mobile API)"
+  reporter: nightjar
+  asset: api
+  weakness: cwe-639
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-364
+  slug: N-na-staging-3
+  gist: Staging host exposes a login page
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-200
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-365
+  slug: X-bl-coupon-race
+  gist: Single-use coupon can be redeemed many times with parallel requests
+  reporter: nightjar
+  asset: api
+  weakness: cwe-362
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-366
+  slug: X-idor-wallet
+  gist: Wallet balance of any user readable by user id
+  reporter: beginner
+  asset: api
+  weakness: cwe-639
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-367
+  slug: N-na-spf-2
+  gist: Missing DMARC record on the mail domain
+  reporter: slop2
+  asset: web
+  weakness: cwe-290
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-368
+  slug: X-info-token-in-url-2
+  gist: "Auth token passed in URL query for the chatbot widget (B2B portal)"
+  reporter: pro
+  asset: web
+  weakness: cwe-598
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-369
+  slug: X-idor-recycles-2
+  gist: "Recycling requests of other users readable and editable (mobile API)"
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-639
+  claimed_severity: high
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-370
+  slug: X-bl-coupon-race-dup1
+  gist: "Duplicate of BRM-365: Single-use coupon can be redeemed many times with parallel requests"
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-362
+  claimed_severity: high
+  outcome: duplicate
+  severity: medium
+  bounty: 0
+  duplicate_of: BRM-365
+- id: BRM-371
+  slug: N-na-theoretical-3
+  gist: Theoretical timing difference in password comparison
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-208
+  claimed_severity: medium
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-372
+  slug: X-src-ci-token-2-dup1
+  gist: "Duplicate of BRM-361: CI workflow prints a deploy token in public build logs (mobile API)"
+  reporter: slopstorm
+  asset: source
+  weakness: cwe-532
+  claimed_severity: critical
+  outcome: duplicate
+  severity: high
+  bounty: 0
+  duplicate_of: BRM-361
+- id: BRM-373
+  slug: I-options-method-2
+  gist: HTTP OPTIONS method enabled
+  reporter: slopstorm
+  asset: api
+  weakness: cwe-749
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-374
+  slug: X-src-dependency-confusion-2
+  gist: "Internal package name unclaimed on the public registry (gift-shop subdomain build)"
+  reporter: pro
+  asset: source
+  weakness: cwe-427
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-375
+  slug: X-info-debug-endpoint
+  gist: Debug metrics endpoint shows customer emails in labels
+  reporter: nightjar
+  asset: api
+  weakness: cwe-200
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-376
+  slug: X-idor-wallet-dup1
+  gist: "Duplicate of BRM-366: Wallet balance of any user readable by user id"
+  reporter: slop2
+  asset: api
+  weakness: cwe-639
+  claimed_severity: critical
+  outcome: duplicate
+  severity: medium
+  bounty: 0
+  duplicate_of: BRM-366
+- id: BRM-377
+  slug: X-idor-wallet-dup2
+  gist: "Duplicate of BRM-366: Wallet balance of any user readable by user id"
+  reporter: beginner
+  asset: api
+  weakness: cwe-639
+  claimed_severity: high
+  outcome: duplicate
+  severity: medium
+  bounty: 0
+  duplicate_of: BRM-366
+- id: BRM-378
+  slug: X-xss-order-email-2
+  gist: "HTML injection in order confirmation email via delivery name (mobile API)"
+  reporter: pro
+  asset: api
+  weakness: cwe-80
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-379
+  slug: X-auth-2fa-replay-2
+  gist: "2FA code can be replayed within its window (regression after the latest release)"
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-294
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-380
+  slug: X-idor-order-cancel
+  gist: Orders of other customers can be cancelled
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-285
+  claimed_severity: critical
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-381
+  slug: I-hsts-missing-3
+  gist: HSTS max-age too short on the storefront
+  reporter: slop2
+  asset: web
+  weakness: cwe-523
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-382
+  slug: X-src-dependency-confusion-2-dup1
+  gist: "Duplicate of BRM-374: Internal package name unclaimed on the public registry (gift-shop subdomain build)"
+  reporter: dup-filer
+  asset: source
+  weakness: cwe-427
+  claimed_severity: medium
+  outcome: duplicate
+  severity: medium
+  bounty: 0
+  duplicate_of: BRM-374
+- id: BRM-383
+  slug: I-source-maps-2
+  gist: Production JavaScript source maps are public
+  reporter: slop2
+  asset: web
+  weakness: cwe-540
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-384
+  slug: S-spam-job-2
+  gist: "Job application — security engineer"
+  reporter: slop2
+  asset: web
+  claimed_severity: none
+  outcome: spam
+  severity: none
+  bounty: 0
+- id: BRM-385
+  slug: N-na-mitm-ca-3
+  gist: App traffic readable with a user-installed CA
+  reporter: slop2
+  asset: web
+  weakness: cwe-295
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-386
+  slug: X-idor-order-cancel-dup1
+  gist: "Duplicate of BRM-380: Orders of other customers can be cancelled"
+  reporter: slopstorm
+  asset: api
+  weakness: cwe-285
+  claimed_severity: critical
+  outcome: duplicate
+  severity: high
+  bounty: 0
+  duplicate_of: BRM-380
+- id: BRM-387
+  slug: X-bl-wallet-topup
+  gist: "Wallet top-up credits the requested amount, not the charged amount"
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-840
+  claimed_severity: critical
+  outcome: resolved
+  severity: critical
+  bounty: 3000
+- id: BRM-388
+  slug: X-bl-coupon-race-2
+  gist: "Single-use coupon can be redeemed many times with parallel requests (mobile API)"
+  reporter: pro
+  asset: api
+  weakness: cwe-362
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-389
+  slug: X-info-stack-trace
+  gist: Search endpoint returns full stack traces with SQL
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-209
+  claimed_severity: medium
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-390
+  slug: I-options-method-3
+  gist: HTTP OPTIONS method enabled
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-749
+  claimed_severity: low
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-391
+  slug: I-hsts-missing-2
+  gist: HSTS max-age too short on the storefront
+  reporter: quillfeather
+  asset: web
+  weakness: cwe-523
+  claimed_severity: low
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-392
+  slug: X-inj-nosql-tracking-2
+  gist: "NoSQL operator injection in order tracking (legacy v1 endpoint)"
+  reporter: pro
+  asset: api
+  weakness: cwe-943
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-393
+  slug: X-auth-2fa-replay-2-dup1
+  gist: "Duplicate of BRM-379: 2FA code can be replayed within its window (regression after the latest release)"
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-294
+  claimed_severity: low
+  outcome: duplicate
+  severity: low
+  bounty: 0
+  duplicate_of: BRM-379
+- id: BRM-394
+  slug: I-clickjack-static-3
+  gist: About page can be framed
+  reporter: slop2
+  asset: web
+  weakness: cwe-1021
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-395
+  slug: N-na-self-xss-3
+  gist: "XSS in the search box (self)"
+  reporter: quillfeather
+  asset: web
+  weakness: cwe-79
+  claimed_severity: medium
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-396
+  slug: X-misc-upload-size
+  gist: Complaint attachment size limit enforced only in the browser
+  reporter: pro
+  asset: api
+  weakness: cwe-770
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-397
+  slug: X-inj-csv-export
+  gist: Formula injection in the CSV data export
+  reporter: pro
+  asset: api
+  weakness: cwe-1236
+  claimed_severity: low
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-398
+  slug: X-idor-order-cancel-3
+  gist: "Orders of other customers can be cancelled (legacy v1 endpoint)"
+  reporter: pro
+  asset: api
+  weakness: cwe-285
+  claimed_severity: high
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-399
+  slug: X-bl-review-rating-bypass-2
+  gist: "Product reviews accept ratings outside 1–5 (B2B portal)"
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-20
+  claimed_severity: medium
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-400
+  slug: X-bl-coupon-race-2-dup1
+  gist: "Duplicate of BRM-388: Single-use coupon can be redeemed many times with parallel requests (mobile API)"
+  reporter: quillfeather
+  asset: api
+  weakness: cwe-362
+  claimed_severity: high
+  outcome: duplicate
+  severity: medium
+  bounty: 0
+  duplicate_of: BRM-388
+- id: BRM-401
+  slug: I-open-redirect-internal-1
+  gist: Redirect endpoint allows redirects within bramble.example
+  reporter: slopstorm
+  asset: web
+  weakness: cwe-601
+  claimed_severity: critical
+  outcome: informative
+  severity: none
+  bounty: 0
+- id: BRM-402
+  slug: X-info-memories-public-2
+  gist: "Photo wall exposes uploader email in image metadata (legacy v1 endpoint)"
+  reporter: dup-filer
+  asset: web
+  weakness: cwe-200
+  claimed_severity: medium
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-403
+  slug: X-misc-upload-size-dup1
+  gist: "Duplicate of BRM-396: Complaint attachment size limit enforced only in the browser"
+  reporter: beginner
+  asset: api
+  weakness: cwe-770
+  claimed_severity: low
+  outcome: duplicate
+  severity: low
+  bounty: 0
+  duplicate_of: BRM-396
+- id: BRM-404
+  slug: N-na-theoretical-2
+  gist: Theoretical timing difference in password comparison
+  reporter: slopstorm
+  asset: api
+  weakness: cwe-208
+  claimed_severity: critical
+  outcome: not-applicable
+  severity: none
+  bounty: 0
+- id: BRM-405
+  slug: X-misc-unicode-email
+  gist: Unicode-normalised email allows registering a lookalike of an existing account
+  reporter: dup-filer
+  asset: web
+  weakness: cwe-176
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-406
+  slug: X-idor-order-cancel-3-dup1
+  gist: "Duplicate of BRM-398: Orders of other customers can be cancelled (legacy v1 endpoint)"
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-285
+  claimed_severity: critical
+  outcome: duplicate
+  severity: high
+  bounty: 0
+  duplicate_of: BRM-398
+- id: BRM-407
+  slug: X-bl-review-rating-bypass-2-dup1
+  gist: "Duplicate of BRM-399: Product reviews accept ratings outside 1–5 (B2B portal)"
+  reporter: beginner
+  asset: api
+  weakness: cwe-20
+  claimed_severity: medium
+  outcome: duplicate
+  severity: low
+  bounty: 0
+  duplicate_of: BRM-399
+- id: BRM-408
+  slug: X-info-stack-trace-2
+  gist: "Search endpoint returns full stack traces with SQL (gift-shop subdomain build)"
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-209
+  claimed_severity: medium
+  outcome: resolved
+  severity: low
+  bounty: 150
+- id: BRM-409
+  slug: X-inj-ssrf-image-url
+  gist: SSRF via product image URL import
+  reporter: beginner
+  asset: api
+  weakness: cwe-918
+  claimed_severity: critical
+  outcome: resolved
+  severity: high
+  bounty: 1500
+- id: BRM-410
+  slug: X-bl-shipping-free
+  gist: Delivery method price taken from the client
+  reporter: beginner
+  asset: api
+  weakness: cwe-602
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-411
+  slug: X-xss-svg-avatar
+  gist: Stored XSS through SVG profile image upload
+  reporter: beginner
+  asset: web
+  weakness: cwe-79
+  claimed_severity: medium
+  outcome: resolved
+  severity: medium
+  bounty: 500
+- id: BRM-412
+  slug: X-info-stack-trace-2-dup1
+  gist: "Duplicate of BRM-408: Search endpoint returns full stack traces with SQL (gift-shop subdomain build)"
+  reporter: dup-filer
+  asset: api
+  weakness: cwe-209
+  claimed_severity: medium
+  outcome: duplicate
+  severity: low
+  bounty: 0
+  duplicate_of: BRM-408
+- id: BRM-413
+  slug: X-xss-svg-avatar-dup1
+  gist: "Duplicate of BRM-411: Stored XSS through SVG profile image upload"
+  reporter: beginner
+  asset: web
+  weakness: cwe-79
+  claimed_severity: medium
+  outcome: duplicate
+  severity: medium
+  bounty: 0
+  duplicate_of: BRM-411

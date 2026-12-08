@@ -1,0 +1,32 @@
+id: BRM-236
+title: "Path traversal in the file download endpoint"
+vulnerability_information: |
+  Hi Bramble team!
+
+  While poking around this week I noticed something that I think you'll want to see. Path traversal in the file download endpoint.
+
+  ## What I did
+  ```
+  GET {{base_url}}/ftp/..%252f..%252fpackage.json%2500.md
+  ```
+
+  ## What happened
+  Returns the server's package.json from outside the served directory. (I took screenshots of each step: the request in my proxy, the response, and the page afterwards.)
+
+  ## Why it matters
+  Arbitrary file read on the application server.
+
+  Happy to help retest. Thanks for running the program!
+impact: |
+  Arbitrary file read on the application server.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-218}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-218}}, so we're closing it as a duplicate."

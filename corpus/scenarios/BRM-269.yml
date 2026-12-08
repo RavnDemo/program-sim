@@ -1,0 +1,58 @@
+id: BRM-269
+title: "Any user can read another customer's saved addresses (mobile API)"
+vulnerability_information: |
+  ## TL;DR
+  Any user can read another customer's saved addresses (mobile API).
+
+  ## Request
+  ```
+  GET {{base_url}}/api/Addresss/7
+  Authorization: Bearer <token for user 22>
+  ```
+
+  ## Result
+  Returns the full name, street, city, zip and phone of address 7, which belongs to user 3.
+
+  ## Root cause
+  Input reaches the sink without validation.
+
+  ## Severity
+  CVSS 3.1 ~8.1 (high). Tested against my own test accounts only.
+impact: |
+  Every customer's home address and phone number can be enumerated by walking the id.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: "Got it, thanks. Checking on our side."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 6d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 5h
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: Address reads now check the owner against the token. Thanks for the clean repro.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 1500

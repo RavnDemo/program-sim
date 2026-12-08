@@ -1,0 +1,33 @@
+id: BRM-242
+title: "Saved payment card details readable across accounts"
+vulnerability_information: |
+  Hello Bramble security,
+
+  Saved payment card details readable across accounts.
+
+  **Request**
+  ```
+  GET {{base_url}}/api/Cards/4
+  Authorization: Bearer <token for user 22>
+  ```
+
+  **Result**
+  Returns cardholder name, card number (last 4 shown, full number in `cardNum`) and expiry of another user's card.
+
+  **Impact**
+  Full card numbers and expiry dates of other customers are exposed.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  Full card numbers and expiry dates of other customers are exposed.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-226}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-226}}, so we're closing it as a duplicate."

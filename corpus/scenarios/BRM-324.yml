@@ -1,0 +1,36 @@
+id: BRM-324
+title: "CRITICAL: Search API can be called many times!!!"
+vulnerability_information: |
+  Dear Bramble Market Security Team,
+
+  I am writing to report a **CRITICAL** vulnerability in your application.
+
+  ## Summary
+  Search API can be called many times.
+
+  ## Steps to Reproduce
+  I made 1,000 search requests in a minute.
+
+  ## Observed Result
+  This proves the system is vulnerable.
+
+  ## Remediation
+  - Validate all input
+  - Implement proper access control
+  - Use a WAF
+  - Follow OWASP Top 10
+
+  Please let me know about the bounty. Thank you.
+impact: |
+  Full compromise of the platform.
+timeline:
+  - after: 6h
+    by: team
+    do: state
+    state: needs-more-info
+    message: "Could you share a working proof of concept and the impact you observed?"
+  - after: 7d
+    by: team
+    do: state
+    state: not-applicable
+    message: "Closing as we haven't heard back and couldn't reproduce an impact. Happy to reopen with a PoC."

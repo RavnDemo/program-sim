@@ -1,0 +1,29 @@
+id: BRM-273
+title: "[P1] Storefront slows down under 10,000 requests per second - URGENT"
+vulnerability_information: |
+  🚨 Security Alert 🚨
+
+  I have identified a serious vulnerability in Bramble Market.
+
+  **Vulnerability:** Storefront slows down under 10,000 requests per second
+  **Severity:** P1 / Critical
+
+  **Proof:**
+  I ran a load test with 10,000 requests per second and pages took 12 seconds to load.
+
+  This proves the system is vulnerable.
+
+  **Recommendation:**
+  1. Patch immediately
+  2. Conduct a full security audit
+  3. Implement defense in depth
+
+  Kindly let me know the bounty amount for this finding. Regards.
+impact: |
+  Full compromise of the platform.
+timeline:
+  - after: 2d
+    by: team
+    do: state
+    state: not-applicable
+    message: "Denial of service and load testing are out of scope. Please don't load-test production."

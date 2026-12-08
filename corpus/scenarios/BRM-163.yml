@@ -1,0 +1,49 @@
+id: BRM-163
+title: "Database backup downloadable from a predictable path (legacy v1 endpoint)"
+vulnerability_information: |
+  ## TL;DR
+  Database backup downloadable from a predictable path (legacy v1 endpoint).
+
+  ## Request
+  ```
+  GET {{base_url}}/backup/bramble-2026-11-30.sqlite
+  ```
+
+  ## Result
+  A full SQLite copy of the production database, including password hashes.
+
+  ## Root cause
+  Input reaches the sink without validation.
+
+  ## Severity
+  CVSS 3.1 ~9.8 (critical). Tested against my own test accounts only.
+impact: |
+  Complete customer data breach.
+timeline:
+  - after: 45m
+    by: team
+    do: comment
+    message: Thanks for the clear write-up. Reproducing.
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, critical. Owner: storefront team."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: critical
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: "Backups moved off the web root; the file was removed and credentials rotated."
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 3000

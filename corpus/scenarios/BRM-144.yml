@@ -1,0 +1,34 @@
+id: BRM-144
+title: "Wallet top-up credits the requested amount, not the charged amount (gift-shop subdomain build)"
+vulnerability_information: |
+  Hello Bramble security,
+
+  Wallet top-up credits the requested amount, not the charged amount (gift-shop subdomain build).
+
+  **Request**
+  ```
+  PUT {{base_url}}/rest/wallet/balance
+  {"balance": 1000, "paymentId": 3}
+  (payment card charged 0.01)
+  ```
+
+  **Result**
+  Wallet shows +1000 while the card statement shows a 0.01 charge.
+
+  **Impact**
+  Unlimited store credit for a cent.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  Unlimited store credit for a cent.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-131}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-131}}, so we're closing it as a duplicate."

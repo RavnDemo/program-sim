@@ -1,0 +1,53 @@
+id: BRM-402
+title: "Photo wall exposes uploader email in image metadata (legacy v1 endpoint)"
+vulnerability_information: |
+  Hello Bramble security,
+
+  Photo wall exposes uploader email in image metadata (legacy v1 endpoint).
+
+  **Request**
+  ```
+  Download any image from {{base_url}}/#/photo-wall and read its EXIF.
+  ```
+
+  **Result**
+  The uploader's email address is in the Artist field.
+
+  **Impact**
+  Customer emails are harvestable from public photos.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  Customer emails are harvestable from public photos.
+timeline:
+  - after: 45m
+    by: team
+    do: comment
+    message: "Thanks — looking into this now."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-200. Rating low."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 15m
+    by: team
+    do: comment
+    message: "We've rated this low rather than medium: it needs user interaction."
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: "Metadata is stripped on upload; existing images were cleaned."
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 150

@@ -1,0 +1,42 @@
+id: BRM-214
+title: "CI workflow prints a deploy token in public build logs (mobile API)"
+vulnerability_information: |
+  CI workflow prints a deploy token in public build logs (mobile API).
+
+  ```
+  Open the public CI log for any recent build of {{source_url}}; step "deploy" echoes `DEPLOY_TOKEN`.
+  ```
+
+  The token is visible in plain text.
+
+  Severity: high. Repro'd twice on fresh accounts.
+impact: |
+  Anyone could deploy to Bramble's storefront.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    message: "Received, thank you. We'll update you shortly."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: "Token rotated, the echo removed, and log masking turned on."
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 1500

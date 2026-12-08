@@ -1,0 +1,44 @@
+id: BRM-196
+title: "JWT stays valid after logout and password change (regression after the latest release)"
+vulnerability_information: |
+  JWT stays valid after logout and password change (regression after the latest release).
+
+  ```
+  Log in, copy the token, log out, change the password, then:
+  GET {{base_url}}/rest/user/whoami
+  Authorization: Bearer <old token>
+  ```
+
+  The old token still authenticates for its full 6-hour lifetime.
+
+  Severity: medium. Repro'd twice on fresh accounts.
+impact: |
+  A stolen token cannot be killed by the user.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: "Thanks — looking into this now."
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, medium. Owner: storefront team."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: Tokens now carry a session version that logout and password change bump.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 500

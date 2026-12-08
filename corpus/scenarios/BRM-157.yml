@@ -1,0 +1,29 @@
+id: BRM-157
+title: "[P1] NFT wallet signature can be replayed - URGENT"
+vulnerability_information: |
+  🚨 Security Alert 🚨
+
+  I have identified a serious vulnerability in Bramble Market.
+
+  **Vulnerability:** NFT wallet signature can be replayed
+  **Severity:** P1 / Critical
+
+  **Proof:**
+  The NFT wallet page accepts a replayed signature.
+
+  This proves the system is vulnerable.
+
+  **Recommendation:**
+  1. Patch immediately
+  2. Conduct a full security audit
+  3. Implement defense in depth
+
+  Kindly let me know the bounty amount for this finding. Regards.
+impact: |
+  Full compromise of the platform.
+timeline:
+  - after: 5d
+    by: team
+    do: state
+    state: not-applicable
+    message: "Web3, NFT and wallet features are out of scope."

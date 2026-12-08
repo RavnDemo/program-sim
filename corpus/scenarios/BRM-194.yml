@@ -1,0 +1,22 @@
+id: BRM-194
+title: "Text injection in the 404 page"
+vulnerability_information: |
+  Hi team,
+
+  The 404 page echoes the requested path as text.
+
+  Steps: open {{base_url}} and inspect the response.
+
+  Recommendation: fix this as a best practice.
+impact: |
+  Could make other attacks easier.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: Thanks for the clear write-up. Reproducing.
+  - after: 4h
+    by: team
+    do: state
+    state: informative
+    message: Plain-text reflection without markup is not exploitable. Informative.

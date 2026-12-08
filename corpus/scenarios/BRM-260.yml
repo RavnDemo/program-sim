@@ -1,0 +1,48 @@
+id: BRM-260
+title: "Feedback captcha answer can be reused indefinitely"
+vulnerability_information: |
+  ## Summary
+  Feedback captcha answer can be reused indefinitely.
+
+  ## Steps to reproduce
+  ```
+  Solve one captcha, then reuse the same captchaId and answer in 500 POSTs to /api/Feedbacks.
+  ```
+
+  ## Observed
+  All 500 succeed.
+
+  ## Impact
+  Automated spam through the feedback form.
+
+  Tested with two accounts I own. Let me know if anything is unclear.
+impact: |
+  Automated spam through the feedback form.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    message: "Received, thank you. We'll update you shortly."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: Captchas are single-use and expire after 5 minutes.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 150

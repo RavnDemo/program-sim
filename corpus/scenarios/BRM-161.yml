@@ -1,0 +1,31 @@
+id: BRM-161
+title: "Critical Security Issue: Text injection in the 404 page"
+vulnerability_information: |
+  Dear Bramble Market Security Team,
+
+  I am writing to report a **CRITICAL** vulnerability in your application.
+
+  ## Summary
+  Text injection in the 404 page.
+
+  ## Steps to Reproduce
+  Visit {{base_url}} and observe: The 404 page echoes the requested path as text.
+
+  ## Observed Result
+  The 404 page echoes the requested path as text.
+
+  ## Remediation
+  - Validate all input
+  - Implement proper access control
+  - Use a WAF
+  - Follow OWASP Top 10
+
+  Please let me know about the bounty. Thank you.
+impact: |
+  An attacker could exploit this to compromise users.
+timeline:
+  - after: 3d
+    by: team
+    do: state
+    state: informative
+    message: Plain-text reflection without markup is not exploitable. Informative.

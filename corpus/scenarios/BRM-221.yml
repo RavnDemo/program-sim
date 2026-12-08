@@ -1,0 +1,55 @@
+id: BRM-221
+title: "Reflected XSS in the order tracking page (regression after the latest release)"
+vulnerability_information: |
+  Hi, I am new to bug bounty so sorry if this is wrong.
+
+  I think I found a bug: reflected xss in the order tracking page (regression after the latest release).
+
+  I did this:
+  {{base_url}}/#/track-result?id=<iframe src="javascript:alert(document.domain)">
+
+  and the payload executes when the link is opened.
+
+  I think this is high severity because it is a security problem. Please let me know if you need more.
+impact: |
+  A crafted link runs script in a victim's Bramble session.
+timeline:
+  - after: 1d
+    by: team
+    do: state
+    state: needs-more-info
+    message: "Thanks. We couldn't reproduce from the description — could you share the exact request and the response you got?"
+  - after: 1d
+    by: reporter
+    do: comment
+    message: |
+      Sorry about that, here is the exact request:
+
+      ```
+      {{base_url}}/#/track-result?id=<iframe src="javascript:alert(document.domain)">
+      ```
+
+      I ran it again today with a fresh account and it still works.
+  - after: 1d
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 30m
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced with the new details, thank you. Triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 6d
+    by: team
+    do: state
+    state: resolved
+    message: The id is encoded and validated against the order id format.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 500

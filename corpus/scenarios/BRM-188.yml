@@ -1,0 +1,18 @@
+id: BRM-188
+title: "No rate limiting on newsletter signup"
+vulnerability_information: |
+  Hi team,
+
+  Newsletter signups can be submitted rapidly without throttling.
+
+  Steps: open {{base_url}} and inspect the response.
+
+  Recommendation: fix this as a best practice.
+impact: |
+  Could make other attacks easier.
+timeline:
+  - after: 1d
+    by: team
+    do: state
+    state: informative
+    message: There is no security impact shown beyond noise. Informative.

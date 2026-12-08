@@ -1,0 +1,16 @@
+id: BRM-371
+title: "Theoretical timing difference in password comparison"
+vulnerability_information: |
+  Hello,
+
+  The password comparison might not be constant time.
+
+  I think this is a security issue for Bramble Market.
+impact: |
+  Users could be affected.
+timeline:
+  - after: 2d
+    by: team
+    do: state
+    state: not-applicable
+    message: "No measurable difference was shown; theoretical issues without a PoC are not applicable."

@@ -1,0 +1,33 @@
+id: BRM-406
+title: "Orders of other customers can be cancelled (legacy v1 endpoint)"
+vulnerability_information: |
+  Hello Bramble security,
+
+  Orders of other customers can be cancelled (legacy v1 endpoint).
+
+  **Request**
+  ```
+  PATCH {{base_url}}/rest/order/5267-f9cd5882f54c75a3/cancel
+  Authorization: Bearer <token for user 22>
+  ```
+
+  **Result**
+  Another customer's pending order moves to `cancelled` and its stock is released.
+
+  **Impact**
+  Any customer can cancel any pending order if they know or guess its id.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  Any customer can cancel any pending order if they know or guess its id.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-398}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-398}}, so we're closing it as a duplicate."

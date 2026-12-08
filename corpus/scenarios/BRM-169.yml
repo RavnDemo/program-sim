@@ -1,0 +1,21 @@
+id: BRM-169
+title: "Staging host exposes a login page"
+vulnerability_information: |
+  Hello,
+
+  A staging login page is reachable on a staging hostname.
+
+  I think this is a security issue for Bramble Market.
+impact: |
+  Users could be affected.
+timeline:
+  - after: 6h
+    by: team
+    do: state
+    state: needs-more-info
+    message: "Could you share a working proof of concept and the impact you observed?"
+  - after: 7d
+    by: team
+    do: state
+    state: not-applicable
+    message: "Closing as we haven't heard back and couldn't reproduce an impact. Happy to reopen with a PoC."

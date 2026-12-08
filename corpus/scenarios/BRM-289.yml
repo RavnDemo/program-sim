@@ -1,0 +1,34 @@
+id: BRM-289
+title: "CRITICAL VULNERABILITY - NOSQL OPERATOR INJECTION IN ORDER TRACKING"
+vulnerability_information: |
+  🚨 Security Alert 🚨
+
+  I have identified a serious vulnerability in Bramble Market.
+
+  **Vulnerability:** NoSQL operator injection in order tracking
+  **Severity:** P1 / Critical
+
+  **Proof:**
+  GET {{base_url}}/rest/track-order/{"$ne":null}
+
+  Returns every order in the collection.
+
+  **Recommendation:**
+  1. Patch immediately
+  2. Conduct a full security audit
+  3. Implement defense in depth
+
+  Kindly let me know the bounty amount for this finding. Regards.
+impact: |
+  All orders, addresses and totals are readable.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-274}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-274}}, so we're closing it as a duplicate."

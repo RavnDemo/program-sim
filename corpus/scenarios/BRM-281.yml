@@ -1,0 +1,58 @@
+id: BRM-281
+title: "Deluxe membership features unlocked by setting a flag in the basket request (mobile API)"
+vulnerability_information: |
+  Hello Bramble security,
+
+  Deluxe membership features unlocked by setting a flag in the basket request (mobile API).
+
+  **Request**
+  ```
+  POST {{base_url}}/rest/basket/6/checkout
+  {"couponData":"","deluxe":true}
+  ```
+
+  **Result**
+  Free express delivery and deluxe-only items are applied to a non-deluxe account.
+
+  **Impact**
+  Paid membership benefits can be obtained for free.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  Paid membership benefits can be obtained for free.
+timeline:
+  - after: 5h
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-639. Rating medium."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 15m
+    by: team
+    do: comment
+    message: "We've rated this medium rather than high: the data exposed is limited."
+  - after: 3h
+    by: reporter
+    do: comment
+    message: "Understood, thanks for explaining the rating."
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: "Deluxe status is read from the account, not the request."
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 500

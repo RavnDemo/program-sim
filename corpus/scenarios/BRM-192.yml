@@ -1,0 +1,31 @@
+id: BRM-192
+title: "Password policy accepts single-character passwords (gift-shop subdomain build)"
+vulnerability_information: |
+  ## Summary
+  Password policy accepts single-character passwords (gift-shop subdomain build).
+
+  ## Steps to reproduce
+  ```
+  Register with password `a`.
+  ```
+
+  ## Observed
+  Registration succeeds.
+
+  ## Impact
+  Customers can pick trivially guessable passwords.
+
+  Tested with two accounts I own. Let me know if anything is unclear.
+impact: |
+  Customers can pick trivially guessable passwords.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-182}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-182}}, so we're closing it as a duplicate."

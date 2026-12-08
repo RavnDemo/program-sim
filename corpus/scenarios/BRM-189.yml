@@ -1,0 +1,31 @@
+id: BRM-189
+title: "CRITICAL VULNERABILITY - HSTS MAX-AGE TOO SHORT ON THE STOREFRONT"
+vulnerability_information: |
+  Dear Bramble Market Security Team,
+
+  I am writing to report a **CRITICAL** vulnerability in your application.
+
+  ## Summary
+  HSTS max-age too short on the storefront.
+
+  ## Steps to Reproduce
+  Visit {{base_url}} and observe: `Strict-Transport-Security: max-age=300` is far below the recommended one year.
+
+  ## Observed Result
+  `Strict-Transport-Security: max-age=300` is far below the recommended one year.
+
+  ## Remediation
+  - Validate all input
+  - Implement proper access control
+  - Use a WAF
+  - Follow OWASP Top 10
+
+  Please let me know about the bounty. Thank you.
+impact: |
+  An attacker could exploit this to compromise users.
+timeline:
+  - after: 3d
+    by: team
+    do: state
+    state: informative
+    message: "Noted for hardening; without a downgrade path this is best practice. Informative."

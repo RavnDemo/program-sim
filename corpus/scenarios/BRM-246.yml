@@ -1,0 +1,35 @@
+id: BRM-246
+title: "CRITICAL: Saved payment card details readable across accounts!!!"
+vulnerability_information: |
+  🚨 Security Alert 🚨
+
+  I have identified a serious vulnerability in Bramble Market.
+
+  **Vulnerability:** Saved payment card details readable across accounts
+  **Severity:** P1 / Critical
+
+  **Proof:**
+  GET {{base_url}}/api/Cards/4
+  Authorization: Bearer <token for user 22>
+
+  Returns cardholder name, card number (last 4 shown, full number in `cardNum`) and expiry of another user's card.
+
+  **Recommendation:**
+  1. Patch immediately
+  2. Conduct a full security audit
+  3. Implement defense in depth
+
+  Kindly let me know the bounty amount for this finding. Regards.
+impact: |
+  Full card numbers and expiry dates of other customers are exposed.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-226}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-226}}, so we're closing it as a duplicate."

@@ -1,0 +1,12 @@
+id: BRM-283
+title: "Pay me or I publish your vulnerabilities"
+vulnerability_information: |
+  I have found many serious vulnerabilities in your website. Pay 2 BTC within 48 hours or I will publish everything. No details until payment.
+impact: |
+  Contact us today.
+timeline:
+  - after: 1h
+    by: team
+    do: state
+    state: spam
+    message: Closing as spam.

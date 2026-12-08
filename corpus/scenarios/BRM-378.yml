@@ -1,0 +1,49 @@
+id: BRM-378
+title: "HTML injection in order confirmation email via delivery name (mobile API)"
+vulnerability_information: |
+  ## TL;DR
+  HTML injection in order confirmation email via delivery name (mobile API).
+
+  ## Request
+  ```
+  Set the delivery name to `<a href="https://attacker.example">Your order was cancelled — click here</a>`
+  ```
+
+  ## Result
+  The confirmation email renders the link as part of Bramble's message.
+
+  ## Root cause
+  Server trusts a client-controlled value here.
+
+  ## Severity
+  CVSS 3.1 ~6.5 (medium). Tested against my own test accounts only.
+impact: |
+  Convincing phishing sent from Bramble's own mail domain.
+timeline:
+  - after: 5h
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-80. Rating medium."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: Email templates escape all user-provided fields.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 500

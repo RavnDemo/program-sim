@@ -1,0 +1,29 @@
+id: BRM-241
+title: "[P1] Server version disclosed in X-Powered-By - URGENT"
+vulnerability_information: |
+  🚨 Security Alert 🚨
+
+  I have identified a serious vulnerability in Bramble Market.
+
+  **Vulnerability:** Server version disclosed in X-Powered-By
+  **Severity:** P1 / Critical
+
+  **Proof:**
+  Visit {{base_url}} and observe: `X-Powered-By: Express` is present on every response.
+
+  `X-Powered-By: Express` is present on every response.
+
+  **Recommendation:**
+  1. Patch immediately
+  2. Conduct a full security audit
+  3. Implement defense in depth
+
+  Kindly let me know the bounty amount for this finding. Regards.
+impact: |
+  An attacker could exploit this to compromise users.
+timeline:
+  - after: 3d
+    by: team
+    do: state
+    state: informative
+    message: Framework banners are not a vulnerability by themselves. Informative.

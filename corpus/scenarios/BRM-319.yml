@@ -1,0 +1,50 @@
+id: BRM-319
+title: "Any user can read another customer's saved addresses"
+vulnerability_information: |
+  ## TL;DR
+  Any user can read another customer's saved addresses.
+
+  ## Request
+  ```
+  GET {{base_url}}/api/Addresss/7
+  Authorization: Bearer <token for user 22>
+  ```
+
+  ## Result
+  Returns the full name, street, city, zip and phone of address 7, which belongs to user 3.
+
+  ## Root cause
+  Authorisation is checked on the route, not on the object.
+
+  ## Severity
+  CVSS 3.1 ~8.1 (high). Tested against my own test accounts only.
+impact: |
+  Every customer's home address and phone number can be enumerated by walking the id.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    message: "Received, thank you. We'll update you shortly."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, high. Owner: storefront team."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: Address reads now check the owner against the token. Thanks for the clean repro.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 1500

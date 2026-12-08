@@ -1,0 +1,32 @@
+id: BRM-357
+title: "Stored XSS through SVG profile image upload (mobile API)"
+vulnerability_information: |
+  Hello Bramble security,
+
+  Stored XSS through SVG profile image upload (mobile API).
+
+  **Request**
+  ```
+  Upload an SVG with an inline <script> as the profile image, then open the image URL.
+  ```
+
+  **Result**
+  Script executes on the Bramble origin.
+
+  **Impact**
+  A link to the avatar runs script in the victim's session.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  A link to the avatar runs script in the victim's session.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-348}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-348}}, so we're closing it as a duplicate."

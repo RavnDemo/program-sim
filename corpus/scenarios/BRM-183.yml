@@ -1,0 +1,16 @@
+id: BRM-183
+title: "Storefront slows down under 10,000 requests per second"
+vulnerability_information: |
+  Hello,
+
+  I ran a load test with 10,000 requests per second and pages took 12 seconds to load.
+
+  I think this is a security issue for Bramble Market.
+impact: |
+  Users could be affected.
+timeline:
+  - after: 1d
+    by: team
+    do: state
+    state: not-applicable
+    message: "Denial of service and load testing are out of scope. Please don't load-test production."

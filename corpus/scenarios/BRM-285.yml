@@ -1,0 +1,57 @@
+id: BRM-285
+title: "Account deletion without re-authentication"
+vulnerability_information: |
+  ## TL;DR
+  Account deletion without re-authentication.
+
+  ## Request
+  ```
+  DELETE {{base_url}}/api/Users/22 with only the session cookie.
+  ```
+
+  ## Result
+  Account deleted immediately.
+
+  ## Root cause
+  Server trusts a client-controlled value here.
+
+  ## Severity
+  CVSS 3.1 ~3.7 (low). Tested against my own test accounts only.
+impact: |
+  A CSRF or brief session access destroys the account.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: "Received, thank you. We'll update you shortly."
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, low. Owner: storefront team."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 4d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 5h
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: Deletion requires the password and a confirmation email.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 150

@@ -1,0 +1,57 @@
+id: BRM-211
+title: "Path traversal in the file download endpoint (legacy v1 endpoint)"
+vulnerability_information: |
+  ## TL;DR
+  Path traversal in the file download endpoint (legacy v1 endpoint).
+
+  ## Request
+  ```
+  GET {{base_url}}/ftp/..%252f..%252fpackage.json%2500.md
+  ```
+
+  ## Result
+  Returns the server's package.json from outside the served directory.
+
+  ## Root cause
+  Input reaches the sink without validation.
+
+  ## Severity
+  CVSS 3.1 ~8.1 (high). Tested against my own test accounts only.
+impact: |
+  Arbitrary file read on the application server.
+timeline:
+  - after: 45m
+    by: team
+    do: comment
+    message: Thanks for the clear write-up. Reproducing.
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-22. Rating high."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 4d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 5h
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: Paths are normalised and confined to the served directory before any extension check.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 1500

@@ -1,0 +1,34 @@
+id: BRM-279
+title: "CRITICAL: Reflected XSS in the order tracking page!!!"
+vulnerability_information: |
+  🚨 Security Alert 🚨
+
+  I have identified a serious vulnerability in Bramble Market.
+
+  **Vulnerability:** Reflected XSS in the order tracking page
+  **Severity:** P1 / Critical
+
+  **Proof:**
+  {{base_url}}/#/track-result?id=<iframe src="javascript:alert(document.domain)">
+
+  The payload executes when the link is opened.
+
+  **Recommendation:**
+  1. Patch immediately
+  2. Conduct a full security audit
+  3. Implement defense in depth
+
+  Kindly let me know the bounty amount for this finding. Regards.
+impact: |
+  A crafted link runs script in a victim's Bramble session.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-272}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-272}}, so we're closing it as a duplicate."

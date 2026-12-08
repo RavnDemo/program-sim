@@ -1,0 +1,14 @@
+id: BRM-198
+title: "Exclusive presale — BrambleCoin 10x guaranteed"
+vulnerability_information: |
+  Hello Bramble community!!
+
+  Get in early on the BrambleCoin presale. Guaranteed 10x returns. Send any amount to the wallet in my profile and receive bonus tokens instantly.
+impact: |
+  Contact us today.
+timeline:
+  - after: 1h
+    by: team
+    do: state
+    state: spam
+    message: Closing as spam.

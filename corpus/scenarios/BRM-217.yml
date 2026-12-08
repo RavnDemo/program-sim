@@ -1,0 +1,49 @@
+id: BRM-217
+title: "User enumeration via different password-reset responses at scale (B2B portal)"
+vulnerability_information: |
+  Hello Bramble security,
+
+  User enumeration via different password-reset responses at scale (B2B portal).
+
+  **Request**
+  ```
+  POST {{base_url}}/rest/user/reset-password for 10,000 addresses; responses differ for registered ones.
+  ```
+
+  **Result**
+  1,312 registered customer emails identified in 6 minutes.
+
+  **Impact**
+  Builds a target list for phishing and spraying.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  Builds a target list for phishing and spraying.
+timeline:
+  - after: 45m
+    by: team
+    do: comment
+    message: "Got it, thanks. Checking on our side."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, low. Owner: storefront team."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: Uniform responses and rate limiting on the reset endpoint.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 150

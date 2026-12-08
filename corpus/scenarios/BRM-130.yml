@@ -1,0 +1,42 @@
+id: BRM-130
+title: "Unicode-normalised email allows registering a lookalike of an existing account (mobile API)"
+vulnerability_information: |
+  Unicode-normalised email allows registering a lookalike of an existing account (mobile API).
+
+  ```
+  Register `admın@bramble.example` (dotless ı). Password reset for `admin@…` then mails the new account.
+  ```
+
+  Reset emails for the real admin go to the lookalike mailbox in one flow.
+
+  Severity: medium. Repro'd twice on fresh accounts.
+impact: |
+  Account takeover via reset for some addresses.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: Thanks for the clear write-up. Reproducing.
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-176. Rating medium."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: "Emails are normalised (NFKC + casefold) before uniqueness checks and lookups."
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 500

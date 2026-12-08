@@ -1,0 +1,48 @@
+id: BRM-358
+title: "Debug metrics endpoint shows customer emails in labels (mobile API)"
+vulnerability_information: |
+  ## Summary
+  Debug metrics endpoint shows customer emails in labels (mobile API).
+
+  ## Steps to reproduce
+  ```
+  GET {{base_url}}/debug/vars
+  ```
+
+  ## Observed
+  Per-user counters labelled with email addresses.
+
+  ## Impact
+  Customer email list exposed without authentication.
+
+  Tested with two accounts I own. Let me know if anything is unclear.
+impact: |
+  Customer email list exposed without authentication.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: "Received, thank you. We'll update you shortly."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, medium. Owner: storefront team."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: The debug endpoint is off in production.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 500

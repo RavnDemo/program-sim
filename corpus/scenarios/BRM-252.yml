@@ -1,0 +1,22 @@
+id: BRM-252
+title: "Missing Referrer-Policy header"
+vulnerability_information: |
+  Hi team,
+
+  No Referrer-Policy header is sent.
+
+  Steps: open {{base_url}} and inspect the response.
+
+  Recommendation: fix this as a best practice.
+impact: |
+  Could make other attacks easier.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: "Thanks — looking into this now."
+  - after: 4h
+    by: team
+    do: state
+    state: informative
+    message: Browsers default to strict-origin-when-cross-origin. Informative.

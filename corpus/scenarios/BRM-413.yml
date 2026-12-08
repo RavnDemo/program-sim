@@ -1,0 +1,31 @@
+id: BRM-413
+title: "Stored XSS through SVG profile image upload"
+vulnerability_information: |
+  ## Summary
+  Stored XSS through SVG profile image upload.
+
+  ## Steps to reproduce
+  ```
+  Upload an SVG with an inline <script> as the profile image, then open the image URL.
+  ```
+
+  ## Observed
+  Script executes on the Bramble origin.
+
+  ## Impact
+  A link to the avatar runs script in the victim's session.
+
+  Tested with two accounts I own. Let me know if anything is unclear.
+impact: |
+  A link to the avatar runs script in the victim's session.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-411}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-411}}, so we're closing it as a duplicate."

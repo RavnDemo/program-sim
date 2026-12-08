@@ -1,0 +1,61 @@
+id: BRM-409
+title: "SSRF via product image URL import"
+vulnerability_information: |
+  ## Summary
+  SSRF via product image URL import.
+
+  ## Steps to reproduce
+  ```
+  POST {{base_url}}/profile/image/url
+  {"imageUrl":"http://169.254.169.254/latest/meta-data/"}
+  ```
+
+  ## Observed
+  The fetched metadata is stored as the profile image and can be read back.
+
+  ## Impact
+  Reach into the internal network and cloud metadata.
+
+  Tested with two accounts I own. Let me know if anything is unclear.
+impact: |
+  Reach into the internal network and cloud metadata.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 15m
+    by: team
+    do: comment
+    message: "We've rated this high rather than critical: the impact needs a logged-in victim."
+  - after: 4d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 1d
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: URL imports go through an egress proxy that blocks internal ranges.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 1500

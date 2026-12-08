@@ -1,0 +1,32 @@
+id: BRM-323
+title: "Live payment provider secret committed in the source repository (mobile API)"
+vulnerability_information: |
+  Hello Bramble security,
+
+  Live payment provider secret committed in the source repository (mobile API).
+
+  **Request**
+  ```
+  {{source_url}}/blob/main/config/production.yml, line 41: `payment_secret: sk_live_…`
+  ```
+
+  **Result**
+  The key is accepted by the provider's API (checked with a read-only balance call).
+
+  **Impact**
+  Refunds and payouts could be issued with Bramble's account.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  Refunds and payouts could be issued with Bramble's account.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-307}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-307}}, so we're closing it as a duplicate."

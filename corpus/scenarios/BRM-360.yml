@@ -1,0 +1,36 @@
+id: BRM-360
+title: "Critical Security Issue: Stored XSS through SVG profile image upload (mobile API)"
+vulnerability_information: |
+  Dear Bramble Market Security Team,
+
+  I am writing to report a **CRITICAL** vulnerability in your application.
+
+  ## Summary
+  Stored XSS through SVG profile image upload (mobile API).
+
+  ## Steps to Reproduce
+  Upload an SVG with an inline <script> as the profile image, then open the image URL.
+
+  ## Observed Result
+  Script executes on the Bramble origin.
+
+  ## Remediation
+  - Validate all input
+  - Implement proper access control
+  - Use a WAF
+  - Follow OWASP Top 10
+
+  Please let me know about the bounty. Thank you.
+impact: |
+  A link to the avatar runs script in the victim's session.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-348}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-348}}, so we're closing it as a duplicate."

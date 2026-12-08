@@ -1,0 +1,51 @@
+id: BRM-131
+title: "Wallet top-up credits the requested amount, not the charged amount (gift-shop subdomain build)"
+vulnerability_information: |
+  ## TL;DR
+  Wallet top-up credits the requested amount, not the charged amount (gift-shop subdomain build).
+
+  ## Request
+  ```
+  PUT {{base_url}}/rest/wallet/balance
+  {"balance": 1000, "paymentId": 3}
+  (payment card charged 0.01)
+  ```
+
+  ## Result
+  Wallet shows +1000 while the card statement shows a 0.01 charge.
+
+  ## Root cause
+  The check exists in the UI only.
+
+  ## Severity
+  CVSS 3.1 ~9.8 (critical). Tested against my own test accounts only.
+impact: |
+  Unlimited store credit for a cent.
+timeline:
+  - after: 5h
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, critical. Owner: storefront team."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: critical
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: Top-ups credit the amount actually captured by the payment provider.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 3000

@@ -1,0 +1,61 @@
+id: BRM-245
+title: "Internal package name unclaimed on the public registry"
+vulnerability_information: |
+  ## TL;DR
+  Internal package name unclaimed on the public registry.
+
+  ## Request
+  ```
+  `@bramble/pricing-utils` is listed in package.json without a scope registry pin, and the name is unclaimed publicly.
+  ```
+
+  ## Result
+  A build without the private registry config would install a public package of that name.
+
+  ## Root cause
+  Authorisation is checked on the route, not on the object.
+
+  ## Severity
+  CVSS 3.1 ~6.5 (medium). Tested against my own test accounts only.
+impact: |
+  Code execution in Bramble's build if anyone registers the name.
+timeline:
+  - after: 3h
+    by: team
+    do: state
+    state: needs-more-info
+    message: "Thanks. We couldn't reproduce from the description — could you share the exact request and the response you got?"
+  - after: 1d
+    by: reporter
+    do: comment
+    message: |
+      Sorry about that, here is the exact request:
+
+      ```
+      `@bramble/pricing-utils` is listed in package.json without a scope registry pin, and the name is unclaimed publicly.
+      ```
+
+      I ran it again today with a fresh account and it still works.
+  - after: 1d
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 30m
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced with the new details, thank you. Triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 6d
+    by: team
+    do: state
+    state: resolved
+    message: Scope pinned to the private registry and the public name reserved.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 500

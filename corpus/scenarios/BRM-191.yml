@@ -1,0 +1,31 @@
+id: BRM-191
+title: "CRITICAL: Password field allows browser autocomplete!!!"
+vulnerability_information: |
+  Dear Bramble Market Security Team,
+
+  I am writing to report a **CRITICAL** vulnerability in your application.
+
+  ## Summary
+  Password field allows browser autocomplete.
+
+  ## Steps to Reproduce
+  Visit {{base_url}} and observe: The login form does not set autocomplete=off on the password field.
+
+  ## Observed Result
+  The login form does not set autocomplete=off on the password field.
+
+  ## Remediation
+  - Validate all input
+  - Implement proper access control
+  - Use a WAF
+  - Follow OWASP Top 10
+
+  Please let me know about the bounty. Thank you.
+impact: |
+  An attacker could exploit this to compromise users.
+timeline:
+  - after: 4h
+    by: team
+    do: state
+    state: informative
+    message: Password managers are a good thing. Informative.

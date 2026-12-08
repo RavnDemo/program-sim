@@ -1,0 +1,12 @@
+id: BRM-147
+title: "test test asdf"
+vulnerability_information: |
+  asdf asdf test 123 please ignore lkjhlkjh
+impact: |
+  Contact us today.
+timeline:
+  - after: 8h
+    by: team
+    do: state
+    state: spam
+    message: Closing as spam.

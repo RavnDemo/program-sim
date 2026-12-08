@@ -1,0 +1,50 @@
+id: BRM-165
+title: "Negative basket quantity reduces the order total below zero (gift-shop subdomain build)"
+vulnerability_information: |
+  Hi Bramble team!
+
+  While poking around this week I noticed something that I think you'll want to see. Negative basket quantity reduces the order total below zero (gift-shop subdomain build).
+
+  ## What I did
+  ```
+  PUT {{base_url}}/api/BasketItems/12
+  {"quantity": -50}
+  ```
+
+  ## What happened
+  Checkout total becomes negative and the difference is credited to the wallet. (I took screenshots of each step: the request in my proxy, the response, and the page afterwards.)
+
+  ## Why it matters
+  Customers can mint wallet credit and buy items for free.
+
+  Happy to help retest. Thanks for running the program!
+impact: |
+  Customers can mint wallet credit and buy items for free.
+timeline:
+  - after: 45m
+    by: team
+    do: comment
+    message: "Received, thank you. We'll update you shortly."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, high. Owner: storefront team."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: "Quantities are validated server-side (1–5) on every write."
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 1500

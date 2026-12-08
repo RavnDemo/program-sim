@@ -1,0 +1,32 @@
+id: BRM-313
+title: "Saved payment card details readable across accounts (B2B portal)"
+vulnerability_information: |
+  ## Summary
+  Saved payment card details readable across accounts (B2B portal).
+
+  ## Steps to reproduce
+  ```
+  GET {{base_url}}/api/Cards/4
+  Authorization: Bearer <token for user 22>
+  ```
+
+  ## Observed
+  Returns cardholder name, card number (last 4 shown, full number in `cardNum`) and expiry of another user's card.
+
+  ## Impact
+  Full card numbers and expiry dates of other customers are exposed.
+
+  Tested with two accounts I own. Let me know if anything is unclear.
+impact: |
+  Full card numbers and expiry dates of other customers are exposed.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-300}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-300}}, so we're closing it as a duplicate."

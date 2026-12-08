@@ -1,0 +1,42 @@
+id: BRM-330
+title: "JWT signing secret is a dictionary word"
+vulnerability_information: |
+  JWT signing secret is a dictionary word.
+
+  ```
+  The HS256 secret in {{source_url}} (lib/insecurity) cracks in seconds with a wordlist; forged tokens are accepted.
+  ```
+
+  A forged token for the admin account works against production.
+
+  Severity: critical. Repro'd twice on fresh accounts.
+impact: |
+  Forge a session for any user.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: "Thanks — looking into this now."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: critical
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: "Signing moved to RS256 with a key in the secret store; all sessions invalidated."
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 3000

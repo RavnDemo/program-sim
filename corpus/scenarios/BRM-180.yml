@@ -1,0 +1,42 @@
+id: BRM-180
+title: "No rate limiting on login enables credential spraying"
+vulnerability_information: |
+  No rate limiting on login enables credential spraying.
+
+  ```
+  POST {{base_url}}/rest/user/login  ×5,000 in 4 minutes, rotating 50 common passwords over 100 known emails
+  ```
+
+  No throttling, no lockout, no captcha. Two weak accounts were found during the test (test accounts only).
+
+  Severity: medium. Repro'd twice on fresh accounts.
+impact: |
+  Practical password spraying against every customer account.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: Thanks for the clear write-up. Reproducing.
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-307. Rating medium."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: "Login is rate-limited per IP and per account, with a captcha after repeated failures."
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 500

@@ -1,0 +1,59 @@
+id: BRM-290
+title: "Password reset link built from the Host header"
+vulnerability_information: |
+  ## TL;DR
+  Password reset link built from the Host header.
+
+  ## Request
+  ```
+  POST {{base_url}}/rest/user/reset-password
+  Host: attacker.example
+  {"email":"victim@bramble.example"}
+  ```
+
+  ## Result
+  The victim receives a reset link pointing at attacker.example with a valid token.
+
+  ## Root cause
+  The check exists in the UI only.
+
+  ## Severity
+  CVSS 3.1 ~8.1 (high). Tested against my own test accounts only.
+impact: |
+  One click by the victim hands the reset token to the attacker.
+timeline:
+  - after: 5h
+    by: team
+    do: comment
+    message: "Received, thank you. We'll update you shortly."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, high. Owner: storefront team."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 4d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 1d
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 4d
+    by: team
+    do: state
+    state: resolved
+    message: Reset links are built from the configured base URL only.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 1500

@@ -1,0 +1,50 @@
+id: BRM-333
+title: "Delivery method price taken from the client (mobile API)"
+vulnerability_information: |
+  ## TL;DR
+  Delivery method price taken from the client (mobile API).
+
+  ## Request
+  ```
+  PUT {{base_url}}/rest/basket/6/checkout
+  {"deliveryMethodId":1,"deliveryPrice":0}
+  ```
+
+  ## Result
+  Express delivery is applied with a price of 0.
+
+  ## Root cause
+  Server trusts a client-controlled value here.
+
+  ## Severity
+  CVSS 3.1 ~6.5 (medium). Tested against my own test accounts only.
+impact: |
+  Paid delivery options can be had for free.
+timeline:
+  - after: 5h
+    by: team
+    do: comment
+    message: "Got it, thanks. Checking on our side."
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-602. Rating medium."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: Delivery prices are computed server-side from the method id.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 500

@@ -1,0 +1,51 @@
+id: BRM-387
+title: "Wallet top-up credits the requested amount, not the charged amount"
+vulnerability_information: |
+  Hi Bramble team!
+
+  While poking around this week I noticed something that I think you'll want to see. Wallet top-up credits the requested amount, not the charged amount.
+
+  ## What I did
+  ```
+  PUT {{base_url}}/rest/wallet/balance
+  {"balance": 1000, "paymentId": 3}
+  (payment card charged 0.01)
+  ```
+
+  ## What happened
+  Wallet shows +1000 while the card statement shows a 0.01 charge. (I took screenshots of each step: the request in my proxy, the response, and the page afterwards.)
+
+  ## Why it matters
+  Unlimited store credit for a cent.
+
+  Happy to help retest. Thanks for running the program!
+impact: |
+  Unlimited store credit for a cent.
+timeline:
+  - after: 45m
+    by: team
+    do: comment
+    message: Thanks for the clear write-up. Reproducing.
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-840. Rating critical."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: critical
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: Top-ups credit the amount actually captured by the payment provider.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 3000

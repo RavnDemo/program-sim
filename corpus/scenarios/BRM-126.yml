@@ -1,0 +1,22 @@
+id: BRM-126
+title: "Missing Content-Security-Policy header"
+vulnerability_information: |
+  Hi team,
+
+  The main site does not send a Content-Security-Policy header.
+
+  Steps: open {{base_url}} and inspect the response.
+
+  Recommendation: fix this as a best practice.
+impact: |
+  Could make other attacks easier.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 1d
+    by: team
+    do: state
+    state: informative
+    message: "A CSP is on our roadmap, but on its own a missing header is not a vulnerability. Closing as informative."

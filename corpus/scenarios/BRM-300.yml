@@ -1,0 +1,58 @@
+id: BRM-300
+title: "Saved payment card details readable across accounts (B2B portal)"
+vulnerability_information: |
+  Hi Bramble team!
+
+  While poking around this week I noticed something that I think you'll want to see. Saved payment card details readable across accounts (B2B portal).
+
+  ## What I did
+  ```
+  GET {{base_url}}/api/Cards/4
+  Authorization: Bearer <token for user 22>
+  ```
+
+  ## What happened
+  Returns cardholder name, card number (last 4 shown, full number in `cardNum`) and expiry of another user's card. (I took screenshots of each step: the request in my proxy, the response, and the page afterwards.)
+
+  ## Why it matters
+  Full card numbers and expiry dates of other customers are exposed.
+
+  Happy to help retest. Thanks for running the program!
+impact: |
+  Full card numbers and expiry dates of other customers are exposed.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: Thanks for the clear write-up. Reproducing.
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-639. Rating high."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 15m
+    by: team
+    do: comment
+    message: "We've rated this high rather than critical: exploitation is constrained to one account at a time."
+  - after: 3h
+    by: reporter
+    do: comment
+    message: "Understood, thanks for explaining the rating."
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: Card endpoints are scoped to the owner and the full number is no longer returned at all.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 1500

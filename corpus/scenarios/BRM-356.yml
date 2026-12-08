@@ -1,0 +1,49 @@
+id: BRM-356
+title: "Complaint attachment size limit enforced only in the browser (legacy v1 endpoint)"
+vulnerability_information: |
+  ## TL;DR
+  Complaint attachment size limit enforced only in the browser (legacy v1 endpoint).
+
+  ## Request
+  ```
+  POST {{base_url}}/file-upload with a 300 MB file.
+  ```
+
+  ## Result
+  Upload accepted and stored.
+
+  ## Root cause
+  Server trusts a client-controlled value here.
+
+  ## Severity
+  CVSS 3.1 ~3.7 (low). Tested against my own test accounts only.
+impact: |
+  Disk exhaustion with a few requests.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, low. Owner: storefront team."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: Server-side 10 MB limit.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 150

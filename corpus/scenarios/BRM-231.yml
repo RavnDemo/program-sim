@@ -1,0 +1,59 @@
+id: BRM-231
+title: "JWT stays valid after logout and password change (B2B portal)"
+vulnerability_information: |
+  Hello Bramble security,
+
+  JWT stays valid after logout and password change (B2B portal).
+
+  **Request**
+  ```
+  Log in, copy the token, log out, change the password, then:
+  GET {{base_url}}/rest/user/whoami
+  Authorization: Bearer <old token>
+  ```
+
+  **Result**
+  The old token still authenticates for its full 6-hour lifetime.
+
+  **Impact**
+  A stolen token cannot be killed by the user.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  A stolen token cannot be killed by the user.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, medium. Owner: storefront team."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 15m
+    by: team
+    do: comment
+    message: "We've rated this medium rather than high: the data exposed is limited."
+  - after: 1d
+    by: reporter
+    do: comment
+    message: "Understood, thanks for explaining the rating."
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: Tokens now carry a session version that logout and password change bump.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 500

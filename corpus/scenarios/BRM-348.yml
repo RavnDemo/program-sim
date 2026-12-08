@@ -1,0 +1,42 @@
+id: BRM-348
+title: "Stored XSS through SVG profile image upload (mobile API)"
+vulnerability_information: |
+  Stored XSS through SVG profile image upload (mobile API).
+
+  ```
+  Upload an SVG with an inline <script> as the profile image, then open the image URL.
+  ```
+
+  Script executes on the Bramble origin.
+
+  Severity: medium. Repro'd twice on fresh accounts.
+impact: |
+  A link to the avatar runs script in the victim's session.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: "Got it, thanks. Checking on our side."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-79. Rating medium."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: "SVG uploads are rejected; images are served from a separate sandboxed domain."
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 500

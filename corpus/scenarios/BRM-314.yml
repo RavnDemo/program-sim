@@ -1,0 +1,49 @@
+id: BRM-314
+title: "Session token not rotated on login"
+vulnerability_information: |
+  ## TL;DR
+  Session token not rotated on login.
+
+  ## Request
+  ```
+  Set the `token` cookie before login, log in, compare.
+  ```
+
+  ## Result
+  The pre-login cookie value stays in use after login.
+
+  ## Root cause
+  The check exists in the UI only.
+
+  ## Severity
+  CVSS 3.1 ~6.5 (medium). Tested against my own test accounts only.
+impact: |
+  An attacker who can plant a cookie can ride the victim's session.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: "Got it, thanks. Checking on our side."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-384. Rating medium."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: A fresh token is issued at every login.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 500

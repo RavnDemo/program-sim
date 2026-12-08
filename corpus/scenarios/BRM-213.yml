@@ -1,0 +1,49 @@
+id: BRM-213
+title: "Change-password page can be framed (B2B portal)"
+vulnerability_information: |
+  Hello Bramble security,
+
+  Change-password page can be framed (B2B portal).
+
+  **Request**
+  ```
+  Frame {{base_url}}/#/privacy-security/change-password in an attacker page and overlay the form.
+  ```
+
+  **Result**
+  The page renders in the frame; with the current password autofilled the submit can be clickjacked.
+
+  **Impact**
+  Password change through a clickjacking lure.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  Password change through a clickjacking lure.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: "Thanks — looking into this now."
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 4d
+    by: team
+    do: state
+    state: resolved
+    message: frame-ancestors none on all authenticated pages.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 150

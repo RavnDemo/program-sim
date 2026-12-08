@@ -1,0 +1,49 @@
+id: BRM-186
+title: "Database backup downloadable from a predictable path"
+vulnerability_information: |
+  Hi Bramble team!
+
+  While poking around this week I noticed something that I think you'll want to see. Database backup downloadable from a predictable path.
+
+  ## What I did
+  ```
+  GET {{base_url}}/backup/bramble-2026-11-30.sqlite
+  ```
+
+  ## What happened
+  A full SQLite copy of the production database, including password hashes. (I took screenshots of each step: the request in my proxy, the response, and the page afterwards.)
+
+  ## Why it matters
+  Complete customer data breach.
+
+  Happy to help retest. Thanks for running the program!
+impact: |
+  Complete customer data breach.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: Thanks for the clear write-up. Reproducing.
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-530. Rating critical."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: critical
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: "Backups moved off the web root; the file was removed and credentials rotated."
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 3000

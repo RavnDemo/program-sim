@@ -1,0 +1,16 @@
+id: BRM-249
+title: "Staging host exposes a login page"
+vulnerability_information: |
+  Hello,
+
+  A staging login page is reachable on a staging hostname.
+
+  I think this is a security issue for Bramble Market.
+impact: |
+  Users could be affected.
+timeline:
+  - after: 1d
+    by: team
+    do: state
+    state: not-applicable
+    message: Staging hosts are out of scope.

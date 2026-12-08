@@ -1,0 +1,37 @@
+id: BRM-261
+title: "[P1] Stored XSS via product review author field (B2B portal) - URGENT"
+vulnerability_information: |
+  Dear Bramble Market Security Team,
+
+  I am writing to report a **CRITICAL** vulnerability in your application.
+
+  ## Summary
+  Stored XSS via product review author field (B2B portal).
+
+  ## Steps to Reproduce
+  POST {{base_url}}/api/Products/1/reviews
+  {"message":"ok","author":"<img src=x onerror=alert(document.domain)>"}
+
+  ## Observed Result
+  Script runs for every visitor of product 1.
+
+  ## Remediation
+  - Validate all input
+  - Implement proper access control
+  - Use a WAF
+  - Follow OWASP Top 10
+
+  Please let me know about the bounty. Thank you.
+impact: |
+  Session theft from any shopper who opens the product.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-254}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-254}}, so we're closing it as a duplicate."

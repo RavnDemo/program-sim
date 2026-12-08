@@ -1,0 +1,31 @@
+id: BRM-403
+title: "Complaint attachment size limit enforced only in the browser"
+vulnerability_information: |
+  ## Summary
+  Complaint attachment size limit enforced only in the browser.
+
+  ## Steps to reproduce
+  ```
+  POST {{base_url}}/file-upload with a 300 MB file.
+  ```
+
+  ## Observed
+  Upload accepted and stored.
+
+  ## Impact
+  Disk exhaustion with a few requests.
+
+  Tested with two accounts I own. Let me know if anything is unclear.
+impact: |
+  Disk exhaustion with a few requests.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-396}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-396}}, so we're closing it as a duplicate."

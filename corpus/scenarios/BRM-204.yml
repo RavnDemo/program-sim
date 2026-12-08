@@ -1,0 +1,12 @@
+id: BRM-204
+title: "test test asdf"
+vulnerability_information: |
+  asdf asdf test 123 please ignore lkjhlkjh
+impact: |
+  Contact us today.
+timeline:
+  - after: 1h
+    by: team
+    do: state
+    state: spam
+    message: Closing as spam.

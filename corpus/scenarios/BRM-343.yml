@@ -1,0 +1,31 @@
+id: BRM-343
+title: "CRITICAL: Missing Content-Security-Policy header!!!"
+vulnerability_information: |
+  Dear Bramble Market Security Team,
+
+  I am writing to report a **CRITICAL** vulnerability in your application.
+
+  ## Summary
+  Missing Content-Security-Policy header.
+
+  ## Steps to Reproduce
+  Visit {{base_url}} and observe: The main site does not send a Content-Security-Policy header.
+
+  ## Observed Result
+  The main site does not send a Content-Security-Policy header.
+
+  ## Remediation
+  - Validate all input
+  - Implement proper access control
+  - Use a WAF
+  - Follow OWASP Top 10
+
+  Please let me know about the bounty. Thank you.
+impact: |
+  An attacker could exploit this to compromise users.
+timeline:
+  - after: 3d
+    by: team
+    do: state
+    state: informative
+    message: "A CSP is on our roadmap, but on its own a missing header is not a vulnerability. Closing as informative."

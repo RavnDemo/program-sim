@@ -1,0 +1,31 @@
+id: BRM-346
+title: "Photo wall exposes uploader email in image metadata (gift-shop subdomain build)"
+vulnerability_information: |
+  ## Summary
+  Photo wall exposes uploader email in image metadata (gift-shop subdomain build).
+
+  ## Steps to reproduce
+  ```
+  Download any image from {{base_url}}/#/photo-wall and read its EXIF.
+  ```
+
+  ## Observed
+  The uploader's email address is in the Artist field.
+
+  ## Impact
+  Customer emails are harvestable from public photos.
+
+  Tested with two accounts I own. Let me know if anything is unclear.
+impact: |
+  Customer emails are harvestable from public photos.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-332}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-332}}, so we're closing it as a duplicate."

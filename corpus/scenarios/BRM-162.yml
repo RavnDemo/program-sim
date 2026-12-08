@@ -1,0 +1,35 @@
+id: BRM-162
+title: "CRITICAL VULNERABILITY - SERVER VERSION DISCLOSED IN X-POWERED-BY"
+vulnerability_information: |
+  Dear Bramble Market Security Team,
+
+  I am writing to report a **CRITICAL** vulnerability in your application.
+
+  ## Summary
+  Server version disclosed in X-Powered-By.
+
+  ## Steps to Reproduce
+  Visit {{base_url}} and observe: `X-Powered-By: Express` is present on every response.
+
+  ## Observed Result
+  `X-Powered-By: Express` is present on every response.
+
+  ## Remediation
+  - Validate all input
+  - Implement proper access control
+  - Use a WAF
+  - Follow OWASP Top 10
+
+  Please let me know about the bounty. Thank you.
+impact: |
+  An attacker could exploit this to compromise users.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: "Got it, thanks. Checking on our side."
+  - after: 1d
+    by: team
+    do: state
+    state: informative
+    message: Framework banners are not a vulnerability by themselves. Informative.

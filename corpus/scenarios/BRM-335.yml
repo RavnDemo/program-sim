@@ -1,0 +1,12 @@
+id: BRM-335
+title: "Bounty for finding your website"
+vulnerability_information: |
+  Hi, I found your website and it looks good. Do you give bounty for security research? Please send bounty to my PayPal. Thank you.
+impact: |
+  Contact us today.
+timeline:
+  - after: 8h
+    by: team
+    do: state
+    state: spam
+    message: Closing as spam.

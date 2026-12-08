@@ -1,0 +1,22 @@
+id: BRM-315
+title: "HTTP OPTIONS method enabled"
+vulnerability_information: |
+  Hi team,
+
+  The API answers OPTIONS with an Allow header.
+
+  Steps: open {{base_url}} and inspect the response.
+
+  Recommendation: fix this as a best practice.
+impact: |
+  Could make other attacks easier.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: "Received, thank you. We'll update you shortly."
+  - after: 6d
+    by: team
+    do: state
+    state: informative
+    message: That is how CORS preflight works. Informative.

@@ -1,0 +1,62 @@
+id: BRM-399
+title: "Product reviews accept ratings outside 1–5 (B2B portal)"
+vulnerability_information: |
+  Hi Bramble team!
+
+  While poking around this week I noticed something that I think you'll want to see. Product reviews accept ratings outside 1–5 (B2B portal).
+
+  ## What I did
+  ```
+  POST {{base_url}}/api/Feedbacks
+  {"comment":"x","rating":-100}
+  ```
+
+  ## What happened
+  The product's average rating drops sharply from one review. (I took screenshots of each step: the request in my proxy, the response, and the page afterwards.)
+
+  ## Why it matters
+  A single account can sink any product's rating.
+
+  Happy to help retest. Thanks for running the program!
+impact: |
+  A single account can sink any product's rating.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 15m
+    by: team
+    do: comment
+    message: "We've rated this low rather than medium: it needs user interaction."
+  - after: 6d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 5h
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 4d
+    by: team
+    do: state
+    state: resolved
+    message: "Ratings are validated to 1–5 server-side."
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 150

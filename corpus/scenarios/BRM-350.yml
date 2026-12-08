@@ -1,0 +1,62 @@
+id: BRM-350
+title: "CORS reflects any Origin with credentials on user endpoints"
+vulnerability_information: |
+  ## Summary
+  CORS reflects any Origin with credentials on user endpoints.
+
+  ## Steps to reproduce
+  ```
+  GET {{base_url}}/rest/user/whoami
+  Origin: https://attacker.example
+  Cookie: token=…
+  ```
+
+  ## Observed
+  `Access-Control-Allow-Origin: https://attacker.example` and `Access-Control-Allow-Credentials: true`.
+
+  ## Impact
+  Any website can read the logged-in user's profile.
+
+  Tested with two accounts I own. Let me know if anything is unclear.
+impact: |
+  Any website can read the logged-in user's profile.
+timeline:
+  - after: 5h
+    by: team
+    do: comment
+    message: "Thanks — looking into this now."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 15m
+    by: team
+    do: comment
+    message: "We've rated this medium rather than high: it needs user interaction."
+  - after: 4d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 1d
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: "CORS is restricted to Bramble's own origins."
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 500

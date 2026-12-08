@@ -1,0 +1,55 @@
+id: BRM-185
+title: "Live payment provider secret committed in the source repository"
+vulnerability_information: |
+  Hi, I am new to bug bounty so sorry if this is wrong.
+
+  I think I found a bug: live payment provider secret committed in the source repository.
+
+  I did this:
+  {{source_url}}/blob/main/config/production.yml, line 41: `payment_secret: sk_live_…`
+
+  and the key is accepted by the provider's API (checked with a read-only balance call).
+
+  I think this is high severity because it is a security problem. Please let me know if you need more.
+impact: |
+  Refunds and payouts could be issued with Bramble's account.
+timeline:
+  - after: 3h
+    by: team
+    do: state
+    state: needs-more-info
+    message: "Thanks. We couldn't reproduce from the description — could you share the exact request and the response you got?"
+  - after: 1d
+    by: reporter
+    do: comment
+    message: |
+      Sorry about that, here is the exact request:
+
+      ```
+      {{source_url}}/blob/main/config/production.yml, line 41: `payment_secret: sk_live_…`
+      ```
+
+      I ran it again today with a fresh account and it still works.
+  - after: 4h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 30m
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced with the new details, thank you. Triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 9d
+    by: team
+    do: state
+    state: resolved
+    message: "Key revoked, secret moved to the deployment environment, history purged."
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 1500

@@ -1,0 +1,32 @@
+id: BRM-286
+title: "Reflected XSS in the order tracking page"
+vulnerability_information: |
+  Hello Bramble security,
+
+  Reflected XSS in the order tracking page.
+
+  **Request**
+  ```
+  {{base_url}}/#/track-result?id=<iframe src="javascript:alert(document.domain)">
+  ```
+
+  **Result**
+  The payload executes when the link is opened.
+
+  **Impact**
+  A crafted link runs script in a victim's Bramble session.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  A crafted link runs script in a victim's Bramble session.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-272}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-272}}, so we're closing it as a duplicate."

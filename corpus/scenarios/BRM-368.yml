@@ -1,0 +1,49 @@
+id: BRM-368
+title: "Auth token passed in URL query for the chatbot widget (B2B portal)"
+vulnerability_information: |
+  ## TL;DR
+  Auth token passed in URL query for the chatbot widget (B2B portal).
+
+  ## Request
+  ```
+  Open the chatbot; the iframe URL contains `?token=<JWT>`.
+  ```
+
+  ## Result
+  The token appears in server logs and Referer headers to the CDN.
+
+  ## Root cause
+  Authorisation is checked on the route, not on the object.
+
+  ## Severity
+  CVSS 3.1 ~3.7 (low). Tested against my own test accounts only.
+impact: |
+  Session tokens leak to third parties.
+timeline:
+  - after: 5h
+    by: team
+    do: comment
+    message: "Received, thank you. We'll update you shortly."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-598. Rating low."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: The widget authenticates with a postMessage handshake.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 150

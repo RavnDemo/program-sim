@@ -1,0 +1,31 @@
+id: BRM-164
+title: "2FA code can be replayed within its window"
+vulnerability_information: |
+  ## Summary
+  2FA code can be replayed within its window.
+
+  ## Steps to reproduce
+  ```
+  Use the same TOTP code twice within 30 seconds on POST {{base_url}}/rest/2fa/verify
+  ```
+
+  ## Observed
+  Both requests succeed.
+
+  ## Impact
+  An intercepted 2FA code can be reused once.
+
+  Tested with two accounts I own. Let me know if anything is unclear.
+impact: |
+  An intercepted 2FA code can be reused once.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-160}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-160}}, so we're closing it as a duplicate."

@@ -1,0 +1,53 @@
+id: BRM-389
+title: "Search endpoint returns full stack traces with SQL"
+vulnerability_information: |
+  Hello Bramble security,
+
+  Search endpoint returns full stack traces with SQL.
+
+  **Request**
+  ```
+  GET {{base_url}}/rest/products/search?q='
+  ```
+
+  **Result**
+  A 500 with the full SQL statement, file paths and library versions.
+
+  **Impact**
+  Makes injection work and internal mapping much easier.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  Makes injection work and internal mapping much easier.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: Thanks for the clear write-up. Reproducing.
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 15m
+    by: team
+    do: comment
+    message: "We've rated this low rather than medium: it needs user interaction."
+  - after: 4d
+    by: team
+    do: state
+    state: resolved
+    message: "Errors return a generic message; details go to logs only."
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 150

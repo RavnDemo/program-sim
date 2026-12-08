@@ -1,0 +1,58 @@
+id: BRM-168
+title: "Orders of other customers can be cancelled (B2B portal)"
+vulnerability_information: |
+  Hi Bramble team!
+
+  While poking around this week I noticed something that I think you'll want to see. Orders of other customers can be cancelled (B2B portal).
+
+  ## What I did
+  ```
+  PATCH {{base_url}}/rest/order/5267-f9cd5882f54c75a3/cancel
+  Authorization: Bearer <token for user 22>
+  ```
+
+  ## What happened
+  Another customer's pending order moves to `cancelled` and its stock is released. (I took screenshots of each step: the request in my proxy, the response, and the page afterwards.)
+
+  ## Why it matters
+  Any customer can cancel any pending order if they know or guess its id.
+
+  Happy to help retest. Thanks for running the program!
+impact: |
+  Any customer can cancel any pending order if they know or guess its id.
+timeline:
+  - after: 45m
+    by: team
+    do: comment
+    message: Thanks for the clear write-up. Reproducing.
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-285. Rating high."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 6d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 1d
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: "Cancellation checks order ownership; order ids are also no longer guessable."
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 1500

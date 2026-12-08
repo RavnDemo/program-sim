@@ -1,0 +1,49 @@
+id: BRM-193
+title: "Gift card codes are sequential and can be enumerated (gift-shop subdomain build)"
+vulnerability_information: |
+  ## TL;DR
+  Gift card codes are sequential and can be enumerated (gift-shop subdomain build).
+
+  ## Request
+  ```
+  GET {{base_url}}/rest/giftcard/BRM-000123 … BRM-000999
+  ```
+
+  ## Result
+  About 1 in 9 sequential codes returns a live balance.
+
+  ## Root cause
+  Server trusts a client-controlled value here.
+
+  ## Severity
+  CVSS 3.1 ~8.1 (high). Tested against my own test accounts only.
+impact: |
+  Unredeemed gift cards can be found and spent by anyone.
+timeline:
+  - after: 45m
+    by: team
+    do: comment
+    message: "Thanks — looking into this now."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-330. Rating high."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: "Gift card codes are random 16-character values now; old cards were reissued."
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 1500

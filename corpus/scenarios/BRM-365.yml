@@ -1,0 +1,43 @@
+id: BRM-365
+title: "Single-use coupon can be redeemed many times with parallel requests"
+vulnerability_information: |
+  Single-use coupon can be redeemed many times with parallel requests.
+
+  ```
+  20 parallel requests:
+  PUT {{base_url}}/rest/basket/6/coupon/WMNSDY2026
+  ```
+
+  14 of 20 succeed; the discount is applied to 14 separate orders.
+
+  Severity: medium. Repro'd twice on fresh accounts.
+impact: |
+  One-time promotional codes can be reused, costing the business money.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    message: "Thanks — looking into this now."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 4d
+    by: team
+    do: state
+    state: resolved
+    message: Coupon redemption is now an atomic conditional update.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 500

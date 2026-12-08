@@ -1,0 +1,22 @@
+id: BRM-224
+title: "Production JavaScript source maps are public"
+vulnerability_information: |
+  Hi team,
+
+  main.js.map is downloadable and reveals the original source.
+
+  Steps: open {{base_url}} and inspect the response.
+
+  Recommendation: fix this as a best practice.
+impact: |
+  Could make other attacks easier.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: "Thanks — looking into this now."
+  - after: 1d
+    by: team
+    do: state
+    state: informative
+    message: Our source is public anyway. Informative.

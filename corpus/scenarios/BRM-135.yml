@@ -1,0 +1,50 @@
+id: BRM-135
+title: "Data export can be pointed at another user's account (gift-shop subdomain build)"
+vulnerability_information: |
+  ## TL;DR
+  Data export can be pointed at another user's account (gift-shop subdomain build).
+
+  ## Request
+  ```
+  POST {{base_url}}/rest/user/data-export
+  {"UserId": 3, "format": "1"}
+  ```
+
+  ## Result
+  The export contains user 3's orders, reviews and memories, not the caller's.
+
+  ## Root cause
+  Server trusts a client-controlled value here.
+
+  ## Severity
+  CVSS 3.1 ~8.1 (high). Tested against my own test accounts only.
+impact: |
+  GDPR export leaks another customer's personal data.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-639. Rating high."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: Export ignores any user id in the body and exports the session user only.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 1500

@@ -1,0 +1,16 @@
+id: BRM-325
+title: "XSS in the search box (self)"
+vulnerability_information: |
+  Hello,
+
+  Typing <script> into the search box runs it in my own browser.
+
+  I think this is a security issue for Bramble Market.
+impact: |
+  Users could be affected.
+timeline:
+  - after: 2d
+    by: team
+    do: state
+    state: not-applicable
+    message: Self-XSS without a delivery vector is out of scope.

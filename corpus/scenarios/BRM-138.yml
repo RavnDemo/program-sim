@@ -1,0 +1,22 @@
+id: BRM-138
+title: "Formula injection in your own exported data"
+vulnerability_information: |
+  Hi team,
+
+  Putting =1+1 in my own name makes my export open with a formula.
+
+  Steps: open {{base_url}} and inspect the response.
+
+  Recommendation: fix this as a best practice.
+impact: |
+  Could make other attacks easier.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: Thanks for the clear write-up. Reproducing.
+  - after: 3d
+    by: team
+    do: state
+    state: informative
+    message: "Only the user's own data is affected. Informative."

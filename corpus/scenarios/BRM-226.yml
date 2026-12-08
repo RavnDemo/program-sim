@@ -1,0 +1,58 @@
+id: BRM-226
+title: "Saved payment card details readable across accounts"
+vulnerability_information: |
+  ## TL;DR
+  Saved payment card details readable across accounts.
+
+  ## Request
+  ```
+  GET {{base_url}}/api/Cards/4
+  Authorization: Bearer <token for user 22>
+  ```
+
+  ## Result
+  Returns cardholder name, card number (last 4 shown, full number in `cardNum`) and expiry of another user's card.
+
+  ## Root cause
+  Input reaches the sink without validation.
+
+  ## Severity
+  CVSS 3.1 ~8.1 (high). Tested against my own test accounts only.
+impact: |
+  Full card numbers and expiry dates of other customers are exposed.
+timeline:
+  - after: 5h
+    by: team
+    do: comment
+    message: "Thanks — looking into this now."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-639. Rating high."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 4d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 5h
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: Card endpoints are scoped to the owner and the full number is no longer returned at all.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 1500

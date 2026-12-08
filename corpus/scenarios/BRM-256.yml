@@ -1,0 +1,22 @@
+id: BRM-256
+title: "TLS configuration grades B on a scanner"
+vulnerability_information: |
+  Hi team,
+
+  A TLS scanner grades the storefront B because TLS 1.0 ciphers are offered.
+
+  Steps: open {{base_url}} and inspect the response.
+
+  Recommendation: fix this as a best practice.
+impact: |
+  Could make other attacks easier.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: "Thanks — looking into this now."
+  - after: 1d
+    by: team
+    do: state
+    state: informative
+    message: "Handled by our CDN; no practical attack shown. Informative."

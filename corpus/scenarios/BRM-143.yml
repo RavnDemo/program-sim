@@ -1,0 +1,51 @@
+id: BRM-143
+title: "2FA step can be skipped by reusing the temporary login token"
+vulnerability_information: |
+  Hi Bramble team!
+
+  While poking around this week I noticed something that I think you'll want to see. 2FA step can be skipped by reusing the temporary login token.
+
+  ## What I did
+  ```
+  POST {{base_url}}/rest/user/login → tmpToken
+  GET {{base_url}}/rest/basket/6
+  Authorization: Bearer <tmpToken>
+  ```
+
+  ## What happened
+  The pre-2FA token is accepted on authenticated endpoints. (I took screenshots of each step: the request in my proxy, the response, and the page afterwards.)
+
+  ## Why it matters
+  Anyone with the password can bypass 2FA entirely.
+
+  Happy to help retest. Thanks for running the program!
+impact: |
+  Anyone with the password can bypass 2FA entirely.
+timeline:
+  - after: 5h
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: Temporary tokens are only accepted by the 2FA verify endpoint.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 1500

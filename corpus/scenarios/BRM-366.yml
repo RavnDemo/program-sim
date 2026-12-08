@@ -1,0 +1,48 @@
+id: BRM-366
+title: "Wallet balance of any user readable by user id"
+vulnerability_information: |
+  ## Summary
+  Wallet balance of any user readable by user id.
+
+  ## Steps to reproduce
+  ```
+  GET {{base_url}}/rest/wallet/balance?UserId=3
+  ```
+
+  ## Observed
+  Returns `{"status":"success","data":42.5}` for user 3 while authenticated as user 22.
+
+  ## Impact
+  Exposes other customers' stored-value balances.
+
+  Tested with two accounts I own. Let me know if anything is unclear.
+impact: |
+  Exposes other customers' stored-value balances.
+timeline:
+  - after: 45m
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, medium. Owner: storefront team."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: The balance endpoint ignores the UserId parameter and uses the session user.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 500

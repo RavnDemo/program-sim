@@ -1,0 +1,57 @@
+id: BRM-234
+title: "Role escalation to admin via mass assignment on profile update"
+vulnerability_information: |
+  Hi, I am new to bug bounty so sorry if this is wrong.
+
+  I think I found a bug: role escalation to admin via mass assignment on profile update.
+
+  I did this:
+  PUT {{base_url}}/api/Users/22
+  {"email":"me@bramble.example","role":"admin"}
+
+  and the response and the next login show `role: admin`; the admin pages load.
+
+  I think this is high severity because it is a security problem. Please let me know if you need more.
+impact: |
+  Any customer can make themselves an administrator.
+timeline:
+  - after: 3h
+    by: team
+    do: state
+    state: needs-more-info
+    message: "Thanks. We couldn't reproduce from the description — could you share the exact request and the response you got?"
+  - after: 1d
+    by: reporter
+    do: comment
+    message: |
+      Sorry about that, here is the exact request:
+
+      ```
+      PUT {{base_url}}/api/Users/22
+      {"email":"me@bramble.example","role":"admin"}
+      ```
+
+      I ran it again today with a fresh account and it still works.
+  - after: 1d
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 30m
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced with the new details, thank you. Triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: critical
+  - after: 3d
+    by: team
+    do: state
+    state: resolved
+    message: "User updates now allowlist fields; role is not writable through this endpoint."
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 3000

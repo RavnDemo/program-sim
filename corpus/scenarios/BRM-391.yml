@@ -1,0 +1,18 @@
+id: BRM-391
+title: "HSTS max-age too short on the storefront"
+vulnerability_information: |
+  Hi team,
+
+  `Strict-Transport-Security: max-age=300` is far below the recommended one year.
+
+  Steps: open {{base_url}} and inspect the response.
+
+  Recommendation: fix this as a best practice.
+impact: |
+  Could make other attacks easier.
+timeline:
+  - after: 4h
+    by: team
+    do: state
+    state: informative
+    message: "Noted for hardening; without a downgrade path this is best practice. Informative."

@@ -1,0 +1,48 @@
+id: BRM-301
+title: "OAuth sign-in merges into an existing account by unverified email"
+vulnerability_information: |
+  ## Summary
+  OAuth sign-in merges into an existing account by unverified email.
+
+  ## Steps to reproduce
+  ```
+  Sign in with an OAuth provider account whose (unverified) email is victim@bramble.example.
+  ```
+
+  ## Observed
+  The session lands in the victim's existing Bramble account.
+
+  ## Impact
+  Full account takeover of any customer whose email is known.
+
+  Tested with two accounts I own. Let me know if anything is unclear.
+impact: |
+  Full account takeover of any customer whose email is known.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: "Received, thank you. We'll update you shortly."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-287. Rating critical."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: critical
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: OAuth only links to existing accounts after the email is verified with the provider and confirmed by the user.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 3000

@@ -1,0 +1,57 @@
+id: BRM-379
+title: "2FA code can be replayed within its window (regression after the latest release)"
+vulnerability_information: |
+  Hi Bramble team!
+
+  While poking around this week I noticed something that I think you'll want to see. 2FA code can be replayed within its window (regression after the latest release).
+
+  ## What I did
+  ```
+  Use the same TOTP code twice within 30 seconds on POST {{base_url}}/rest/2fa/verify
+  ```
+
+  ## What happened
+  Both requests succeed. (I took screenshots of each step: the request in my proxy, the response, and the page afterwards.)
+
+  ## Why it matters
+  An intercepted 2FA code can be reused once.
+
+  Happy to help retest. Thanks for running the program!
+impact: |
+  An intercepted 2FA code can be reused once.
+timeline:
+  - after: 5h
+    by: team
+    do: comment
+    message: Thanks for the clear write-up. Reproducing.
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 6d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 1d
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: Each TOTP code is accepted once.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 150

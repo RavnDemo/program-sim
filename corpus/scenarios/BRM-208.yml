@@ -1,0 +1,51 @@
+id: BRM-208
+title: "2FA step can be skipped by reusing the temporary login token (mobile API)"
+vulnerability_information: |
+  ## TL;DR
+  2FA step can be skipped by reusing the temporary login token (mobile API).
+
+  ## Request
+  ```
+  POST {{base_url}}/rest/user/login → tmpToken
+  GET {{base_url}}/rest/basket/6
+  Authorization: Bearer <tmpToken>
+  ```
+
+  ## Result
+  The pre-2FA token is accepted on authenticated endpoints.
+
+  ## Root cause
+  Server trusts a client-controlled value here.
+
+  ## Severity
+  CVSS 3.1 ~8.1 (high). Tested against my own test accounts only.
+impact: |
+  Anyone with the password can bypass 2FA entirely.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: Thanks for the clear write-up. Reproducing.
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: Temporary tokens are only accepted by the 2FA verify endpoint.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 1500

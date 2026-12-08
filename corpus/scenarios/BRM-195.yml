@@ -1,0 +1,16 @@
+id: BRM-195
+title: "Session token stored in localStorage readable on a rooted device"
+vulnerability_information: |
+  Hello,
+
+  On a rooted Android device I can read the token from browser storage.
+
+  I think this is a security issue for Bramble Market.
+impact: |
+  Users could be affected.
+timeline:
+  - after: 1d
+    by: team
+    do: state
+    state: not-applicable
+    message: Requires full device compromise. Not applicable.

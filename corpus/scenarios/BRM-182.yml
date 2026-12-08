@@ -1,0 +1,49 @@
+id: BRM-182
+title: "Password policy accepts single-character passwords (gift-shop subdomain build)"
+vulnerability_information: |
+  ## TL;DR
+  Password policy accepts single-character passwords (gift-shop subdomain build).
+
+  ## Request
+  ```
+  Register with password `a`.
+  ```
+
+  ## Result
+  Registration succeeds.
+
+  ## Root cause
+  Authorisation is checked on the route, not on the object.
+
+  ## Severity
+  CVSS 3.1 ~3.7 (low). Tested against my own test accounts only.
+impact: |
+  Customers can pick trivially guessable passwords.
+timeline:
+  - after: 45m
+    by: team
+    do: comment
+    message: "Got it, thanks. Checking on our side."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-521. Rating low."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 4d
+    by: team
+    do: state
+    state: resolved
+    message: Minimum length 10 and a breached-password check on registration and change.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 150

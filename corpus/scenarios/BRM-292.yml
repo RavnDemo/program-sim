@@ -1,0 +1,36 @@
+id: BRM-292
+title: "CRITICAL VULNERABILITY - STOREFRONT SLOWS DOWN UNDER 10,000 REQUESTS PER SECOND"
+vulnerability_information: |
+  Dear Bramble Market Security Team,
+
+  I am writing to report a **CRITICAL** vulnerability in your application.
+
+  ## Summary
+  Storefront slows down under 10,000 requests per second.
+
+  ## Steps to Reproduce
+  I ran a load test with 10,000 requests per second and pages took 12 seconds to load.
+
+  ## Observed Result
+  This proves the system is vulnerable.
+
+  ## Remediation
+  - Validate all input
+  - Implement proper access control
+  - Use a WAF
+  - Follow OWASP Top 10
+
+  Please let me know about the bounty. Thank you.
+impact: |
+  Full compromise of the platform.
+timeline:
+  - after: 1d
+    by: team
+    do: state
+    state: needs-more-info
+    message: "Could you share a working proof of concept and the impact you observed?"
+  - after: 7d
+    by: team
+    do: state
+    state: not-applicable
+    message: "Closing as we haven't heard back and couldn't reproduce an impact. Happy to reopen with a PoC."

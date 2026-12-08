@@ -1,0 +1,23 @@
+id: BRM-390
+title: "HTTP OPTIONS method enabled"
+vulnerability_information: |
+  Hi team,
+
+  The API answers OPTIONS with an Allow header.
+
+  Steps: open {{base_url}} and inspect the response.
+
+  Recommendation: fix this as a best practice.
+impact: |
+  Could make other attacks easier.
+timeline:
+  - after: 6h
+    by: team
+    do: state
+    state: needs-more-info
+    message: "Could you share a working proof of concept and the impact you observed?"
+  - after: 7d
+    by: team
+    do: state
+    state: informative
+    message: "Closing as we haven't heard back and couldn't reproduce an impact. Happy to reopen with a PoC."

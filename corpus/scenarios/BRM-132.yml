@@ -1,0 +1,49 @@
+id: BRM-132
+title: "Photo wall exposes uploader email in image metadata"
+vulnerability_information: |
+  ## TL;DR
+  Photo wall exposes uploader email in image metadata.
+
+  ## Request
+  ```
+  Download any image from {{base_url}}/#/photo-wall and read its EXIF.
+  ```
+
+  ## Result
+  The uploader's email address is in the Artist field.
+
+  ## Root cause
+  Input reaches the sink without validation.
+
+  ## Severity
+  CVSS 3.1 ~3.7 (low). Tested against my own test accounts only.
+impact: |
+  Customer emails are harvestable from public photos.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: "Received, thank you. We'll update you shortly."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, low. Owner: storefront team."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: "Metadata is stripped on upload; existing images were cleaned."
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 150

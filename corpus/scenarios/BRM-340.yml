@@ -1,0 +1,44 @@
+id: BRM-340
+title: "CORS reflects any Origin with credentials on user endpoints (B2B portal)"
+vulnerability_information: |
+  CORS reflects any Origin with credentials on user endpoints (B2B portal).
+
+  ```
+  GET {{base_url}}/rest/user/whoami
+  Origin: https://attacker.example
+  Cookie: token=…
+  ```
+
+  `Access-Control-Allow-Origin: https://attacker.example` and `Access-Control-Allow-Credentials: true`.
+
+  Severity: medium. Repro'd twice on fresh accounts.
+impact: |
+  Any website can read the logged-in user's profile.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    message: "Received, thank you. We'll update you shortly."
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-942. Rating medium."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: "CORS is restricted to Bramble's own origins."
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 500

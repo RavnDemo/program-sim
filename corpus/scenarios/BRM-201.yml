@@ -1,0 +1,61 @@
+id: BRM-201
+title: "Session token not rotated on login (gift-shop subdomain build)"
+vulnerability_information: |
+  Hello Bramble security,
+
+  Session token not rotated on login (gift-shop subdomain build).
+
+  **Request**
+  ```
+  Set the `token` cookie before login, log in, compare.
+  ```
+
+  **Result**
+  The pre-login cookie value stays in use after login.
+
+  **Impact**
+  An attacker who can plant a cookie can ride the victim's session.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  An attacker who can plant a cookie can ride the victim's session.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 15m
+    by: team
+    do: comment
+    message: "We've rated this medium rather than high: exploitation is constrained to one account at a time."
+  - after: 6d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 1d
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: A fresh token is issued at every login.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 500

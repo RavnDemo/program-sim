@@ -1,0 +1,49 @@
+id: BRM-266
+title: "No rate limiting on login enables credential spraying (B2B portal)"
+vulnerability_information: |
+  ## TL;DR
+  No rate limiting on login enables credential spraying (B2B portal).
+
+  ## Request
+  ```
+  POST {{base_url}}/rest/user/login  ×5,000 in 4 minutes, rotating 50 common passwords over 100 known emails
+  ```
+
+  ## Result
+  No throttling, no lockout, no captcha. Two weak accounts were found during the test (test accounts only).
+
+  ## Root cause
+  Server trusts a client-controlled value here.
+
+  ## Severity
+  CVSS 3.1 ~6.5 (medium). Tested against my own test accounts only.
+impact: |
+  Practical password spraying against every customer account.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: "Thanks — looking into this now."
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: "Login is rate-limited per IP and per account, with a captcha after repeated failures."
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 500

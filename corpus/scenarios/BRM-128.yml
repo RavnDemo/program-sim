@@ -1,0 +1,22 @@
+id: BRM-128
+title: "2FA accepts codes from the previous 30-second window"
+vulnerability_information: |
+  Hi team,
+
+  A code that just expired is still accepted for about 30 seconds.
+
+  Steps: open {{base_url}} and inspect the response.
+
+  Recommendation: fix this as a best practice.
+impact: |
+  Could make other attacks easier.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: "Got it, thanks. Checking on our side."
+  - after: 1d
+    by: team
+    do: state
+    state: informative
+    message: That clock-skew tolerance is intentional. Informative.

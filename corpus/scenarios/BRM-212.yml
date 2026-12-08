@@ -1,0 +1,49 @@
+id: BRM-212
+title: "Complaint attachment size limit enforced only in the browser (regression after the latest release)"
+vulnerability_information: |
+  Hi Bramble team!
+
+  While poking around this week I noticed something that I think you'll want to see. Complaint attachment size limit enforced only in the browser (regression after the latest release).
+
+  ## What I did
+  ```
+  POST {{base_url}}/file-upload with a 300 MB file.
+  ```
+
+  ## What happened
+  Upload accepted and stored. (I took screenshots of each step: the request in my proxy, the response, and the page afterwards.)
+
+  ## Why it matters
+  Disk exhaustion with a few requests.
+
+  Happy to help retest. Thanks for running the program!
+impact: |
+  Disk exhaustion with a few requests.
+timeline:
+  - after: 5h
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: Server-side 10 MB limit.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 150

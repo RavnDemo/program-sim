@@ -1,0 +1,34 @@
+id: BRM-268
+title: "Critical Security Issue: Feedback captcha answer can be reused indefinitely"
+vulnerability_information: |
+  🚨 Security Alert 🚨
+
+  I have identified a serious vulnerability in Bramble Market.
+
+  **Vulnerability:** Feedback captcha answer can be reused indefinitely
+  **Severity:** P1 / Critical
+
+  **Proof:**
+  Solve one captcha, then reuse the same captchaId and answer in 500 POSTs to /api/Feedbacks.
+
+  All 500 succeed.
+
+  **Recommendation:**
+  1. Patch immediately
+  2. Conduct a full security audit
+  3. Implement defense in depth
+
+  Kindly let me know the bounty amount for this finding. Regards.
+impact: |
+  Automated spam through the feedback form.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-260}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-260}}, so we're closing it as a duplicate."

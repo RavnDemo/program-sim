@@ -1,0 +1,35 @@
+id: BRM-276
+title: "Critical Security Issue: Any user can read another customer's saved addresses (mobile API)"
+vulnerability_information: |
+  🚨 Security Alert 🚨
+
+  I have identified a serious vulnerability in Bramble Market.
+
+  **Vulnerability:** Any user can read another customer's saved addresses (mobile API)
+  **Severity:** P1 / Critical
+
+  **Proof:**
+  GET {{base_url}}/api/Addresss/7
+  Authorization: Bearer <token for user 22>
+
+  Returns the full name, street, city, zip and phone of address 7, which belongs to user 3.
+
+  **Recommendation:**
+  1. Patch immediately
+  2. Conduct a full security audit
+  3. Implement defense in depth
+
+  Kindly let me know the bounty amount for this finding. Regards.
+impact: |
+  Every customer's home address and phone number can be enumerated by walking the id.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-269}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-269}}, so we're closing it as a duplicate."

@@ -1,0 +1,18 @@
+id: BRM-317
+title: "robots.txt reveals the /ftp directory"
+vulnerability_information: |
+  Hi team,
+
+  robots.txt disallows /ftp, which hints at a hidden directory.
+
+  Steps: open {{base_url}} and inspect the response.
+
+  Recommendation: fix this as a best practice.
+impact: |
+  Could make other attacks easier.
+timeline:
+  - after: 1d
+    by: team
+    do: state
+    state: informative
+    message: robots.txt is not access control and /ftp is public by design. Informative.

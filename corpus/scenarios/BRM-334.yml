@@ -1,0 +1,49 @@
+id: BRM-334
+title: "Password reset tokens never expire and can be reused (mobile API)"
+vulnerability_information: |
+  ## TL;DR
+  Password reset tokens never expire and can be reused (mobile API).
+
+  ## Request
+  ```
+  Request a reset, use the link, then use the same link again 3 days later.
+  ```
+
+  ## Result
+  The second use also succeeds and sets a new password.
+
+  ## Root cause
+  The check exists in the UI only.
+
+  ## Severity
+  CVSS 3.1 ~6.5 (medium). Tested against my own test accounts only.
+impact: |
+  A leaked reset link is a permanent account takeover.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, medium. Owner: storefront team."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: Reset tokens are single-use and expire after 30 minutes.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 500

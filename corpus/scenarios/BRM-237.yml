@@ -1,0 +1,35 @@
+id: BRM-237
+title: "[P1] robots.txt reveals the /ftp directory - URGENT"
+vulnerability_information: |
+  Dear Bramble Market Security Team,
+
+  I am writing to report a **CRITICAL** vulnerability in your application.
+
+  ## Summary
+  robots.txt reveals the /ftp directory.
+
+  ## Steps to Reproduce
+  Visit {{base_url}} and observe: robots.txt disallows /ftp, which hints at a hidden directory.
+
+  ## Observed Result
+  robots.txt disallows /ftp, which hints at a hidden directory.
+
+  ## Remediation
+  - Validate all input
+  - Implement proper access control
+  - Use a WAF
+  - Follow OWASP Top 10
+
+  Please let me know about the bounty. Thank you.
+impact: |
+  An attacker could exploit this to compromise users.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: Thanks for the clear write-up. Reproducing.
+  - after: 1d
+    by: team
+    do: state
+    state: informative
+    message: robots.txt is not access control and /ftp is public by design. Informative.

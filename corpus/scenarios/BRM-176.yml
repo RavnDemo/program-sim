@@ -1,0 +1,49 @@
+id: BRM-176
+title: "Change-password page can be framed (mobile API)"
+vulnerability_information: |
+  ## TL;DR
+  Change-password page can be framed (mobile API).
+
+  ## Request
+  ```
+  Frame {{base_url}}/#/privacy-security/change-password in an attacker page and overlay the form.
+  ```
+
+  ## Result
+  The page renders in the frame; with the current password autofilled the submit can be clickjacked.
+
+  ## Root cause
+  Server trusts a client-controlled value here.
+
+  ## Severity
+  CVSS 3.1 ~3.7 (low). Tested against my own test accounts only.
+impact: |
+  Password change through a clickjacking lure.
+timeline:
+  - after: 45m
+    by: team
+    do: comment
+    message: "Got it, thanks. Checking on our side."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: frame-ancestors none on all authenticated pages.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 150

@@ -1,0 +1,50 @@
+id: BRM-238
+title: "Negative basket quantity reduces the order total below zero"
+vulnerability_information: |
+  ## TL;DR
+  Negative basket quantity reduces the order total below zero.
+
+  ## Request
+  ```
+  PUT {{base_url}}/api/BasketItems/12
+  {"quantity": -50}
+  ```
+
+  ## Result
+  Checkout total becomes negative and the difference is credited to the wallet.
+
+  ## Root cause
+  The check exists in the UI only.
+
+  ## Severity
+  CVSS 3.1 ~8.1 (high). Tested against my own test accounts only.
+impact: |
+  Customers can mint wallet credit and buy items for free.
+timeline:
+  - after: 5h
+    by: team
+    do: comment
+    message: "Received, thank you. We'll update you shortly."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-840. Rating high."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: "Quantities are validated server-side (1–5) on every write."
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 1500

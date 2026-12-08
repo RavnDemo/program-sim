@@ -1,0 +1,49 @@
+id: BRM-392
+title: "NoSQL operator injection in order tracking (legacy v1 endpoint)"
+vulnerability_information: |
+  ## TL;DR
+  NoSQL operator injection in order tracking (legacy v1 endpoint).
+
+  ## Request
+  ```
+  GET {{base_url}}/rest/track-order/{"$ne":null}
+  ```
+
+  ## Result
+  Returns every order in the collection.
+
+  ## Root cause
+  Server trusts a client-controlled value here.
+
+  ## Severity
+  CVSS 3.1 ~8.1 (high). Tested against my own test accounts only.
+impact: |
+  All orders, addresses and totals are readable.
+timeline:
+  - after: 5h
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, high. Owner: storefront team."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 4d
+    by: team
+    do: state
+    state: resolved
+    message: The order id is validated and cast to a string before the query.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 1500

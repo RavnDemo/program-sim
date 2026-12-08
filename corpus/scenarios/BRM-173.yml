@@ -1,0 +1,16 @@
+id: BRM-173
+title: "Boost Bramble Market to page one on Google — limited offer"
+vulnerability_information: |
+  Dear Webmaster,
+
+  Your website has great potential but is NOT on page one!! We provide 10,000 DO-FOLLOW backlinks and guaranteed #1 rankings.
+
+  Reply for our price list. Discount this month only!
+impact: |
+  Contact us today.
+timeline:
+  - after: 1d
+    by: team
+    do: state
+    state: spam
+    message: Closing as spam.

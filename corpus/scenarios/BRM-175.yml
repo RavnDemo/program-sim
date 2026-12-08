@@ -1,0 +1,50 @@
+id: BRM-175
+title: "Role escalation to admin via mass assignment on profile update (legacy v1 endpoint)"
+vulnerability_information: |
+  ## TL;DR
+  Role escalation to admin via mass assignment on profile update (legacy v1 endpoint).
+
+  ## Request
+  ```
+  PUT {{base_url}}/api/Users/22
+  {"email":"me@bramble.example","role":"admin"}
+  ```
+
+  ## Result
+  The response and the next login show `role: admin`; the admin pages load.
+
+  ## Root cause
+  The check exists in the UI only.
+
+  ## Severity
+  CVSS 3.1 ~9.8 (critical). Tested against my own test accounts only.
+impact: |
+  Any customer can make themselves an administrator.
+timeline:
+  - after: 45m
+    by: team
+    do: comment
+    message: Thanks for the clear write-up. Reproducing.
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: critical
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: "User updates now allowlist fields; role is not writable through this endpoint."
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 3000

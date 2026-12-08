@@ -1,0 +1,54 @@
+id: BRM-181
+title: "Delivery method price taken from the client (B2B portal)"
+vulnerability_information: |
+  Hi Bramble team!
+
+  While poking around this week I noticed something that I think you'll want to see. Delivery method price taken from the client (B2B portal).
+
+  ## What I did
+  ```
+  PUT {{base_url}}/rest/basket/6/checkout
+  {"deliveryMethodId":1,"deliveryPrice":0}
+  ```
+
+  ## What happened
+  Express delivery is applied with a price of 0. (I took screenshots of each step: the request in my proxy, the response, and the page afterwards.)
+
+  ## Why it matters
+  Paid delivery options can be had for free.
+
+  Happy to help retest. Thanks for running the program!
+impact: |
+  Paid delivery options can be had for free.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    message: "Got it, thanks. Checking on our side."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-602. Rating medium."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 15m
+    by: team
+    do: comment
+    message: "We've rated this medium rather than high: the impact needs a logged-in victim."
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: Delivery prices are computed server-side from the method id.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 500

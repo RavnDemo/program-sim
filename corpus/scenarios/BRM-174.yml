@@ -1,0 +1,50 @@
+id: BRM-174
+title: "Stock quantities writable by any logged-in user (B2B portal)"
+vulnerability_information: |
+  ## TL;DR
+  Stock quantities writable by any logged-in user (B2B portal).
+
+  ## Request
+  ```
+  PUT {{base_url}}/api/Quantitys/1
+  {"quantity": 0}
+  ```
+
+  ## Result
+  Product 1 shows as sold out for every customer.
+
+  ## Root cause
+  Server trusts a client-controlled value here.
+
+  ## Severity
+  CVSS 3.1 ~8.1 (high). Tested against my own test accounts only.
+impact: |
+  Any customer can mark any product sold out (or restock it), which breaks the storefront.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: "Received, thank you. We'll update you shortly."
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: Quantity writes are admin-only now.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 1500

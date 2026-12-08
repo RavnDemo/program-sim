@@ -1,0 +1,57 @@
+id: BRM-255
+title: "JWT signing secret is a dictionary word (legacy v1 endpoint)"
+vulnerability_information: |
+  Hello Bramble security,
+
+  JWT signing secret is a dictionary word (legacy v1 endpoint).
+
+  **Request**
+  ```
+  The HS256 secret in {{source_url}} (lib/insecurity) cracks in seconds with a wordlist; forged tokens are accepted.
+  ```
+
+  **Result**
+  A forged token for the admin account works against production.
+
+  **Impact**
+  Forge a session for any user.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  Forge a session for any user.
+timeline:
+  - after: 5h
+    by: team
+    do: comment
+    message: "Thanks — looking into this now."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: critical
+  - after: 6d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 1d
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: "Signing moved to RS256 with a key in the secret store; all sessions invalidated."
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 3000

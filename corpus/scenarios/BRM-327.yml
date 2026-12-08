@@ -1,0 +1,36 @@
+id: BRM-327
+title: "[P1] Open redirect via userinfo in the redirect allowlist check (mobile API) - URGENT"
+vulnerability_information: |
+  Dear Bramble Market Security Team,
+
+  I am writing to report a **CRITICAL** vulnerability in your application.
+
+  ## Summary
+  Open redirect via userinfo in the redirect allowlist check (mobile API).
+
+  ## Steps to Reproduce
+  {{base_url}}/redirect?to=https://bramble.example@attacker.example
+
+  ## Observed Result
+  The browser lands on attacker.example.
+
+  ## Remediation
+  - Validate all input
+  - Implement proper access control
+  - Use a WAF
+  - Follow OWASP Top 10
+
+  Please let me know about the bounty. Thank you.
+impact: |
+  Phishing links that start with Bramble's own domain.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-316}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-316}}, so we're closing it as a duplicate."

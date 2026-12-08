@@ -1,0 +1,62 @@
+id: BRM-254
+title: "Stored XSS via product review author field (B2B portal)"
+vulnerability_information: |
+  Hello Bramble security,
+
+  Stored XSS via product review author field (B2B portal).
+
+  **Request**
+  ```
+  POST {{base_url}}/api/Products/1/reviews
+  {"message":"ok","author":"<img src=x onerror=alert(document.domain)>"}
+  ```
+
+  **Result**
+  Script runs for every visitor of product 1.
+
+  **Impact**
+  Session theft from any shopper who opens the product.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  Session theft from any shopper who opens the product.
+timeline:
+  - after: 45m
+    by: team
+    do: comment
+    message: "Got it, thanks. Checking on our side."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-79. Rating high."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 15m
+    by: team
+    do: comment
+    message: "We've rated this high rather than critical: the impact needs a logged-in victim."
+  - after: 4d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 1d
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 4d
+    by: team
+    do: state
+    state: resolved
+    message: Review authors come from the session and all review fields are encoded on render.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 1500

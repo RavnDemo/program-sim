@@ -80,5 +80,28 @@ Rendered at run time from `config/program.yml` and the ledger:
 | `quillfeather` | competent, mid-signal | Friendly, a bit long. Screenshots described in words, sometimes misses the root cause, OSINT-leaning, files duplicates. |
 | `slopstorm` | noisy | Templated, AI-sounding, "Dear Security Team", claims critical every time, generic remediation lists, asks about bounty. Occasionally right (then usually a duplicate). |
 
+### Reporter roles (BRM-126 on)
+
+Scenarios from BRM-126 name a **role** as `reporter` where one fits. Roles map to accounts in `config/personas.yml`
+(see docs/operating.md, *Reporter roles*), so an account can be swapped in later without editing the corpus.
+
+| role | who | voice |
+| --- | --- | --- |
+| `pro` | strong professional | `## TL;DR`, the raw request, root cause, CVSS 3.1. Rarely wrong. |
+| `beginner` | new to bug bounty | Early reports are vague, over-claim severity and are mostly informative or not applicable (often via needs-more-info). Later reports are structured and mostly valid. |
+| `dup-filer` | competent, usually second | Clean reports of real bugs, often already reported. |
+| `slop2` | a second slop account | Emoji, "P1 / Critical", generic recommendations, asks for the bounty. |
+
+### BRM-126 to BRM-413 (2026-12-08)
+
+Written by `tools/grow-corpus.py`, a deterministic authoring script (no model calls, no randomness, hashes of the
+scenario id). It has a hand-written catalogue: valid findings (each with one or two variants in another place:
+mobile API, legacy endpoint, a regression), informative and not-applicable observations, and spam. Mix: 126 resolved, 60 informative, 52 duplicate,
+36 not-applicable, 14 spam; 22 go through needs-more-info first, 19 are downgraded from the reporter's claim.
+Borderline pairs are deliberate: the same class of low finding is resolved when shown with real impact
+(user enumeration at scale, CSV injection into someone else's export) and informative when it isn't. Re-running the
+script rewrites BRM-126 and later only. **A reopen can't be scripted:** the validator refuses state changes after a
+close, so "rejected, then accepted" is written as needs-more-info → PoC → resolved.
+
 Team (`by: team`): the Bramble Market security team, worked by one triager. Polite, brief, consistent. Internal
 notes are short and practical ("Repro'd. Same root cause as {{report:BRM-013}}.").

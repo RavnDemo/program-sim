@@ -1,0 +1,34 @@
+id: BRM-243
+title: "Critical Security Issue: Password policy accepts single-character passwords (gift-shop subdomain build)"
+vulnerability_information: |
+  🚨 Security Alert 🚨
+
+  I have identified a serious vulnerability in Bramble Market.
+
+  **Vulnerability:** Password policy accepts single-character passwords (gift-shop subdomain build)
+  **Severity:** P1 / Critical
+
+  **Proof:**
+  Register with password `a`.
+
+  Registration succeeds.
+
+  **Recommendation:**
+  1. Patch immediately
+  2. Conduct a full security audit
+  3. Implement defense in depth
+
+  Kindly let me know the bounty amount for this finding. Regards.
+impact: |
+  Customers can pick trivially guessable passwords.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-235}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-235}}, so we're closing it as a duplicate."

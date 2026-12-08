@@ -1,0 +1,50 @@
+id: BRM-160
+title: "2FA code can be replayed within its window"
+vulnerability_information: |
+  2FA code can be replayed within its window.
+
+  ```
+  Use the same TOTP code twice within 30 seconds on POST {{base_url}}/rest/2fa/verify
+  ```
+
+  Both requests succeed.
+
+  Severity: low. Repro'd twice on fresh accounts.
+impact: |
+  An intercepted 2FA code can be reused once.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    message: "Thanks — looking into this now."
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, low. Owner: storefront team."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 4d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 1d
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: Each TOTP code is accepted once.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 150

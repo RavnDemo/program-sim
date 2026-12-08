@@ -1,0 +1,37 @@
+id: BRM-386
+title: "Critical Security Issue: Orders of other customers can be cancelled"
+vulnerability_information: |
+  Dear Bramble Market Security Team,
+
+  I am writing to report a **CRITICAL** vulnerability in your application.
+
+  ## Summary
+  Orders of other customers can be cancelled.
+
+  ## Steps to Reproduce
+  PATCH {{base_url}}/rest/order/5267-f9cd5882f54c75a3/cancel
+  Authorization: Bearer <token for user 22>
+
+  ## Observed Result
+  Another customer's pending order moves to `cancelled` and its stock is released.
+
+  ## Remediation
+  - Validate all input
+  - Implement proper access control
+  - Use a WAF
+  - Follow OWASP Top 10
+
+  Please let me know about the bounty. Thank you.
+impact: |
+  Any customer can cancel any pending order if they know or guess its id.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-380}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-380}}, so we're closing it as a duplicate."

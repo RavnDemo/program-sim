@@ -1,0 +1,49 @@
+id: BRM-307
+title: "Live payment provider secret committed in the source repository (mobile API)"
+vulnerability_information: |
+  ## TL;DR
+  Live payment provider secret committed in the source repository (mobile API).
+
+  ## Request
+  ```
+  {{source_url}}/blob/main/config/production.yml, line 41: `payment_secret: sk_live_…`
+  ```
+
+  ## Result
+  The key is accepted by the provider's API (checked with a read-only balance call).
+
+  ## Root cause
+  Server trusts a client-controlled value here.
+
+  ## Severity
+  CVSS 3.1 ~8.1 (high). Tested against my own test accounts only.
+impact: |
+  Refunds and payouts could be issued with Bramble's account.
+timeline:
+  - after: 5h
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-798. Rating high."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 4d
+    by: team
+    do: state
+    state: resolved
+    message: "Key revoked, secret moved to the deployment environment, history purged."
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 1500

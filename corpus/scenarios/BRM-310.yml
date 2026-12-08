@@ -1,0 +1,32 @@
+id: BRM-310
+title: "Wallet balance of any user readable by user id (legacy v1 endpoint)"
+vulnerability_information: |
+  Hello Bramble security,
+
+  Wallet balance of any user readable by user id (legacy v1 endpoint).
+
+  **Request**
+  ```
+  GET {{base_url}}/rest/wallet/balance?UserId=3
+  ```
+
+  **Result**
+  Returns `{"status":"success","data":42.5}` for user 3 while authenticated as user 22.
+
+  **Impact**
+  Exposes other customers' stored-value balances.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  Exposes other customers' stored-value balances.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-298}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-298}}, so we're closing it as a duplicate."

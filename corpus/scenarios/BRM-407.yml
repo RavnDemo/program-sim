@@ -1,0 +1,32 @@
+id: BRM-407
+title: "Product reviews accept ratings outside 1–5 (B2B portal)"
+vulnerability_information: |
+  ## Summary
+  Product reviews accept ratings outside 1–5 (B2B portal).
+
+  ## Steps to reproduce
+  ```
+  POST {{base_url}}/api/Feedbacks
+  {"comment":"x","rating":-100}
+  ```
+
+  ## Observed
+  The product's average rating drops sharply from one review.
+
+  ## Impact
+  A single account can sink any product's rating.
+
+  Tested with two accounts I own. Let me know if anything is unclear.
+impact: |
+  A single account can sink any product's rating.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-399}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-399}}, so we're closing it as a duplicate."

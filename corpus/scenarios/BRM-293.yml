@@ -1,0 +1,51 @@
+id: BRM-293
+title: "Email address can be changed without the current password (mobile API)"
+vulnerability_information: |
+  ## TL;DR
+  Email address can be changed without the current password (mobile API).
+
+  ## Request
+  ```
+  PUT {{base_url}}/api/Users/22
+  {"email":"attacker@example.test"}
+  (session only, no password)
+  ```
+
+  ## Result
+  Email changes immediately; a password reset can then be sent to the new address.
+
+  ## Root cause
+  The check exists in the UI only.
+
+  ## Severity
+  CVSS 3.1 ~6.5 (medium). Tested against my own test accounts only.
+impact: |
+  A brief session hijack turns into a permanent takeover.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, medium. Owner: storefront team."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 4d
+    by: team
+    do: state
+    state: resolved
+    message: Email changes require the current password and a confirmation to the old address.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 500

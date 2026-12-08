@@ -1,0 +1,36 @@
+id: BRM-223
+title: "Critical Security Issue: Outdated jQuery version in the legacy checkout page"
+vulnerability_information: |
+  Dear Bramble Market Security Team,
+
+  I am writing to report a **CRITICAL** vulnerability in your application.
+
+  ## Summary
+  Outdated jQuery version in the legacy checkout page.
+
+  ## Steps to Reproduce
+  Visit {{base_url}} and observe: The legacy checkout bundle includes jQuery 3.4.1, which has public advisories.
+
+  ## Observed Result
+  The legacy checkout bundle includes jQuery 3.4.1, which has public advisories.
+
+  ## Remediation
+  - Validate all input
+  - Implement proper access control
+  - Use a WAF
+  - Follow OWASP Top 10
+
+  Please let me know about the bounty. Thank you.
+impact: |
+  An attacker could exploit this to compromise users.
+timeline:
+  - after: 6h
+    by: team
+    do: state
+    state: needs-more-info
+    message: "Could you share a working proof of concept and the impact you observed?"
+  - after: 7d
+    by: team
+    do: state
+    state: informative
+    message: "Closing as we haven't heard back and couldn't reproduce an impact. Happy to reopen with a PoC."

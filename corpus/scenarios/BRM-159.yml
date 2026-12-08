@@ -1,0 +1,50 @@
+id: BRM-159
+title: "Product reviews accept ratings outside 1–5 (mobile API)"
+vulnerability_information: |
+  ## TL;DR
+  Product reviews accept ratings outside 1–5 (mobile API).
+
+  ## Request
+  ```
+  POST {{base_url}}/api/Feedbacks
+  {"comment":"x","rating":-100}
+  ```
+
+  ## Result
+  The product's average rating drops sharply from one review.
+
+  ## Root cause
+  The check exists in the UI only.
+
+  ## Severity
+  CVSS 3.1 ~3.7 (low). Tested against my own test accounts only.
+impact: |
+  A single account can sink any product's rating.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: "Got it, thanks. Checking on our side."
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, low. Owner: storefront team."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 4d
+    by: team
+    do: state
+    state: resolved
+    message: "Ratings are validated to 1–5 server-side."
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 150

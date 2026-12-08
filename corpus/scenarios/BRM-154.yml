@@ -1,0 +1,16 @@
+id: BRM-154
+title: "Support agent gave out order status over chat after social engineering"
+vulnerability_information: |
+  Hello,
+
+  I convinced a support agent to tell me an order's status.
+
+  I think this is a security issue for Bramble Market.
+impact: |
+  Users could be affected.
+timeline:
+  - after: 2d
+    by: team
+    do: state
+    state: not-applicable
+    message: Social engineering of staff is out of scope.

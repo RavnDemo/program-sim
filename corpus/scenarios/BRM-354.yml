@@ -1,0 +1,62 @@
+id: BRM-354
+title: "Data export can be pointed at another user's account"
+vulnerability_information: |
+  Hello Bramble security,
+
+  Data export can be pointed at another user's account.
+
+  **Request**
+  ```
+  POST {{base_url}}/rest/user/data-export
+  {"UserId": 3, "format": "1"}
+  ```
+
+  **Result**
+  The export contains user 3's orders, reviews and memories, not the caller's.
+
+  **Impact**
+  GDPR export leaks another customer's personal data.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  GDPR export leaks another customer's personal data.
+timeline:
+  - after: 5h
+    by: team
+    do: comment
+    message: "Received, thank you. We'll update you shortly."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 15m
+    by: team
+    do: comment
+    message: "We've rated this high rather than critical: it needs user interaction."
+  - after: 4d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 1d
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: Export ignores any user id in the body and exports the session user only.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 1500

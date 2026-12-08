@@ -1,0 +1,50 @@
+id: BRM-375
+title: "Debug metrics endpoint shows customer emails in labels"
+vulnerability_information: |
+  Debug metrics endpoint shows customer emails in labels.
+
+  ```
+  GET {{base_url}}/debug/vars
+  ```
+
+  Per-user counters labelled with email addresses.
+
+  Severity: medium. Repro'd twice on fresh accounts.
+impact: |
+  Customer email list exposed without authentication.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    message: "Thanks — looking into this now."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-200. Rating medium."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 6d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 1d
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: The debug endpoint is off in production.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 500

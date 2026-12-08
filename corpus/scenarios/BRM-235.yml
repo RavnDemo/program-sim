@@ -1,0 +1,42 @@
+id: BRM-235
+title: "Password policy accepts single-character passwords (gift-shop subdomain build)"
+vulnerability_information: |
+  Password policy accepts single-character passwords (gift-shop subdomain build).
+
+  ```
+  Register with password `a`.
+  ```
+
+  Registration succeeds.
+
+  Severity: low. Repro'd twice on fresh accounts.
+impact: |
+  Customers can pick trivially guessable passwords.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: Minimum length 10 and a breached-password check on registration and change.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 150

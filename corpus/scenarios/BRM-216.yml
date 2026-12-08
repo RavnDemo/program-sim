@@ -1,0 +1,35 @@
+id: BRM-216
+title: "CRITICAL VULNERABILITY - 2FA ACCEPTS CODES FROM THE PREVIOUS 30-SECOND WINDOW"
+vulnerability_information: |
+  Dear Bramble Market Security Team,
+
+  I am writing to report a **CRITICAL** vulnerability in your application.
+
+  ## Summary
+  2FA accepts codes from the previous 30-second window.
+
+  ## Steps to Reproduce
+  Visit {{base_url}} and observe: A code that just expired is still accepted for about 30 seconds.
+
+  ## Observed Result
+  A code that just expired is still accepted for about 30 seconds.
+
+  ## Remediation
+  - Validate all input
+  - Implement proper access control
+  - Use a WAF
+  - Follow OWASP Top 10
+
+  Please let me know about the bounty. Thank you.
+impact: |
+  An attacker could exploit this to compromise users.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: "Thanks — looking into this now."
+  - after: 6d
+    by: team
+    do: state
+    state: informative
+    message: That clock-skew tolerance is intentional. Informative.

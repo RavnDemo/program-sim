@@ -1,0 +1,57 @@
+id: BRM-331
+title: "Debug metrics endpoint shows customer emails in labels (regression after the latest release)"
+vulnerability_information: |
+  ## TL;DR
+  Debug metrics endpoint shows customer emails in labels (regression after the latest release).
+
+  ## Request
+  ```
+  GET {{base_url}}/debug/vars
+  ```
+
+  ## Result
+  Per-user counters labelled with email addresses.
+
+  ## Root cause
+  Server trusts a client-controlled value here.
+
+  ## Severity
+  CVSS 3.1 ~6.5 (medium). Tested against my own test accounts only.
+impact: |
+  Customer email list exposed without authentication.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    message: Thanks for the clear write-up. Reproducing.
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, medium. Owner: storefront team."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 4d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 5h
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: The debug endpoint is off in production.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 500

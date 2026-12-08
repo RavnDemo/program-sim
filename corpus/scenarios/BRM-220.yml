@@ -1,0 +1,50 @@
+id: BRM-220
+title: "Application configuration readable without authentication (B2B portal)"
+vulnerability_information: |
+  Application configuration readable without authentication (B2B portal).
+
+  ```
+  GET {{base_url}}/rest/admin/application-configuration
+  ```
+
+  Returns the full server config, including OAuth client ids, feature flags and the chatbot's training file path.
+
+  Severity: medium. Repro'd twice on fresh accounts.
+impact: |
+  Gives an attacker a map of internal configuration and integrations.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: "Thanks — looking into this now."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 6d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 1d
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: The admin configuration endpoint requires an admin token now.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 500

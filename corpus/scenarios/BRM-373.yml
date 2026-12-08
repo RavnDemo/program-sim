@@ -1,0 +1,36 @@
+id: BRM-373
+title: "Critical Security Issue: HTTP OPTIONS method enabled"
+vulnerability_information: |
+  Dear Bramble Market Security Team,
+
+  I am writing to report a **CRITICAL** vulnerability in your application.
+
+  ## Summary
+  HTTP OPTIONS method enabled.
+
+  ## Steps to Reproduce
+  Visit {{base_url}} and observe: The API answers OPTIONS with an Allow header.
+
+  ## Observed Result
+  The API answers OPTIONS with an Allow header.
+
+  ## Remediation
+  - Validate all input
+  - Implement proper access control
+  - Use a WAF
+  - Follow OWASP Top 10
+
+  Please let me know about the bounty. Thank you.
+impact: |
+  An attacker could exploit this to compromise users.
+timeline:
+  - after: 1d
+    by: team
+    do: state
+    state: needs-more-info
+    message: "Could you share a working proof of concept and the impact you observed?"
+  - after: 7d
+    by: team
+    do: state
+    state: informative
+    message: "Closing as we haven't heard back and couldn't reproduce an impact. Happy to reopen with a PoC."

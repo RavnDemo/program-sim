@@ -1,0 +1,56 @@
+id: BRM-316
+title: "Open redirect via userinfo in the redirect allowlist check (mobile API)"
+vulnerability_information: |
+  ## Summary
+  Open redirect via userinfo in the redirect allowlist check (mobile API).
+
+  ## Steps to reproduce
+  ```
+  {{base_url}}/redirect?to=https://bramble.example@attacker.example
+  ```
+
+  ## Observed
+  The browser lands on attacker.example.
+
+  ## Impact
+  Phishing links that start with Bramble's own domain.
+
+  Tested with two accounts I own. Let me know if anything is unclear.
+impact: |
+  Phishing links that start with Bramble's own domain.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    message: "Thanks — looking into this now."
+  - after: 6h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-601. Rating low."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 15m
+    by: team
+    do: comment
+    message: "We've rated this low rather than medium: the impact needs a logged-in victim."
+  - after: 1d
+    by: reporter
+    do: comment
+    message: "Understood, thanks for explaining the rating."
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: The redirect target is parsed and its host compared exactly.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 150

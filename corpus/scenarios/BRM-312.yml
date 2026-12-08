@@ -1,0 +1,33 @@
+id: BRM-312
+title: "[P1] security.txt reveals the security contact - URGENT"
+vulnerability_information: |
+  🚨 Security Alert 🚨
+
+  I have identified a serious vulnerability in Bramble Market.
+
+  **Vulnerability:** security.txt reveals the security contact
+  **Severity:** P1 / Critical
+
+  **Proof:**
+  Visit {{base_url}} and observe: /.well-known/security.txt lists the security team's contact.
+
+  /.well-known/security.txt lists the security team's contact.
+
+  **Recommendation:**
+  1. Patch immediately
+  2. Conduct a full security audit
+  3. Implement defense in depth
+
+  Kindly let me know the bounty amount for this finding. Regards.
+impact: |
+  An attacker could exploit this to compromise users.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: "Received, thank you. We'll update you shortly."
+  - after: 3d
+    by: team
+    do: state
+    state: informative
+    message: That file is public on purpose. Informative.

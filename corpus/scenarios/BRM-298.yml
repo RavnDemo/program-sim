@@ -1,0 +1,42 @@
+id: BRM-298
+title: "Wallet balance of any user readable by user id (legacy v1 endpoint)"
+vulnerability_information: |
+  Wallet balance of any user readable by user id (legacy v1 endpoint).
+
+  ```
+  GET {{base_url}}/rest/wallet/balance?UserId=3
+  ```
+
+  Returns `{"status":"success","data":42.5}` for user 3 while authenticated as user 22.
+
+  Severity: medium. Repro'd twice on fresh accounts.
+impact: |
+  Exposes other customers' stored-value balances.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-639. Rating medium."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 4d
+    by: team
+    do: state
+    state: resolved
+    message: The balance endpoint ignores the UserId parameter and uses the session user.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 500

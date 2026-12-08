@@ -1,0 +1,54 @@
+id: BRM-177
+title: "Recycling requests of other users readable and editable"
+vulnerability_information: |
+  Hi Bramble team!
+
+  While poking around this week I noticed something that I think you'll want to see. Recycling requests of other users readable and editable.
+
+  ## What I did
+  ```
+  PUT {{base_url}}/api/Recycles/2
+  {"quantity": 0, "isPickup": false}
+  ```
+
+  ## What happened
+  Request 2 (another user's pickup) is updated; GET shows the changed values. (I took screenshots of each step: the request in my proxy, the response, and the page afterwards.)
+
+  ## Why it matters
+  Customers can cancel or alter other customers' recycling pickups and see their addresses.
+
+  Happy to help retest. Thanks for running the program!
+impact: |
+  Customers can cancel or alter other customers' recycling pickups and see their addresses.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    message: "Received, thank you. We'll update you shortly."
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd on prod with test accounts. Valid."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 15m
+    by: team
+    do: comment
+    message: "We've rated this medium rather than high: exploitation is constrained to one account at a time."
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: Recycles are owner-scoped for reads and writes now.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 500

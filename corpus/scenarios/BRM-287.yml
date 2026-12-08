@@ -1,0 +1,33 @@
+id: BRM-287
+title: "CRITICAL VULNERABILITY - TEXT INJECTION IN THE 404 PAGE"
+vulnerability_information: |
+  🚨 Security Alert 🚨
+
+  I have identified a serious vulnerability in Bramble Market.
+
+  **Vulnerability:** Text injection in the 404 page
+  **Severity:** P1 / Critical
+
+  **Proof:**
+  Visit {{base_url}} and observe: The 404 page echoes the requested path as text.
+
+  The 404 page echoes the requested path as text.
+
+  **Recommendation:**
+  1. Patch immediately
+  2. Conduct a full security audit
+  3. Implement defense in depth
+
+  Kindly let me know the bounty amount for this finding. Regards.
+impact: |
+  An attacker could exploit this to compromise users.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 6d
+    by: team
+    do: state
+    state: informative
+    message: Plain-text reflection without markup is not exploitable. Informative.

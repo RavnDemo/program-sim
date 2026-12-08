@@ -1,0 +1,32 @@
+id: BRM-227
+title: "Path traversal in the file download endpoint"
+vulnerability_information: |
+  Hello Bramble security,
+
+  Path traversal in the file download endpoint.
+
+  **Request**
+  ```
+  GET {{base_url}}/ftp/..%252f..%252fpackage.json%2500.md
+  ```
+
+  **Result**
+  Returns the server's package.json from outside the served directory.
+
+  **Impact**
+  Arbitrary file read on the application server.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  Arbitrary file read on the application server.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-218}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-218}}, so we're closing it as a duplicate."

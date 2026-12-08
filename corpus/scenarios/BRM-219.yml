@@ -1,0 +1,58 @@
+id: BRM-219
+title: "Deluxe membership features unlocked by setting a flag in the basket request"
+vulnerability_information: |
+  ## TL;DR
+  Deluxe membership features unlocked by setting a flag in the basket request.
+
+  ## Request
+  ```
+  POST {{base_url}}/rest/basket/6/checkout
+  {"couponData":"","deluxe":true}
+  ```
+
+  ## Result
+  Free express delivery and deluxe-only items are applied to a non-deluxe account.
+
+  ## Root cause
+  Server trusts a client-controlled value here.
+
+  ## Severity
+  CVSS 3.1 ~6.5 (medium). Tested against my own test accounts only.
+impact: |
+  Paid membership benefits can be obtained for free.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: "Thanks — looking into this now."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-639. Rating medium."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed and triaged.
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 6d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 5h
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 12d
+    by: team
+    do: state
+    state: resolved
+    message: "Deluxe status is read from the account, not the request."
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 500

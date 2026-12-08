@@ -1,0 +1,33 @@
+id: BRM-381
+title: "CRITICAL VULNERABILITY - HSTS MAX-AGE TOO SHORT ON THE STOREFRONT"
+vulnerability_information: |
+  🚨 Security Alert 🚨
+
+  I have identified a serious vulnerability in Bramble Market.
+
+  **Vulnerability:** HSTS max-age too short on the storefront
+  **Severity:** P1 / Critical
+
+  **Proof:**
+  Visit {{base_url}} and observe: `Strict-Transport-Security: max-age=300` is far below the recommended one year.
+
+  `Strict-Transport-Security: max-age=300` is far below the recommended one year.
+
+  **Recommendation:**
+  1. Patch immediately
+  2. Conduct a full security audit
+  3. Implement defense in depth
+
+  Kindly let me know the bounty amount for this finding. Regards.
+impact: |
+  An attacker could exploit this to compromise users.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    message: "Received, thank you. We'll update you shortly."
+  - after: 3d
+    by: team
+    do: state
+    state: informative
+    message: "Noted for hardening; without a downgrade path this is best practice. Informative."

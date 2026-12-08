@@ -1,0 +1,16 @@
+id: BRM-267
+title: "App traffic readable with a user-installed CA"
+vulnerability_information: |
+  Hello,
+
+  With my own CA installed on my phone I can read Bramble's traffic.
+
+  I think this is a security issue for Bramble Market.
+impact: |
+  Users could be affected.
+timeline:
+  - after: 3h
+    by: team
+    do: state
+    state: not-applicable
+    message: Attacks that need a compromised device are out of scope.

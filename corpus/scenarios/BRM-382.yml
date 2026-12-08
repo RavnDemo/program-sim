@@ -1,0 +1,32 @@
+id: BRM-382
+title: "Internal package name unclaimed on the public registry (gift-shop subdomain build)"
+vulnerability_information: |
+  Hello Bramble security,
+
+  Internal package name unclaimed on the public registry (gift-shop subdomain build).
+
+  **Request**
+  ```
+  `@bramble/pricing-utils` is listed in package.json without a scope registry pin, and the name is unclaimed publicly.
+  ```
+
+  **Result**
+  A build without the private registry config would install a public package of that name.
+
+  **Impact**
+  Code execution in Bramble's build if anyone registers the name.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  Code execution in Bramble's build if anyone registers the name.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-374}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-374}}, so we're closing it as a duplicate."

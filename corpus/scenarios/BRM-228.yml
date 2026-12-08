@@ -1,0 +1,33 @@
+id: BRM-228
+title: "Deluxe membership features unlocked by setting a flag in the basket request"
+vulnerability_information: |
+  Hello Bramble security,
+
+  Deluxe membership features unlocked by setting a flag in the basket request.
+
+  **Request**
+  ```
+  POST {{base_url}}/rest/basket/6/checkout
+  {"couponData":"","deluxe":true}
+  ```
+
+  **Result**
+  Free express delivery and deluxe-only items are applied to a non-deluxe account.
+
+  **Impact**
+  Paid membership benefits can be obtained for free.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  Paid membership benefits can be obtained for free.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-219}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-219}}, so we're closing it as a duplicate."

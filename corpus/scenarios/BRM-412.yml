@@ -1,0 +1,32 @@
+id: BRM-412
+title: "Search endpoint returns full stack traces with SQL (gift-shop subdomain build)"
+vulnerability_information: |
+  Hello Bramble security,
+
+  Search endpoint returns full stack traces with SQL (gift-shop subdomain build).
+
+  **Request**
+  ```
+  GET {{base_url}}/rest/products/search?q='
+  ```
+
+  **Result**
+  A 500 with the full SQL statement, file paths and library versions.
+
+  **Impact**
+  Makes injection work and internal mapping much easier.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  Makes injection work and internal mapping much easier.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-408}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-408}}, so we're closing it as a duplicate."

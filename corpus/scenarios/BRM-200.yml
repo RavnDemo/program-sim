@@ -1,0 +1,18 @@
+id: BRM-200
+title: "Redirect endpoint allows redirects within bramble.example"
+vulnerability_information: |
+  Hi team,
+
+  /redirect?to=/#/basket redirects inside the site.
+
+  Steps: open {{base_url}} and inspect the response.
+
+  Recommendation: fix this as a best practice.
+impact: |
+  Could make other attacks easier.
+timeline:
+  - after: 6d
+    by: team
+    do: state
+    state: informative
+    message: Same-site redirects are intended. Informative.

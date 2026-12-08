@@ -1,0 +1,49 @@
+id: BRM-146
+title: "CI workflow prints a deploy token in public build logs"
+vulnerability_information: |
+  Hello Bramble security,
+
+  CI workflow prints a deploy token in public build logs.
+
+  **Request**
+  ```
+  Open the public CI log for any recent build of {{source_url}}; step "deploy" echoes `DEPLOY_TOKEN`.
+  ```
+
+  **Result**
+  The token is visible in plain text.
+
+  **Impact**
+  Anyone could deploy to Bramble's storefront.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  Anyone could deploy to Bramble's storefront.
+timeline:
+  - after: 5h
+    by: team
+    do: comment
+    message: "Received, thank you. We'll update you shortly."
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, high. Owner: storefront team."
+  - after: 20m
+    by: team
+    do: state
+    state: triaged
+    message: "Triaged; the fix is being worked on."
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 4d
+    by: team
+    do: state
+    state: resolved
+    message: "Token rotated, the echo removed, and log masking turned on."
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 1500

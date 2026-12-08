@@ -1,0 +1,35 @@
+id: BRM-171
+title: "[P1] Product reviews accept ratings outside 1–5 (mobile API) - URGENT"
+vulnerability_information: |
+  🚨 Security Alert 🚨
+
+  I have identified a serious vulnerability in Bramble Market.
+
+  **Vulnerability:** Product reviews accept ratings outside 1–5 (mobile API)
+  **Severity:** P1 / Critical
+
+  **Proof:**
+  POST {{base_url}}/api/Feedbacks
+  {"comment":"x","rating":-100}
+
+  The product's average rating drops sharply from one review.
+
+  **Recommendation:**
+  1. Patch immediately
+  2. Conduct a full security audit
+  3. Implement defense in depth
+
+  Kindly let me know the bounty amount for this finding. Regards.
+impact: |
+  A single account can sink any product's rating.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-159}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-159}}, so we're closing it as a duplicate."

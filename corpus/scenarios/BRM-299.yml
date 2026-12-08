@@ -1,0 +1,33 @@
+id: BRM-299
+title: "Email address can be changed without the current password (mobile API)"
+vulnerability_information: |
+  ## Summary
+  Email address can be changed without the current password (mobile API).
+
+  ## Steps to reproduce
+  ```
+  PUT {{base_url}}/api/Users/22
+  {"email":"attacker@example.test"}
+  (session only, no password)
+  ```
+
+  ## Observed
+  Email changes immediately; a password reset can then be sent to the new address.
+
+  ## Impact
+  A brief session hijack turns into a permanent takeover.
+
+  Tested with two accounts I own. Let me know if anything is unclear.
+impact: |
+  A brief session hijack turns into a permanent takeover.
+timeline:
+  - after: 2h
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-293}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-293}}, so we're closing it as a duplicate."

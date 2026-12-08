@@ -1,0 +1,60 @@
+id: BRM-336
+title: "Password reset tokens never expire and can be reused"
+vulnerability_information: |
+  ## Summary
+  Password reset tokens never expire and can be reused.
+
+  ## Steps to reproduce
+  ```
+  Request a reset, use the link, then use the same link again 3 days later.
+  ```
+
+  ## Observed
+  The second use also succeeds and sets a new password.
+
+  ## Impact
+  A leaked reset link is a permanent account takeover.
+
+  Tested with two accounts I own. Let me know if anything is unclear.
+impact: |
+  A leaked reset link is a permanent account takeover.
+timeline:
+  - after: 1d
+    by: team
+    do: comment
+    message: "Got it, thanks. Checking on our side."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Valid, medium. Owner: storefront team."
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 15m
+    by: team
+    do: comment
+    message: "We've rated this medium rather than high: exploitation is constrained to one account at a time."
+  - after: 4d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 1d
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: Reset tokens are single-use and expire after 30 minutes.
+  - after: 1h
+    by: team
+    do: bounty
+    amount: 500

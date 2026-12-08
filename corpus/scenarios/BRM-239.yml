@@ -1,0 +1,31 @@
+id: BRM-239
+title: "Application configuration readable without authentication (B2B portal)"
+vulnerability_information: |
+  ## Summary
+  Application configuration readable without authentication (B2B portal).
+
+  ## Steps to reproduce
+  ```
+  GET {{base_url}}/rest/admin/application-configuration
+  ```
+
+  ## Observed
+  Returns the full server config, including OAuth client ids, feature flags and the chatbot's training file path.
+
+  ## Impact
+  Gives an attacker a map of internal configuration and integrations.
+
+  Tested with two accounts I own. Let me know if anything is unclear.
+impact: |
+  Gives an attacker a map of internal configuration and integrations.
+timeline:
+  - after: 2d
+    by: team
+    do: comment
+    internal: true
+    message: "Same root cause as {{report:BRM-220}}."
+  - after: 15m
+    by: team
+    do: state
+    state: duplicate
+    message: "Thanks — this was already reported in {{report:BRM-220}}, so we're closing it as a duplicate."

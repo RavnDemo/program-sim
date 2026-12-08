@@ -1,0 +1,31 @@
+id: BRM-134
+title: "CRITICAL VULNERABILITY - PRODUCTION JAVASCRIPT SOURCE MAPS ARE PUBLIC"
+vulnerability_information: |
+  Dear Bramble Market Security Team,
+
+  I am writing to report a **CRITICAL** vulnerability in your application.
+
+  ## Summary
+  Production JavaScript source maps are public.
+
+  ## Steps to Reproduce
+  Visit {{base_url}} and observe: main.js.map is downloadable and reveals the original source.
+
+  ## Observed Result
+  main.js.map is downloadable and reveals the original source.
+
+  ## Remediation
+  - Validate all input
+  - Implement proper access control
+  - Use a WAF
+  - Follow OWASP Top 10
+
+  Please let me know about the bounty. Thank you.
+impact: |
+  An attacker could exploit this to compromise users.
+timeline:
+  - after: 4h
+    by: team
+    do: state
+    state: informative
+    message: Our source is public anyway. Informative.

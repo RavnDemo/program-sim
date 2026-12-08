@@ -1,0 +1,57 @@
+id: BRM-328
+title: "Password policy accepts single-character passwords"
+vulnerability_information: |
+  Hello Bramble security,
+
+  Password policy accepts single-character passwords.
+
+  **Request**
+  ```
+  Register with password `a`.
+  ```
+
+  **Result**
+  Registration succeeds.
+
+  **Impact**
+  Customers can pick trivially guessable passwords.
+
+  I checked hacktivity and didn't see this one disclosed, so hopefully it's new.
+impact: |
+  Customers can pick trivially guessable passwords.
+timeline:
+  - after: 45m
+    by: team
+    do: comment
+    message: "Thanks for the report, we're reproducing it."
+  - after: 30m
+    by: team
+    do: comment
+    internal: true
+    message: "Repro'd. CWE-521. Rating low."
+  - after: 1h
+    by: team
+    do: state
+    state: triaged
+    message: "Reproduced — triaged."
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 4d
+    by: reporter
+    do: comment
+    message: "Any update on this one?"
+  - after: 5h
+    by: team
+    do: comment
+    message: "Fix is in review, should ship this week."
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: Minimum length 10 and a breached-password check on registration and change.
+  - after: 1d
+    by: team
+    do: bounty
+    amount: 150
