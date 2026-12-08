@@ -60,6 +60,10 @@ jobs:
           H1_NIGHTJAR_TOKEN: ${{ secrets.H1_NIGHTJAR_TOKEN }}
           H1_QUILLFEATHER_TOKEN: ${{ secrets.H1_QUILLFEATHER_TOKEN }}
           H1_SLOPSTORM_TOKEN: ${{ secrets.H1_SLOPSTORM_TOKEN }}
+          H1_GOSHAWK_TOKEN: ${{ secrets.H1_GOSHAWK_TOKEN }}
+          H1_WRENLING_TOKEN: ${{ secrets.H1_WRENLING_TOKEN }}
+          H1_MAGPIE_TOKEN: ${{ secrets.H1_MAGPIE_TOKEN }}
+          H1_GUSTLARK_TOKEN: ${{ secrets.H1_GUSTLARK_TOKEN }}
           RAVN_ISA_KEY: ${{ secrets.RAVN_ISA_KEY }}
           RAVN_UNWRAP_TOKEN: ${{ secrets.RAVN_UNWRAP_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

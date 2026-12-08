@@ -162,3 +162,30 @@ test('a filed scenario carries its lag', async () => {
   await tick(Date.parse('2026-11-10T00:00:00Z'), c, cfg, off, h1, { dryRun: true })
   assert.equal(off.scenarios['T-001'].lag, 1)
 })
+
+test('roles: a role files as its account when active, else its fallback, and the filer is fixed at filing', async () => {
+  const { resolveReporter, checkRoles } = await import('../src/config.ts')
+  const withRoles = (active: boolean): Config => ({
+    ...cfg,
+    personas: {
+      hackers: { a: { h1_username: 'a', email: 'a@x' }, b: { h1_username: 'b', email: 'b@x', active } },
+      team: {},
+      roles: { pro: { account: 'b', fallback: 'a' } },
+    },
+  })
+  assert.equal(resolveReporter(withRoles(false), 'pro'), 'a')
+  assert.equal(resolveReporter(withRoles(true), 'pro'), 'b')
+  assert.equal(resolveReporter(withRoles(false), 'a'), 'a')
+  assert.throws(() => resolveReporter(withRoles(false), 'nobody'))
+  assert.deepEqual(checkRoles(withRoles(false)), [])
+
+  const c = corpus()
+  c.rows[0].reporter = 'pro'
+  const l = emptyLedger('p')
+  const { h1, calls } = recorder()
+  await tick(Date.parse('2026-11-10T00:00:00Z'), c, withRoles(false), l, h1, { dryRun: true })
+  assert.equal(l.scenarios['T-001'].as, 'a')
+  assert.ok(calls[0].startsWith('file a '))
+  // switching the role's account on later doesn't move the report already filed
+  assert.equal(l.scenarios['T-001'].as ?? resolveReporter(withRoles(true), 'pro'), 'a')
+})

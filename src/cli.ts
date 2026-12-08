@@ -16,7 +16,7 @@
  */
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { loadConfig } from './config.ts'
+import { loadConfig, checkRoles, reporterNames } from './config.ts'
 import { loadCorpus, validate } from './corpus.ts'
 import { readLedger, writeLedger, emptyLedger } from './ledger.ts'
 import { tick, status, fileNow, stepNow, finishNow } from './engine.ts'
@@ -50,7 +50,7 @@ function h1(): H1 {
 async function main() {
   switch (cmd) {
     case 'validate': {
-      const problems = validate(corpus, cfg.program.assets, Object.keys(cfg.personas.hackers))
+      const problems = [...checkRoles(cfg), ...validate(corpus, cfg.program.assets, reporterNames(cfg))]
       for (const p of problems) console.log(p)
       console.log(problems.length ? `${problems.length} problem(s)` : `corpus OK: ${corpus.rows.length} scenarios, ${corpus.scenarios.size} written`)
       process.exit(problems.length ? 1 : 0)

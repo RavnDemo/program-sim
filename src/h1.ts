@@ -1,4 +1,5 @@
 import type { Config } from './config.ts'
+import { activeHackers } from './config.ts'
 import type { Rating, State } from './corpus.ts'
 
 export interface NewReport {
@@ -209,7 +210,7 @@ export class LiveH1 implements H1 {
     try {
       out.team = { ok: true, program_id: await this.teamProgram() }
     } catch (e) { out.team = { ok: false, error: (e as Error).message } }
-    for (const persona of Object.keys(this.cfg.personas.hackers)) {
+    for (const persona of activeHackers(this.cfg)) {
       const r: Record<string, unknown> = {}
       try {
         await this.call(this.hackerAuth(persona), 'GET', '/hackers/me/reports?page[size]=1')

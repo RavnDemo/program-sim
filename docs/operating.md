@@ -30,6 +30,28 @@ Hacker tokens: hackerone.com/settings/api_token/edit (one per account; regenerat
 Repo variables: `SIM_ENABLED` (scheduled runs on — **true**), `SIM_LIVE` (scheduled runs act on HackerOne — **false**,
 so the hourly run is a dry run against `dry-run.json` on the `ledger` branch).
 
+## Reporter roles (swappable accounts)
+
+Scenarios from BRM-126 on name a **role** as `reporter` (`pro`, `beginner`, `dup-filer`, `slop2`), not an account.
+`config/personas.yml → roles` maps each role to an `account` and a `fallback`:
+
+| role | account | fallback | who |
+| --- | --- | --- | --- |
+| `pro` | `goshawk` | `nightjar` | strong professional |
+| `beginner` | `wrenling` | `quillfeather` | starts noisy, improves |
+| `dup-filer` | `magpie` | `quillfeather` | finds real things, usually second |
+| `slop2` | `gustlark` | `slopstorm` | a second slop account |
+
+- A role files as its account when that persona is active (`active` unset or `true`), else as its fallback.
+- The persona that actually filed is stored on the ledger entry (`as`). Reporter comments on that report come from the
+  same account, and switching a role later never moves a report that's already filed.
+- **Switching an account on is one config change:** add the account to the *Program viewers for Bramble Market H1B*
+  group in HackerOne, then set its `active: true` in `config/personas.yml`. No corpus edits, no ledger rewrites.
+- `goshawk`, `wrenling`, `magpie` and `gustlark` exist (2026-12-08). Each has 2FA, an API token, a 1Password item
+  `H1 ravndemo_<key>` and the GH secret `H1_<KEY>_TOKEN`. They're `active: false`: the sandbox org refused to add them
+  ("Maximum number of invitations reached"). Free a seat (or get the cap raised), add them, then flip them on.
+- `validate` checks every role's account and fallback. `check` only checks active personas.
+
 ## Going live
 
 1. **Invite the hackers.** HackerOne refuses invitations until the program has a logo (done) **and a payment

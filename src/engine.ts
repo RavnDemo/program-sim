@@ -1,4 +1,5 @@
 import type { Config } from './config.ts'
+import { resolveReporter } from './config.ts'
 import type { Corpus, Scenario, Step } from './corpus.ts'
 import { CLOSED } from './corpus.ts'
 import type { Ledger, LedgerEntry } from './ledger.ts'
@@ -69,14 +70,15 @@ export async function tick(now: number, c: Corpus, cfg: Config, l: Ledger, h1: H
     if (due > now) break
     const at = Math.max(due, now - 6 * 3_600_000) // never chain from further back than 6h; a long outage doesn't flood
     try {
-      const reportId = await fileScenario(s, cfg, l, h1)
+      const as = resolveReporter(cfg, s.row.reporter)
+      const reportId = await fileScenario(s, cfg, l, h1, as)
       const speed = backfilling() ? cfg.cadence.backfill.speed : 1
-      l.scenarios[id] = { report_id: reportId, filed_at: iso(at), speed, lag: cfg.cadence.steps.lag === false ? 1 : lagFor(id), next_step: 0, last_at: iso(at) }
+      l.scenarios[id] = { report_id: reportId, filed_at: iso(at), speed, lag: cfg.cadence.steps.lag === false ? 1 : lagFor(id), as, next_step: 0, last_at: iso(at) }
       l.last_arrival_at = iso(at)
       if (backfilling()) l.backfill!.remaining -= 1
       if (l.backfill && l.backfill.remaining <= 0) delete l.backfill
-      record(id, 'file', true, `#${reportId} as ${s.row.reporter}`)
-      say(`filed ${id} as ${s.row.reporter} → #${reportId}${speed !== 1 ? ` (backfill, ×${speed})` : ''}`)
+      record(id, 'file', true, `#${reportId} as ${as}${as !== s.row.reporter ? ` (${s.row.reporter})` : ''}`)
+      say(`filed ${id} as ${as} → #${reportId}${speed !== 1 ? ` (backfill, ×${speed})` : ''}`)
       filed++
       opts.save?.()
     } catch (e) {
@@ -128,9 +130,9 @@ export async function tick(now: number, c: Corpus, cfg: Config, l: Ledger, h1: H
   return l
 }
 
-async function fileScenario(s: Scenario, cfg: Config, l: Ledger, h1: H1): Promise<string> {
+async function fileScenario(s: Scenario, cfg: Config, l: Ledger, h1: H1, as: string = resolveReporter(cfg, s.row.reporter)): Promise<string> {
   const r = s.row
-  return h1.file(r.reporter, {
+  return h1.file(as, {
     title: render(s.title, cfg, l),
     vulnerability_information: render(s.vulnerability_information, cfg, l),
     impact: render(s.impact, cfg, l),
@@ -144,7 +146,7 @@ async function runStep(s: Scenario, step: Step, e: LedgerEntry, cfg: Config, l: 
   const id = e.report_id!
   switch (step.do) {
     case 'comment':
-      if (step.by === 'reporter') return h1.reporterComment(s.row.reporter, id, render(step.message, cfg, l))
+      if (step.by === 'reporter') return h1.reporterComment(e.as ?? resolveReporter(cfg, s.row.reporter), id, render(step.message, cfg, l))
       return h1.teamComment(id, render(step.message, cfg, l), step.internal ?? false)
     case 'state': {
       const original = step.state === 'duplicate' && s.row.duplicate_of ? l.scenarios[s.row.duplicate_of]?.report_id : undefined
@@ -187,8 +189,9 @@ export async function fileNow(now: number, id: string, c: Corpus, cfg: Config, l
   const s = c.scenarios.get(id)
   if (!s) throw new Error(`no scenario ${id}`)
   if (l.scenarios[id]) throw new Error(`${id} is already filed as #${l.scenarios[id].report_id}`)
-  const reportId = await fileScenario(s, cfg, l, h1)
-  l.scenarios[id] = { report_id: reportId, filed_at: iso(now), speed: 1, lag: cfg.cadence.steps.lag === false ? 1 : lagFor(id), next_step: 0, last_at: iso(now) }
+  const as = resolveReporter(cfg, s.row.reporter)
+  const reportId = await fileScenario(s, cfg, l, h1, as)
+  l.scenarios[id] = { report_id: reportId, filed_at: iso(now), speed: 1, lag: cfg.cadence.steps.lag === false ? 1 : lagFor(id), as, next_step: 0, last_at: iso(now) }
   l.log.push({ at: iso(now), id, action: 'file (manual)', ok: true, detail: `#${reportId}`, ...(dryRun ? { dry_run: true } : {}) })
   return reportId
 }
@@ -241,8 +244,9 @@ export async function finishNow(now: number, more: number, c: Corpus, cfg: Confi
   for (let i = 0; i < more; i++) {
     const id = nextUnfiled(c, l)
     if (!id) break
-    const reportId = await fileScenario(c.scenarios.get(id)!, cfg, l, h1)
-    l.scenarios[id] = { report_id: reportId, filed_at: iso(now), speed: 1, next_step: 0, last_at: iso(now) }
+    const as = resolveReporter(cfg, c.scenarios.get(id)!.row.reporter)
+    const reportId = await fileScenario(c.scenarios.get(id)!, cfg, l, h1, as)
+    l.scenarios[id] = { report_id: reportId, filed_at: iso(now), speed: 1, as, next_step: 0, last_at: iso(now) }
     l.last_arrival_at = iso(now)
     say(`filed ${id} → #${reportId}`)
     save?.()

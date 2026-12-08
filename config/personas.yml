@@ -10,6 +10,34 @@ hackers:
   slopstorm:
     h1_username: ravndemo_slopstorm
     email: david+h1-slopstorm@davidwelch.co
+  # Created 2026-12-08 (2FA, API token, 1Password, GH secret H1_<KEY>_TOKEN) but NOT in the org yet:
+  # HackerOne's sandbox refuses more members ("Maximum number of invitations reached"). Until a seat frees up they
+  # are `active: false` and their roles below file as the fallback. To switch one on: add it to the
+  # *Program viewers for Bramble Market H1B* group, then flip `active: true`. Nothing else changes.
+  goshawk:
+    h1_username: ravndemo_goshawk
+    email: david+h1-goshawk@davidwelch.co
+    active: false
+  wrenling:
+    h1_username: ravndemo_wrenling
+    email: david+h1-wrenling@davidwelch.co
+    active: false
+  magpie:
+    h1_username: ravndemo_magpie
+    email: david+h1-magpie@davidwelch.co
+    active: false
+  gustlark:
+    h1_username: ravndemo_gustlark
+    email: david+h1-gustlark@davidwelch.co
+    active: false
+# Reporter roles. The corpus may name a role as `reporter` instead of an account. A role files as its `account` when that
+# account is active, else as its `fallback`. The account that filed is stored on the ledger entry, so changing a role
+# later only affects reports filed after the change: no corpus edits, no ledger rewrites.
+roles:
+  pro:        { account: goshawk,  fallback: nightjar }       # strong professional: exact, rarely wrong
+  beginner:   { account: wrenling, fallback: quillfeather }   # starts noisy, gets better over time
+  dup-filer:  { account: magpie,   fallback: quillfeather }   # finds real things, usually second
+  slop2:      { account: gustlark, fallback: slopstorm }      # a second slop account
 team:
   triager:
     h1_username: ravndemo_triage
