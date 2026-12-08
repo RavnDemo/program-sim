@@ -10303,6 +10303,62 @@
           "version": "bramble-agent/1"
         }
       }
+    },
+    "f44442ac-866f-4941-b4d1-13e149e86112": {
+      "stage": "classify",
+      "stageRunId": "f44442ac-866f-4941-b4d1-13e149e86112",
+      "attempt": 1,
+      "reportId": "29bbbb2a-1345-44a9-9534-884af71a2d56",
+      "externalRef": "4280700",
+      "at": "2026-12-08T05:12:22.837Z",
+      "code": "accepted",
+      "out": {
+        "verdict": {
+          "isSecurityRelevant": {
+            "value": false
+          },
+          "severity": {
+            "value": "none"
+          },
+          "category": {
+            "value": "out-of-scope"
+          },
+          "isLikelyAiSlop": {
+            "value": false
+          },
+          "hasPoc": {
+            "value": true
+          },
+          "confidence": {
+            "value": 0.9
+          },
+          "weaknesses": {
+            "value": [
+              {
+                "cwe": "CWE-942"
+              }
+            ]
+          },
+          "products": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "duplicateOf": {
+            "value": null,
+            "reason": "not-observed"
+          }
+        },
+        "answers": {
+          "value": null,
+          "reason": "not-declared"
+        },
+        "ranBy": {
+          "model": {
+            "value": "claude-opus-5-5"
+          },
+          "version": "bramble-agent/1"
+        }
+      }
     }
   }
 }
