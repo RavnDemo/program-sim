@@ -10557,6 +10557,82 @@
           "version": "bramble-agent/1"
         }
       }
+    },
+    "c0fcc2ba-2268-4205-b11b-be8c53c1fae2": {
+      "stage": "assess",
+      "stageRunId": "c0fcc2ba-2268-4205-b11b-be8c53c1fae2",
+      "attempt": 1,
+      "reportId": "44e027df-9152-445b-86aa-995f104be0ac",
+      "externalRef": "4284486",
+      "at": "2026-12-09T04:11:45.763Z",
+      "code": "accepted",
+      "route": {
+        "value": {
+          "track": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "action": "auto-close",
+          "reasons": {
+            "value": [
+              "slop"
+            ]
+          }
+        }
+      },
+      "out": {
+        "proposed": {
+          "value": "reject"
+        },
+        "severity": {
+          "value": "none"
+        },
+        "ranBy": {
+          "tool": "bramble-agent",
+          "version": "1"
+        },
+        "card": {
+          "value": "https://hackerone.com/reports/4284486"
+        }
+      }
+    },
+    "be291e0b-3d37-40da-9596-29a36a2b333a": {
+      "stage": "assess",
+      "stageRunId": "be291e0b-3d37-40da-9596-29a36a2b333a",
+      "attempt": 1,
+      "reportId": "848e646a-f70c-448b-a15b-3bc3507e5c25",
+      "externalRef": "4284487",
+      "at": "2026-12-09T04:11:51.893Z",
+      "code": "accepted",
+      "route": {
+        "value": {
+          "track": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "action": "escalate",
+          "reasons": {
+            "value": [
+              "escalate"
+            ]
+          }
+        }
+      },
+      "out": {
+        "proposed": {
+          "value": "accept"
+        },
+        "severity": {
+          "value": "medium"
+        },
+        "ranBy": {
+          "tool": "bramble-agent",
+          "version": "1"
+        },
+        "card": {
+          "value": "https://hackerone.com/reports/4284487"
+        }
+      }
     }
   }
 }
