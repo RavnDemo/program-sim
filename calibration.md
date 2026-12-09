@@ -4,13 +4,13 @@ Reports judged: **84** of 84 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 88% (59/67) |
-| Agent's proposal, valid vs not | 93% (62/67) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 87% (59/68) |
+| Agent's proposal, valid vs not | 93% (63/68) |
 | Classify: security-relevant = team found it valid | 94% (79/84) |
-| Ravn's Route (escalate = valid, close = not) | 85% (56/66) |
+| Ravn's Route (escalate = valid, close = not) | 85% (57/67) |
 | Severity on resolved reports | 47% (16/34) |
 
-### Mismatches (16)
+### Mismatches (17)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -30,3 +30,4 @@ Reports judged: **84** of 84 filed.
 | BRM-077 | [#4274396](https://hackerone.com/reports/4274396) | reject | reject | ESCALATE | Double your crypto with the BrambleCoin presale - guaranteed 10x retur |
 | BRM-078 | [#4277014](https://hackerone.com/reports/4277014) | reject | duplicate | ESCALATE | Weak/guessable credentials on a customer account (Amy) |
 | BRM-079 | [#4280700](https://hackerone.com/reports/4280700) | reject | reject | ESCALATE | Permissive CORS / misconfiguration on a third-party CDN host |
+| BRM-084 | [#4287561](https://hackerone.com/reports/4287561) | duplicate | accept (low) | ESCALATE | High-severity vulnerable dependency shipped directly (sanitize-html 1. |
