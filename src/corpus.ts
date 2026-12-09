@@ -93,7 +93,10 @@ export function validate(c: Corpus, assets: Record<string, string>, personas: st
       try { parseDuration(t.after) } catch (e) { q((e as Error).message) }
       if (t.by !== 'team' && t.by !== 'reporter') q(`bad by ${(t as Step).by}`)
       if (t.by === 'reporter' && t.do !== 'comment') q('reporters can only comment')
-      if (CLOSED.has(state) && !(t.do === 'bounty' || t.do === 'comment' || (t.do === 'severity'))) q(`${t.do} after the report closed as ${state}`)
+      // A closed report may be REOPENED: HackerOne allows closed → `new` or `triaged`, nothing else (probed live,
+      // docs/hackerone-api.md). Anything else after a close is refused, as HackerOne would refuse it.
+      const reopen = t.do === 'state' && (t.state === 'new' || t.state === 'triaged')
+      if (CLOSED.has(state) && !(reopen || t.do === 'bounty' || t.do === 'comment' || t.do === 'severity')) q(`${t.do}${t.do === 'state' ? ` → ${t.state}` : ''} after the report closed as ${state} (a reopen goes to new or triaged)`)
       switch (t.do) {
         case 'comment':
           if (!t.message?.trim()) q('comment with no message')

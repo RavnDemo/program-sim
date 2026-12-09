@@ -46,3 +46,17 @@ timeline:
     by: team
     do: bounty
     amount: 3000
+  - after: 8d
+    by: reporter
+    do: comment
+    message: "The fix doesn't hold: the same request works again on the current build."
+  - after: 2h
+    by: team
+    do: state
+    state: triaged
+    message: Reopening while we look at the regression.
+  - after: 5d
+    by: team
+    do: state
+    state: resolved
+    message: "Fixed for good this time: the check now lives in the shared handler."

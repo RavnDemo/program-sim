@@ -171,6 +171,12 @@ Allowed transitions, from the docs table:
 
 The simulator should therefore go new → triaged → resolved. An N/A can be reopened through `new`.
 
+**Reopen, probed live 2026-12-08** (team token, sandbox program): spam → `triaged` ✓, then back to `spam` ✓;
+informative → `new` ✓, then back to `informative` ✓; resolved → `triaged` ✓, then `resolved` again ✓;
+resolved → `needs-more-info` ✗ (`Cannot transition from resolved to needs-more-info`). So a reopen is a state change
+to `new` or `triaged`; the reporter can't reopen through the API, only comment. Ravn sees `activity-bug-reopened` /
+`report_reopened` for it.
+
 ### Comment: `POST /v1/reports/{id}/activities`
 
 ```json

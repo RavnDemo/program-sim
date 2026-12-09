@@ -60,3 +60,17 @@ timeline:
     by: team
     do: bounty
     amount: 150
+  - after: 3d
+    by: reporter
+    do: comment
+    message: "The patch only covers the web endpoint; the same call through the mobile API still works."
+  - after: 1d
+    by: team
+    do: state
+    state: triaged
+    message: "Reopened, reproduced on the current build."
+  - after: 5d
+    by: team
+    do: state
+    state: resolved
+    message: Regression fixed and covered by a test.

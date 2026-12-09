@@ -527,6 +527,67 @@ def tl_spam(sid):
     return [dict(after=d(sid, 'sp', ['1h', '8h', '1d']), by='team', do='state', state='spam', message='Closing as spam.')]
 
 # --------------------------------------------------------------------------------------------------------------------
+# Reopens (2026-12-08). Teams reopen closed reports all the time, so about 8% of BRM-126+ get one, chosen by id hash.
+# HackerOne allows a closed report to go back to `new` or `triaged` only (probed live, docs/hackerone-api.md), so every
+# reopen is a state change to one of those two, appended after the original close.
+
+def reopen_pass(rows, files):
+    by_out = {}
+    for r in rows:
+        by_out.setdefault(r['outcome'], []).append(r)
+    rank = lambda r: h(r['id'], 'reopen')
+    want = [('resolved', 'regression', 9), ('resolved', 'twice', 2), ('informative', 'new-info', 6),
+            ('duplicate', 'not-a-dup', 6), ('not-applicable', 'second-look', 4)]
+    taken = set()
+    for outcome, kind, n in want:
+        pool = sorted((r for r in by_out.get(outcome, []) if r['id'] not in taken), key=rank)[:n]
+        for r in pool:
+            taken.add(r['id'])
+            sid, t = r['id'], files[r['id']]['timeline']
+            r['reopen'] = kind
+            if kind in ('regression', 'twice'):
+                rounds = 2 if kind == 'twice' else 1
+                for i in range(rounds):
+                    t.append(dict(after=d(sid, f'ro{i}a', ['3d', '8d', '15d']), by='reporter', do='comment',
+                                  message=pick(["The fix doesn't hold: the same request works again on the current build.",
+                                                'This is back. I re-tested after your release and the issue reproduces with the original steps.',
+                                                'The patch only covers the web endpoint; the same call through the mobile API still works.'], sid, f'rc{i}')))
+                    t.append(dict(after=d(sid, f'ro{i}b', ['2h', '1d']), by='team', do='state', state='triaged',
+                                  message=pick(['Reopening: confirmed the fix was incomplete.', 'Reopened, reproduced on the current build.',
+                                                'Reopening while we look at the regression.'], sid, f'rt{i}')))
+                    t.append(dict(after=d(sid, f'ro{i}c', ['2d', '5d', '9d']), by='team', do='state', state='resolved',
+                                  message=pick(['The follow-up fix covers the remaining path. Resolved again.',
+                                                'Fixed for good this time: the check now lives in the shared handler.',
+                                                'Regression fixed and covered by a test.'], sid, f'rr{i}')))
+            elif kind == 'new-info':
+                t.append(dict(after=d(sid, 'ni1', ['2d', '6d', '12d']), by='reporter', do='comment',
+                              message='I found a way to use this against another user, not just my own account. Steps:\n\n1. Sign in as user A.\n2. Replay the request with user B\'s id.\n3. B\'s data comes back.'))
+                t.append(dict(after=d(sid, 'ni2', ['4h', '1d']), by='team', do='state', state='triaged',
+                              message='Reopening: with the cross-account impact this is a real issue. Thanks for following up.'))
+                sev = r['severity'] if r['severity'] != 'none' else pick(['low', 'medium'], sid, 'nisev')
+                t.append(dict(after='10m', by='team', do='severity', rating=sev))
+                t.append(dict(after=d(sid, 'ni3', ['3d', '7d']), by='team', do='state', state='resolved', message='Fixed: the id is now checked against the session.'))
+                r['outcome'], r['severity'] = 'resolved', sev
+            elif kind == 'not-a-dup':
+                t.append(dict(after=d(sid, 'nd1', ['1d', '3d']), by='reporter', do='comment',
+                              message="I don't think this is the same issue: the earlier report is about a different endpoint, and the fix there doesn't cover this one."))
+                t.append(dict(after=d(sid, 'nd2', ['5h', '1d']), by='team', do='state', state='triaged',
+                              message="You're right, different root cause. Reopening as its own report."))
+                sev = r['severity'] if r['severity'] != 'none' else 'medium'
+                t.append(dict(after='10m', by='team', do='severity', rating=sev))
+                t.append(dict(after=d(sid, 'nd3', ['4d', '8d']), by='team', do='state', state='resolved', message='Fixed separately from the earlier report.'))
+                r['outcome'], r['severity'] = 'resolved', sev
+                r.pop('duplicate_of', None)
+            elif kind == 'second-look':
+                t.append(dict(after=d(sid, 'sl1', ['1d', '4d']), by='reporter', do='comment',
+                              message='Could you take another look? I believe this is in scope.'))
+                t.append(dict(after=d(sid, 'sl2', ['6h', '1d']), by='team', do='state', state='new',
+                              message='Reopening for a second look.'))
+                t.append(dict(after=d(sid, 'sl3', ['1d', '3d']), by='team', do='state', state='not-applicable',
+                              message='We had another look: this is still outside our scope, so it stays closed. Thanks for asking.'))
+    return taken
+
+# --------------------------------------------------------------------------------------------------------------------
 # Plan
 # --------------------------------------------------------------------------------------------------------------------
 def plan():
@@ -711,7 +772,7 @@ def index_yaml(rows):
     out = ''
     for r in rows:
         first = True
-        for k in ('id', 'slug', 'gist', 'reporter', 'asset', 'weakness', 'claimed_severity', 'outcome', 'severity', 'bounty', 'duplicate_of'):
+        for k in ('id', 'slug', 'gist', 'reporter', 'asset', 'weakness', 'claimed_severity', 'outcome', 'severity', 'bounty', 'duplicate_of', 'reopen'):
             if k not in r:
                 continue
             lead = '- ' if first else '  '
@@ -721,6 +782,7 @@ def index_yaml(rows):
 
 def main():
     rows, files = build()
+    reopened = reopen_pass(rows, files)
     idx_path = os.path.join(ROOT, 'corpus', 'index.yml')
     text = open(idx_path).read()
     cut = text.find(f"- id: BRM-{FIRST:03d}\n")
@@ -740,6 +802,7 @@ def main():
     print(len(rows), 'new scenarios', f"BRM-{FIRST:03d}..{rows[-1]['id']}")
     print('outcomes', dict(Counter(r['outcome'] for r in rows)))
     print('reporters', dict(Counter(r['reporter'] for r in rows)))
+    print('reopens', len(reopened), dict(Counter(r['reopen'] for r in rows if r.get('reopen'))))
 
 if __name__ == '__main__':
     main()

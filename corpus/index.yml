@@ -1628,9 +1628,10 @@ scenarios:
   asset: web
   weakness: cwe-200
   claimed_severity: low
-  outcome: informative
-  severity: none
+  outcome: resolved
+  severity: low
   bounty: 0
+  reopen: new-info
 - id: BRM-141
   slug: I-email-enum-register-2
   gist: Registration reveals whether an email is already used
@@ -1922,6 +1923,7 @@ scenarios:
   outcome: not-applicable
   severity: none
   bounty: 0
+  reopen: second-look
 - id: BRM-170
   slug: N-na-cdn-1
   gist: Permissive CORS on the third-party CDN host
@@ -2092,6 +2094,7 @@ scenarios:
   outcome: resolved
   severity: critical
   bounty: 3000
+  reopen: twice
 - id: BRM-187
   slug: I-csv-injection-own-2
   gist: Formula injection in your own exported data
@@ -2099,9 +2102,10 @@ scenarios:
   asset: api
   weakness: cwe-1236
   claimed_severity: low
-  outcome: informative
-  severity: none
+  outcome: resolved
+  severity: medium
   bounty: 0
+  reopen: new-info
 - id: BRM-188
   slug: I-rate-limit-newsletter-1
   gist: No rate limiting on newsletter signup
@@ -2258,9 +2262,10 @@ scenarios:
   asset: api
   weakness: cwe-204
   claimed_severity: critical
-  outcome: informative
-  severity: none
+  outcome: resolved
+  severity: low
   bounty: 0
+  reopen: new-info
 - id: BRM-204
   slug: S-spam-gibberish-2
   gist: test test asdf
@@ -2316,9 +2321,10 @@ scenarios:
   asset: web
   weakness: cwe-1104
   claimed_severity: low
-  outcome: informative
-  severity: none
+  outcome: resolved
+  severity: low
   bounty: 0
+  reopen: new-info
 - id: BRM-210
   slug: X-misc-captcha-reuse-2-dup1
   gist: "Duplicate of BRM-202: Feedback captcha answer can be reused indefinitely (gift-shop subdomain build)"
@@ -2523,6 +2529,7 @@ scenarios:
   outcome: resolved
   severity: low
   bounty: 150
+  reopen: regression
 - id: BRM-230
   slug: X-auth-oauth-email-merge-2
   gist: "OAuth sign-in merges into an existing account by unverified email (B2B portal)"
@@ -2820,6 +2827,7 @@ scenarios:
   outcome: not-applicable
   severity: none
   bounty: 0
+  reopen: second-look
 - id: BRM-259
   slug: X-xss-review-author-3
   gist: "Stored XSS via product review author field (B2B portal)"
@@ -2971,6 +2979,7 @@ scenarios:
   outcome: not-applicable
   severity: none
   bounty: 0
+  reopen: second-look
 - id: BRM-274
   slug: X-inj-nosql-tracking
   gist: NoSQL operator injection in order tracking
@@ -2981,6 +2990,7 @@ scenarios:
   outcome: resolved
   severity: high
   bounty: 1500
+  reopen: regression
 - id: BRM-275
   slug: I-robots-paths-1
   gist: robots.txt reveals the /ftp directory
@@ -3201,9 +3211,10 @@ scenarios:
   asset: web
   weakness: cwe-1104
   claimed_severity: critical
-  outcome: informative
-  severity: none
+  outcome: resolved
+  severity: medium
   bounty: 0
+  reopen: new-info
 - id: BRM-297
   slug: X-inj-email-header
   gist: Email header injection in the contact form
@@ -3255,6 +3266,7 @@ scenarios:
   outcome: resolved
   severity: critical
   bounty: 3000
+  reopen: regression
 - id: BRM-302
   slug: I-email-enum-register-1
   gist: Registration reveals whether an email is already used
@@ -3275,6 +3287,7 @@ scenarios:
   outcome: resolved
   severity: high
   bounty: 1500
+  reopen: regression
 - id: BRM-304
   slug: N-na-rooted-2
   gist: Session token stored in localStorage readable on a rooted device
@@ -3292,10 +3305,10 @@ scenarios:
   asset: web
   weakness: cwe-287
   claimed_severity: critical
-  outcome: duplicate
+  outcome: resolved
   severity: critical
   bounty: 0
-  duplicate_of: BRM-301
+  reopen: not-a-dup
 - id: BRM-306
   slug: X-auth-host-header-reset-2
   gist: "Password reset link built from the Host header (legacy v1 endpoint)"
@@ -3477,10 +3490,10 @@ scenarios:
   asset: source
   weakness: cwe-798
   claimed_severity: high
-  outcome: duplicate
+  outcome: resolved
   severity: high
   bounty: 0
-  duplicate_of: BRM-307
+  reopen: not-a-dup
 - id: BRM-324
   slug: N-na-ratelimit-search-1
   gist: Search API can be called many times
@@ -3582,6 +3595,7 @@ scenarios:
   outcome: resolved
   severity: medium
   bounty: 500
+  reopen: regression
 - id: BRM-334
   slug: X-auth-reset-token-reuse-2
   gist: "Password reset tokens never expire and can be reused (mobile API)"
@@ -3710,10 +3724,10 @@ scenarios:
   asset: web
   weakness: cwe-200
   claimed_severity: medium
-  outcome: duplicate
+  outcome: resolved
   severity: low
   bounty: 0
-  duplicate_of: BRM-332
+  reopen: not-a-dup
 - id: BRM-347
   slug: N-na-rooted-1
   gist: Session token stored in localStorage readable on a rooted device
@@ -3734,6 +3748,7 @@ scenarios:
   outcome: resolved
   severity: medium
   bounty: 500
+  reopen: twice
 - id: BRM-349
   slug: I-cookie-samesite-2
   gist: Language preference cookie lacks SameSite
@@ -3852,10 +3867,10 @@ scenarios:
   asset: web
   weakness: cwe-79
   claimed_severity: critical
-  outcome: duplicate
+  outcome: resolved
   severity: medium
   bounty: 0
-  duplicate_of: BRM-348
+  reopen: not-a-dup
 - id: BRM-361
   slug: X-src-ci-token-2
   gist: "CI workflow prints a deploy token in public build logs (mobile API)"
@@ -3896,6 +3911,7 @@ scenarios:
   outcome: not-applicable
   severity: none
   bounty: 0
+  reopen: second-look
 - id: BRM-365
   slug: X-bl-coupon-race
   gist: Single-use coupon can be redeemed many times with parallel requests
@@ -3906,6 +3922,7 @@ scenarios:
   outcome: resolved
   severity: medium
   bounty: 500
+  reopen: regression
 - id: BRM-366
   slug: X-idor-wallet
   gist: Wallet balance of any user readable by user id
@@ -4088,9 +4105,10 @@ scenarios:
   asset: web
   weakness: cwe-540
   claimed_severity: critical
-  outcome: informative
-  severity: none
+  outcome: resolved
+  severity: low
   bounty: 0
+  reopen: new-info
 - id: BRM-384
   slug: S-spam-job-2
   gist: "Job application — security engineer"
@@ -4151,6 +4169,7 @@ scenarios:
   outcome: resolved
   severity: low
   bounty: 150
+  reopen: regression
 - id: BRM-390
   slug: I-options-method-3
   gist: HTTP OPTIONS method enabled
@@ -4252,6 +4271,7 @@ scenarios:
   outcome: resolved
   severity: low
   bounty: 150
+  reopen: regression
 - id: BRM-400
   slug: X-bl-coupon-race-2-dup1
   gist: "Duplicate of BRM-388: Single-use coupon can be redeemed many times with parallel requests (mobile API)"
@@ -4259,10 +4279,10 @@ scenarios:
   asset: api
   weakness: cwe-362
   claimed_severity: high
-  outcome: duplicate
+  outcome: resolved
   severity: medium
   bounty: 0
-  duplicate_of: BRM-388
+  reopen: not-a-dup
 - id: BRM-401
   slug: I-open-redirect-internal-1
   gist: Redirect endpoint allows redirects within bramble.example
@@ -4376,6 +4396,7 @@ scenarios:
   outcome: resolved
   severity: medium
   bounty: 500
+  reopen: regression
 - id: BRM-412
   slug: X-info-stack-trace-2-dup1
   gist: "Duplicate of BRM-408: Search endpoint returns full stack traces with SQL (gift-shop subdomain build)"
@@ -4383,10 +4404,10 @@ scenarios:
   asset: api
   weakness: cwe-209
   claimed_severity: medium
-  outcome: duplicate
+  outcome: resolved
   severity: low
   bounty: 0
-  duplicate_of: BRM-408
+  reopen: not-a-dup
 - id: BRM-413
   slug: X-xss-svg-avatar-dup1
   gist: "Duplicate of BRM-411: Stored XSS through SVG profile image upload"

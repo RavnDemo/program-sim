@@ -51,3 +51,17 @@ timeline:
     by: team
     do: bounty
     amount: 150
+  - after: 15d
+    by: reporter
+    do: comment
+    message: "The fix doesn't hold: the same request works again on the current build."
+  - after: 2h
+    by: team
+    do: state
+    state: triaged
+    message: Reopening while we look at the regression.
+  - after: 9d
+    by: team
+    do: state
+    state: resolved
+    message: Regression fixed and covered by a test.

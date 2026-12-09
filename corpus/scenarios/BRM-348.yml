@@ -40,3 +40,31 @@ timeline:
     by: team
     do: bounty
     amount: 500
+  - after: 8d
+    by: reporter
+    do: comment
+    message: This is back. I re-tested after your release and the issue reproduces with the original steps.
+  - after: 2h
+    by: team
+    do: state
+    state: triaged
+    message: "Reopening: confirmed the fix was incomplete."
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: The follow-up fix covers the remaining path. Resolved again.
+  - after: 8d
+    by: reporter
+    do: comment
+    message: This is back. I re-tested after your release and the issue reproduces with the original steps.
+  - after: 2h
+    by: team
+    do: state
+    state: triaged
+    message: "Reopening: confirmed the fix was incomplete."
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: Regression fixed and covered by a test.

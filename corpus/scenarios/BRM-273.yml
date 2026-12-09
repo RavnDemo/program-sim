@@ -27,3 +27,17 @@ timeline:
     do: state
     state: not-applicable
     message: "Denial of service and load testing are out of scope. Please don't load-test production."
+  - after: 1d
+    by: reporter
+    do: comment
+    message: "Could you take another look? I believe this is in scope."
+  - after: 6h
+    by: team
+    do: state
+    state: new
+    message: Reopening for a second look.
+  - after: 3d
+    by: team
+    do: state
+    state: not-applicable
+    message: "We had another look: this is still outside our scope, so it stays closed. Thanks for asking."

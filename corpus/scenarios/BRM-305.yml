@@ -32,3 +32,21 @@ timeline:
     do: state
     state: duplicate
     message: "Thanks — this was already reported in {{report:BRM-301}}, so we're closing it as a duplicate."
+  - after: 1d
+    by: reporter
+    do: comment
+    message: "I don't think this is the same issue: the earlier report is about a different endpoint, and the fix there doesn't cover this one."
+  - after: 5h
+    by: team
+    do: state
+    state: triaged
+    message: "You're right, different root cause. Reopening as its own report."
+  - after: 10m
+    by: team
+    do: severity
+    rating: critical
+  - after: 8d
+    by: team
+    do: state
+    state: resolved
+    message: Fixed separately from the earlier report.

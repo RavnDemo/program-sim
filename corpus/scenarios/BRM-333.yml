@@ -48,3 +48,17 @@ timeline:
     by: team
     do: bounty
     amount: 500
+  - after: 15d
+    by: reporter
+    do: comment
+    message: "The patch only covers the web endpoint; the same call through the mobile API still works."
+  - after: 1d
+    by: team
+    do: state
+    state: triaged
+    message: Reopening while we look at the regression.
+  - after: 9d
+    by: team
+    do: state
+    state: resolved
+    message: The follow-up fix covers the remaining path. Resolved again.

@@ -47,3 +47,31 @@ timeline:
     by: team
     do: bounty
     amount: 3000
+  - after: 3d
+    by: reporter
+    do: comment
+    message: "The fix doesn't hold: the same request works again on the current build."
+  - after: 2h
+    by: team
+    do: state
+    state: triaged
+    message: "Reopened, reproduced on the current build."
+  - after: 5d
+    by: team
+    do: state
+    state: resolved
+    message: The follow-up fix covers the remaining path. Resolved again.
+  - after: 8d
+    by: reporter
+    do: comment
+    message: "The fix doesn't hold: the same request works again on the current build."
+  - after: 2h
+    by: team
+    do: state
+    state: triaged
+    message: "Reopened, reproduced on the current build."
+  - after: 5d
+    by: team
+    do: state
+    state: resolved
+    message: The follow-up fix covers the remaining path. Resolved again.

@@ -70,6 +70,20 @@ test('validate catches a timeline that ends in the wrong state', () => {
   assert.ok(problems.some((p) => p.includes('ends in triaged')), problems.join('\n'))
 })
 
+test('a reopen is allowed (closed → triaged/new), any other state after a close is not', () => {
+  const ok = corpus()
+  ok.scenarios.get('T-001')!.timeline.push(
+    { after: '2d', by: 'reporter', do: 'comment', message: 'It is back.' },
+    { after: '1h', by: 'team', do: 'state', state: 'triaged', message: 'Reopening.' },
+    { after: '1d', by: 'team', do: 'state', state: 'resolved', message: 'Fixed again.' },
+  )
+  assert.deepEqual(validate(ok, cfg.program.assets, ['a']), [])
+  const bad = corpus()
+  bad.scenarios.get('T-001')!.timeline.push({ after: '1h', by: 'team', do: 'state', state: 'needs-more-info', message: 'More?' })
+  const problems = validate(bad, cfg.program.assets, ['a'])
+  assert.ok(problems.some((p) => p.includes('a reopen goes to new or triaged')), problems.join('\n'))
+})
+
 test('a program runs: arrival, steps in order, duplicate points at its original', async () => {
   const c = corpus()
   const l = emptyLedger('p')

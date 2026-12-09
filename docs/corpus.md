@@ -100,8 +100,20 @@ mobile API, legacy endpoint, a regression), informative and not-applicable obser
 36 not-applicable, 14 spam; 22 go through needs-more-info first, 19 are downgraded from the reporter's claim.
 Borderline pairs are deliberate: the same class of low finding is resolved when shown with real impact
 (user enumeration at scale, CSV injection into someone else's export) and informative when it isn't. Re-running the
-script rewrites BRM-126 and later only. **A reopen can't be scripted:** the validator refuses state changes after a
-close, so "rejected, then accepted" is written as needs-more-info → PoC → resolved.
+script rewrites BRM-126 and later only.
+
+**Reopens (2026-12-08).** A closed report may be reopened: HackerOne allows closed → `new` or `triaged` and nothing
+else (closed → `needs-more-info` is refused; probed live, see `docs/hackerone-api.md`), and the validator enforces
+exactly that. `tools/grow-corpus.py` gives 27 of BRM-126+ (about 8%, by id hash) a reopen, marked `reopen:` on the
+index row:
+
+- `regression` (9): resolved → reporter says the fix doesn't hold → triaged → resolved again;
+- `twice` (2): the same, two rounds;
+- `new-info` (6): informative → reporter shows cross-account impact → triaged → resolved;
+- `not-a-dup` (6): duplicate → reporter shows a different root cause → triaged → resolved;
+- `second-look` (4): not-applicable → reporter asks → new → not-applicable again.
+
+The index `outcome` is the final state, so `new-info` and `not-a-dup` rows read `resolved`.
 
 Team (`by: team`): the Bramble Market security team, worked by one triager. Polite, brief, consistent. Internal
 notes are short and practical ("Repro'd. Same root cause as {{report:BRM-013}}.").

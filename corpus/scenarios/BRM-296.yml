@@ -31,3 +31,26 @@ timeline:
     do: state
     state: informative
     message: "No exploitable sink was shown; we track the upgrade internally. Informative."
+  - after: 6d
+    by: reporter
+    do: comment
+    message: |
+      I found a way to use this against another user, not just my own account. Steps:
+
+      1. Sign in as user A.
+      2. Replay the request with user B's id.
+      3. B's data comes back.
+  - after: 4h
+    by: team
+    do: state
+    state: triaged
+    message: "Reopening: with the cross-account impact this is a real issue. Thanks for following up."
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 3d
+    by: team
+    do: state
+    state: resolved
+    message: "Fixed: the id is now checked against the session."
