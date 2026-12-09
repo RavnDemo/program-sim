@@ -699,9 +699,10 @@
       "report_id": "4280700",
       "filed_at": "2026-12-08T03:24:37.399Z",
       "speed": 1,
-      "next_step": 1,
-      "last_at": "2026-12-09T03:24:37.399Z",
-      "failures": 0
+      "next_step": 2,
+      "last_at": "2026-12-09T06:24:37.399Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-080": {
       "report_id": "4284486",
@@ -3646,6 +3647,12 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 47328684"
+    },
+    {
+      "at": "2026-12-09T06:27:35.929Z",
+      "id": "BRM-079",
+      "action": "team state → not-applicable",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-09T02:47:36.617Z",
