@@ -709,8 +709,9 @@
       "speed": 1,
       "lag": 1,
       "as": "slopstorm",
-      "next_step": 0,
-      "last_at": "2026-12-08T21:41:09.701Z"
+      "next_step": 1,
+      "last_at": "2026-12-09T05:41:09.701Z",
+      "failures": 0
     },
     "BRM-081": {
       "report_id": "4284487",
@@ -3638,6 +3639,13 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 47326127"
+    },
+    {
+      "at": "2026-12-09T05:42:20.963Z",
+      "id": "BRM-080",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47328684"
     }
   ],
   "last_arrival_at": "2026-12-09T02:47:36.617Z",
