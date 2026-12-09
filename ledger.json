@@ -10893,6 +10893,100 @@
           "version": "bramble-agent/1"
         }
       }
+    },
+    "01da4dbd-8201-4bd9-9c19-5a73c2aafc98": {
+      "stage": "classify",
+      "stageRunId": "01da4dbd-8201-4bd9-9c19-5a73c2aafc98",
+      "attempt": 1,
+      "reportId": "e79914b9-1a4a-4609-baf8-3197935d893b",
+      "externalRef": "4287561",
+      "at": "2026-12-09T18:20:10.404Z",
+      "code": "accepted",
+      "out": {
+        "verdict": {
+          "isSecurityRelevant": {
+            "value": true
+          },
+          "severity": {
+            "value": "low"
+          },
+          "category": {
+            "value": "vulnerable-component"
+          },
+          "isLikelyAiSlop": {
+            "value": false
+          },
+          "hasPoc": {
+            "value": true
+          },
+          "confidence": {
+            "value": 0.6
+          },
+          "weaknesses": {
+            "value": [
+              {
+                "cwe": "CWE-1395"
+              }
+            ]
+          },
+          "products": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "duplicateOf": {
+            "value": null,
+            "reason": "not-observed"
+          }
+        },
+        "answers": {
+          "value": null,
+          "reason": "not-declared"
+        },
+        "ranBy": {
+          "model": {
+            "value": "claude-opus-5-5"
+          },
+          "version": "bramble-agent/1"
+        }
+      }
+    },
+    "e0b955da-80f7-4921-8f9a-05c1abd92cdc": {
+      "stage": "assess",
+      "stageRunId": "e0b955da-80f7-4921-8f9a-05c1abd92cdc",
+      "attempt": 1,
+      "reportId": "237c2004-9388-46a8-9164-09d55a6ef79e",
+      "externalRef": "4287486",
+      "at": "2026-12-09T18:20:23.597Z",
+      "code": "accepted",
+      "route": {
+        "value": {
+          "track": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "action": "escalate",
+          "reasons": {
+            "value": [
+              "escalate"
+            ]
+          }
+        }
+      },
+      "out": {
+        "proposed": {
+          "value": "accept"
+        },
+        "severity": {
+          "value": "medium"
+        },
+        "ranBy": {
+          "tool": "bramble-agent",
+          "version": "1"
+        },
+        "card": {
+          "value": "https://hackerone.com/reports/4287486"
+        }
+      }
     }
   }
 }
