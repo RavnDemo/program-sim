@@ -721,8 +721,18 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
+      "next_step": 1,
+      "last_at": "2026-12-09T07:47:36.617Z",
+      "failures": 0
+    },
+    "BRM-082": {
+      "report_id": "4285062",
+      "filed_at": "2026-12-09T07:50:41.029Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "quillfeather",
       "next_step": 0,
-      "last_at": "2026-12-09T02:47:36.617Z"
+      "last_at": "2026-12-09T07:50:41.029Z"
     }
   },
   "log": [
@@ -3660,9 +3670,23 @@
       "id": "BRM-080",
       "action": "team state → informative",
       "ok": true
+    },
+    {
+      "at": "2026-12-09T07:58:06.540Z",
+      "id": "BRM-082",
+      "action": "file",
+      "ok": true,
+      "detail": "#4285062 as quillfeather"
+    },
+    {
+      "at": "2026-12-09T07:58:06.540Z",
+      "id": "BRM-081",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47331789"
     }
   ],
-  "last_arrival_at": "2026-12-09T02:47:36.617Z",
+  "last_arrival_at": "2026-12-09T07:50:41.029Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
