@@ -710,9 +710,10 @@
       "speed": 1,
       "lag": 1,
       "as": "slopstorm",
-      "next_step": 1,
-      "last_at": "2026-12-09T05:41:09.701Z",
-      "failures": 0
+      "next_step": 2,
+      "last_at": "2026-12-09T06:41:09.701Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-081": {
       "report_id": "4284487",
@@ -3652,6 +3653,12 @@
       "at": "2026-12-09T06:27:35.929Z",
       "id": "BRM-079",
       "action": "team state → not-applicable",
+      "ok": true
+    },
+    {
+      "at": "2026-12-09T06:42:42.709Z",
+      "id": "BRM-080",
+      "action": "team state → informative",
       "ok": true
     }
   ],
