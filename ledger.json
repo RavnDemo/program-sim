@@ -752,6 +752,15 @@
       "as": "quillfeather",
       "next_step": 0,
       "last_at": "2026-12-09T18:04:42.363Z"
+    },
+    "BRM-085": {
+      "report_id": "4288537",
+      "filed_at": "2026-12-09T23:15:39.286Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2026-12-09T23:15:39.286Z"
     }
   },
   "log": [
@@ -3748,9 +3757,16 @@
       "action": "file",
       "ok": true,
       "detail": "#4287561 as quillfeather"
+    },
+    {
+      "at": "2026-12-09T23:21:59.818Z",
+      "id": "BRM-085",
+      "action": "file",
+      "ok": true,
+      "detail": "#4288537 as quillfeather"
     }
   ],
-  "last_arrival_at": "2026-12-09T18:04:42.363Z",
+  "last_arrival_at": "2026-12-09T23:15:39.286Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
