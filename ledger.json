@@ -743,6 +743,15 @@
       "next_step": 3,
       "last_at": "2026-12-09T14:49:52.942Z",
       "failures": 0
+    },
+    "BRM-084": {
+      "report_id": "4287561",
+      "filed_at": "2026-12-09T18:04:42.363Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2026-12-09T18:04:42.363Z"
     }
   },
   "log": [
@@ -3732,9 +3741,16 @@
       "id": "BRM-083",
       "action": "team severity → high",
       "ok": true
+    },
+    {
+      "at": "2026-12-09T18:04:49.610Z",
+      "id": "BRM-084",
+      "action": "file",
+      "ok": true,
+      "detail": "#4287561 as quillfeather"
     }
   ],
-  "last_arrival_at": "2026-12-09T12:54:52.942Z",
+  "last_arrival_at": "2026-12-09T18:04:42.363Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
@@ -10819,6 +10835,62 @@
         },
         "card": {
           "value": "https://hackerone.com/reports/4285062"
+        }
+      }
+    },
+    "8bf66d30-3561-4f7f-99b3-d2cfbfddd091": {
+      "stage": "classify",
+      "stageRunId": "8bf66d30-3561-4f7f-99b3-d2cfbfddd091",
+      "attempt": 1,
+      "reportId": "237c2004-9388-46a8-9164-09d55a6ef79e",
+      "externalRef": "4287486",
+      "at": "2026-12-09T18:04:57.084Z",
+      "code": "accepted",
+      "out": {
+        "verdict": {
+          "isSecurityRelevant": {
+            "value": true
+          },
+          "severity": {
+            "value": "medium"
+          },
+          "category": {
+            "value": "business-logic"
+          },
+          "isLikelyAiSlop": {
+            "value": false
+          },
+          "hasPoc": {
+            "value": true
+          },
+          "confidence": {
+            "value": 0.8
+          },
+          "weaknesses": {
+            "value": [
+              {
+                "cwe": "CWE-345"
+              }
+            ]
+          },
+          "products": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "duplicateOf": {
+            "value": null,
+            "reason": "not-observed"
+          }
+        },
+        "answers": {
+          "value": null,
+          "reason": "not-declared"
+        },
+        "ranBy": {
+          "model": {
+            "value": "claude-opus-5-5"
+          },
+          "version": "bramble-agent/1"
         }
       }
     }
