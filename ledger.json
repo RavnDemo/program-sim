@@ -731,8 +731,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-10T07:50:41.029Z",
+      "next_step": 2,
+      "last_at": "2026-12-10T08:20:41.029Z",
       "failures": 0
     },
     "BRM-083": {
@@ -3848,6 +3848,12 @@
       "at": "2026-12-10T08:18:59.158Z",
       "id": "BRM-086",
       "action": "team state → duplicate",
+      "ok": true
+    },
+    {
+      "at": "2026-12-10T08:34:06.249Z",
+      "id": "BRM-082",
+      "action": "team severity → low",
       "ok": true
     }
   ],
