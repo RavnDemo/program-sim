@@ -772,9 +772,10 @@
       "speed": 1,
       "lag": 1,
       "as": "slopstorm",
-      "next_step": 2,
-      "last_at": "2026-12-10T08:03:13.704Z",
-      "failures": 0
+      "next_step": 3,
+      "last_at": "2026-12-10T08:08:13.704Z",
+      "failures": 0,
+      "done": true
     }
   },
   "log": [
@@ -3841,6 +3842,12 @@
       "at": "2026-12-10T08:03:38.368Z",
       "id": "BRM-086",
       "action": "team severity → low",
+      "ok": true
+    },
+    {
+      "at": "2026-12-10T08:18:59.158Z",
+      "id": "BRM-086",
+      "action": "team state → duplicate",
       "ok": true
     }
   ],
