@@ -4,13 +4,13 @@ Reports judged: **86** of 86 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 87% (60/69) |
-| Agent's proposal, valid vs not | 93% (64/69) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 86% (60/70) |
+| Agent's proposal, valid vs not | 93% (65/70) |
 | Classify: security-relevant = team found it valid | 94% (80/85) |
-| Ravn's Route (escalate = valid, close = not) | 85% (57/67) |
+| Ravn's Route (escalate = valid, close = not) | 85% (58/68) |
 | Severity on resolved reports | 49% (17/35) |
 
-### Mismatches (17)
+### Mismatches (18)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -31,3 +31,4 @@ Reports judged: **86** of 86 filed.
 | BRM-078 | [#4277014](https://hackerone.com/reports/4277014) | reject | duplicate | ESCALATE | Weak/guessable credentials on a customer account (Amy) |
 | BRM-079 | [#4280700](https://hackerone.com/reports/4280700) | reject | reject | ESCALATE | Permissive CORS / misconfiguration on a third-party CDN host |
 | BRM-084 | [#4287561](https://hackerone.com/reports/4287561) | duplicate | accept (low) | ESCALATE | High-severity vulnerable dependency shipped directly (sanitize-html 1. |
+| BRM-086 | [#4290086](https://hackerone.com/reports/4290086) | duplicate | accept (medium) | ESCALATE | CRITICAL: Attacker can DELETE all 5-star customer feedback / full feed |

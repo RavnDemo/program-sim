@@ -731,8 +731,9 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-09T07:50:41.029Z"
+      "next_step": 1,
+      "last_at": "2026-12-10T07:50:41.029Z",
+      "failures": 0
     },
     "BRM-083": {
       "report_id": "4287486",
@@ -771,8 +772,8 @@
       "speed": 1,
       "lag": 1,
       "as": "slopstorm",
-      "next_step": 1,
-      "last_at": "2026-12-10T07:23:13.704Z",
+      "next_step": 2,
+      "last_at": "2026-12-10T08:03:13.704Z",
       "failures": 0
     }
   },
@@ -3829,6 +3830,18 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 47381050"
+    },
+    {
+      "at": "2026-12-10T08:03:38.368Z",
+      "id": "BRM-082",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-10T08:03:38.368Z",
+      "id": "BRM-086",
+      "action": "team severity → low",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-10T04:23:13.704Z",
@@ -11188,6 +11201,44 @@
             "value": "claude-opus-5-5"
           },
           "version": "bramble-agent/1"
+        }
+      }
+    },
+    "b9b7333a-7674-4306-90a4-244f691f82bc": {
+      "stage": "assess",
+      "stageRunId": "b9b7333a-7674-4306-90a4-244f691f82bc",
+      "attempt": 1,
+      "reportId": "97350fda-7844-4c9a-a0b5-eccc49c5d55e",
+      "externalRef": "4290086",
+      "at": "2026-12-10T08:03:45.120Z",
+      "code": "accepted",
+      "route": {
+        "value": {
+          "track": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "action": "escalate",
+          "reasons": {
+            "value": [
+              "escalate"
+            ]
+          }
+        }
+      },
+      "out": {
+        "proposed": {
+          "value": "accept"
+        },
+        "severity": {
+          "value": "medium"
+        },
+        "ranBy": {
+          "tool": "bramble-agent",
+          "version": "1"
+        },
+        "card": {
+          "value": "https://hackerone.com/reports/4290086"
         }
       }
     }
