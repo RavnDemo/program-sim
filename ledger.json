@@ -802,8 +802,9 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-11T00:23:58.124Z"
+      "next_step": 1,
+      "last_at": "2026-12-11T06:23:58.124Z",
+      "failures": 0
     },
     "BRM-090": {
       "report_id": "4293669",
@@ -3939,6 +3940,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4293669 as quillfeather"
+    },
+    {
+      "at": "2026-12-11T06:28:55.462Z",
+      "id": "BRM-089",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47421164"
     }
   ],
   "last_arrival_at": "2026-12-11T05:36:03.140Z",
