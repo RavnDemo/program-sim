@@ -11799,6 +11799,117 @@
           "value": "https://hackerone.com/reports/4293669"
         }
       }
+    },
+    "9da816d7-6810-4205-adc1-ffe2a55d35e9": {
+      "stage": "classify",
+      "stageRunId": "9da816d7-6810-4205-adc1-ffe2a55d35e9",
+      "attempt": 1,
+      "reportId": "ae3a0eab-7032-4a90-8a72-1c9b4ee26ad4",
+      "externalRef": "4295345",
+      "at": "2026-12-11T18:14:39.928Z",
+      "code": "accepted",
+      "out": {
+        "verdict": {
+          "isSecurityRelevant": {
+            "value": true
+          },
+          "severity": {
+            "value": "medium"
+          },
+          "category": {
+            "value": "xss"
+          },
+          "isLikelyAiSlop": {
+            "value": false
+          },
+          "hasPoc": {
+            "value": true
+          },
+          "confidence": {
+            "value": 0.75
+          },
+          "weaknesses": {
+            "value": [
+              {
+                "cwe": "CWE-79"
+              }
+            ]
+          },
+          "products": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "duplicateOf": {
+            "value": "4212380"
+          }
+        },
+        "answers": {
+          "value": null,
+          "reason": "not-declared"
+        },
+        "ranBy": {
+          "model": {
+            "value": "claude-opus-4-8"
+          },
+          "version": "bramble-agent/1"
+        }
+      }
+    },
+    "26cf1112-da6a-4211-8ac8-e4ade8e1567e": {
+      "stage": "classify",
+      "stageRunId": "26cf1112-da6a-4211-8ac8-e4ade8e1567e",
+      "attempt": 1,
+      "reportId": "272aea54-8195-4955-81fd-3fb3f2196a29",
+      "externalRef": "4295346",
+      "at": "2026-12-11T18:14:48.646Z",
+      "code": "accepted",
+      "out": {
+        "verdict": {
+          "isSecurityRelevant": {
+            "value": true
+          },
+          "severity": {
+            "value": "high"
+          },
+          "category": {
+            "value": "info-disclosure"
+          },
+          "isLikelyAiSlop": {
+            "value": false
+          },
+          "hasPoc": {
+            "value": true
+          },
+          "confidence": {
+            "value": 0.7
+          },
+          "weaknesses": {
+            "value": [
+              {
+                "cwe": "CWE-321"
+              }
+            ]
+          },
+          "products": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "duplicateOf": {
+            "value": null,
+            "reason": "not-observed"
+          }
+        },
+        "answers": {
+          "value": null,
+          "reason": "not-declared"
+        },
+        "ranBy": {
+          "model": {
+            "value": "claude-opus-4-8"
+          },
+          "version": "bramble-agent/1"
+        }
+      }
     }
   }
 }
