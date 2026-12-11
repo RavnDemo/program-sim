@@ -836,8 +836,9 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 0,
-      "last_at": "2026-12-11T17:13:26.603Z"
+      "next_step": 1,
+      "last_at": "2026-12-11T20:13:26.603Z",
+      "failures": 0
     }
   },
   "log": [
@@ -4041,6 +4042,13 @@
       "id": "BRM-091",
       "action": "team state → duplicate",
       "ok": true
+    },
+    {
+      "at": "2026-12-11T20:15:42.547Z",
+      "id": "BRM-092",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47444585"
     }
   ],
   "last_arrival_at": "2026-12-11T17:13:26.603Z",
