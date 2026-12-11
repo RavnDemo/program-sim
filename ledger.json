@@ -836,8 +836,8 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 2,
-      "last_at": "2026-12-11T20:38:26.603Z",
+      "next_step": 3,
+      "last_at": "2026-12-11T20:48:26.603Z",
       "failures": 0
     }
   },
@@ -4054,6 +4054,12 @@
       "at": "2026-12-11T20:45:53.495Z",
       "id": "BRM-092",
       "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-11T21:01:01.063Z",
+      "id": "BRM-092",
+      "action": "team severity → critical",
       "ok": true
     }
   ],
