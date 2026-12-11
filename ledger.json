@@ -839,6 +839,15 @@
       "next_step": 3,
       "last_at": "2026-12-11T20:48:26.603Z",
       "failures": 0
+    },
+    "BRM-093": {
+      "report_id": "4296467",
+      "filed_at": "2026-12-11T22:26:39.121Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2026-12-11T22:26:39.121Z"
     }
   },
   "log": [
@@ -4061,9 +4070,16 @@
       "id": "BRM-092",
       "action": "team severity → critical",
       "ok": true
+    },
+    {
+      "at": "2026-12-11T22:31:29.774Z",
+      "id": "BRM-093",
+      "action": "file",
+      "ok": true,
+      "detail": "#4296467 as quillfeather"
     }
   ],
-  "last_arrival_at": "2026-12-11T17:13:26.603Z",
+  "last_arrival_at": "2026-12-11T22:26:39.121Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
