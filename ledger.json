@@ -783,8 +783,9 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-10T09:31:55.624Z"
+      "next_step": 2,
+      "last_at": "2026-12-11T09:46:55.624Z",
+      "failures": 0
     },
     "BRM-088": {
       "report_id": "4293214",
@@ -802,9 +803,10 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-11T06:23:58.124Z",
-      "failures": 0
+      "next_step": 3,
+      "last_at": "2026-12-11T07:33:58.124Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-090": {
       "report_id": "4293669",
@@ -812,8 +814,28 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
+      "next_step": 3,
+      "last_at": "2026-12-11T10:21:03.140Z",
+      "failures": 0,
+      "done": true
+    },
+    "BRM-091": {
+      "report_id": "4295345",
+      "filed_at": "2026-12-11T11:59:06.583Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "quillfeather",
       "next_step": 0,
-      "last_at": "2026-12-11T05:36:03.140Z"
+      "last_at": "2026-12-11T11:59:06.583Z"
+    },
+    "BRM-092": {
+      "report_id": "4295346",
+      "filed_at": "2026-12-11T17:13:26.603Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "nightjar",
+      "next_step": 0,
+      "last_at": "2026-12-11T17:13:26.603Z"
     }
   },
   "log": [
@@ -3947,9 +3969,66 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 47421164"
+    },
+    {
+      "at": "2026-12-11T17:59:06.583Z",
+      "id": "BRM-091",
+      "action": "file",
+      "ok": true,
+      "detail": "#4295345 as quillfeather"
+    },
+    {
+      "at": "2026-12-11T17:59:06.583Z",
+      "id": "BRM-092",
+      "action": "file",
+      "ok": true,
+      "detail": "#4295346 as nightjar"
+    },
+    {
+      "at": "2026-12-11T17:59:06.583Z",
+      "id": "BRM-089",
+      "action": "team severity → critical",
+      "ok": true
+    },
+    {
+      "at": "2026-12-11T17:59:06.583Z",
+      "id": "BRM-089",
+      "action": "team state → duplicate",
+      "ok": true
+    },
+    {
+      "at": "2026-12-11T17:59:06.583Z",
+      "id": "BRM-087",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-11T17:59:06.583Z",
+      "id": "BRM-090",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47440309"
+    },
+    {
+      "at": "2026-12-11T17:59:06.583Z",
+      "id": "BRM-087",
+      "action": "team severity → high",
+      "ok": true
+    },
+    {
+      "at": "2026-12-11T17:59:06.583Z",
+      "id": "BRM-090",
+      "action": "team severity → critical",
+      "ok": true
+    },
+    {
+      "at": "2026-12-11T17:59:06.583Z",
+      "id": "BRM-090",
+      "action": "team state → duplicate",
+      "ok": true
     }
   ],
-  "last_arrival_at": "2026-12-11T05:36:03.140Z",
+  "last_arrival_at": "2026-12-11T17:13:26.603Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
