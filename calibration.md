@@ -4,13 +4,13 @@ Reports judged: **93** of 93 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 87% (66/76) |
-| Agent's proposal, valid vs not | 93% (71/76) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 86% (66/77) |
+| Agent's proposal, valid vs not | 92% (71/77) |
 | Classify: security-relevant = team found it valid | 93% (86/92) |
-| Ravn's Route (escalate = valid, close = not) | 86% (64/74) |
-| Severity on resolved reports | 45% (17/38) |
+| Ravn's Route (escalate = valid, close = not) | 87% (65/75) |
+| Severity on resolved reports | 44% (17/39) |
 
-### Mismatches (18)
+### Mismatches (19)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -32,3 +32,4 @@ Reports judged: **93** of 93 filed.
 | BRM-079 | [#4280700](https://hackerone.com/reports/4280700) | reject | reject | ESCALATE | Permissive CORS / misconfiguration on a third-party CDN host |
 | BRM-084 | [#4287561](https://hackerone.com/reports/4287561) | duplicate | accept (low) | ESCALATE | High-severity vulnerable dependency shipped directly (sanitize-html 1. |
 | BRM-086 | [#4290086](https://hackerone.com/reports/4290086) | duplicate | accept (medium) | ESCALATE | CRITICAL: Attacker can DELETE all 5-star customer feedback / full feed |
+| BRM-093 | [#4296467](https://hackerone.com/reports/4296467) | accept (medium) | reject | ESCALATE | Support chatbot can be prompt-injected into issuing a coupon code agai |
