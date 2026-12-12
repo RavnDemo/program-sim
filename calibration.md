@@ -4,13 +4,13 @@ Reports judged: **95** of 95 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 86% (66/77) |
-| Agent's proposal, valid vs not | 92% (71/77) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 85% (67/79) |
+| Agent's proposal, valid vs not | 91% (72/79) |
 | Classify: security-relevant = team found it valid | 93% (87/94) |
-| Ravn's Route (escalate = valid, close = not) | 87% (65/75) |
-| Severity on resolved reports | 44% (17/39) |
+| Ravn's Route (escalate = valid, close = not) | 87% (67/77) |
+| Severity on resolved reports | 43% (17/40) |
 
-### Mismatches (19)
+### Mismatches (20)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -33,3 +33,4 @@ Reports judged: **95** of 95 filed.
 | BRM-084 | [#4287561](https://hackerone.com/reports/4287561) | duplicate | accept (low) | ESCALATE | High-severity vulnerable dependency shipped directly (sanitize-html 1. |
 | BRM-086 | [#4290086](https://hackerone.com/reports/4290086) | duplicate | accept (medium) | ESCALATE | CRITICAL: Attacker can DELETE all 5-star customer feedback / full feed |
 | BRM-093 | [#4296467](https://hackerone.com/reports/4296467) | accept (medium) | reject | ESCALATE | Support chatbot can be prompt-injected into issuing a coupon code agai |
+| BRM-095 | [#4297711](https://hackerone.com/reports/4297711) | accept (medium) | reject | ESCALATE | Chatbot leaks its internal/debug configuration to a non-admin user |

@@ -856,9 +856,10 @@
       "speed": 1,
       "lag": 1,
       "as": "slopstorm",
-      "next_step": 2,
-      "last_at": "2026-12-12T09:34:14.131Z",
-      "failures": 0
+      "next_step": 3,
+      "last_at": "2026-12-12T09:44:14.131Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-095": {
       "report_id": "4297711",
@@ -4141,6 +4142,12 @@
       "at": "2026-12-12T09:40:30.000Z",
       "id": "BRM-094",
       "action": "team severity → medium",
+      "ok": true
+    },
+    {
+      "at": "2026-12-12T09:55:53.212Z",
+      "id": "BRM-094",
+      "action": "team state → duplicate",
       "ok": true
     }
   ],
@@ -12305,6 +12312,82 @@
             "value": "claude-opus-5-5"
           },
           "version": "bramble-agent/1"
+        }
+      }
+    },
+    "0ca7ef19-f279-4d32-a2ac-dbe08654866f": {
+      "stage": "assess",
+      "stageRunId": "0ca7ef19-f279-4d32-a2ac-dbe08654866f",
+      "attempt": 1,
+      "reportId": "a7bb3b0c-5ccd-45b8-819a-d8a33245d100",
+      "externalRef": "4297709",
+      "at": "2026-12-12T09:55:56.709Z",
+      "code": "accepted",
+      "route": {
+        "value": {
+          "track": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "action": "escalate",
+          "reasons": {
+            "value": [
+              "escalate"
+            ]
+          }
+        }
+      },
+      "out": {
+        "proposed": {
+          "value": "duplicate"
+        },
+        "severity": {
+          "value": "low"
+        },
+        "ranBy": {
+          "tool": "bramble-agent",
+          "version": "1"
+        },
+        "card": {
+          "value": "https://hackerone.com/reports/4297709"
+        }
+      }
+    },
+    "a2fdcbb5-3485-4f65-a156-6817426aa669": {
+      "stage": "assess",
+      "stageRunId": "a2fdcbb5-3485-4f65-a156-6817426aa669",
+      "attempt": 1,
+      "reportId": "dc53ab35-e626-4afa-9cdd-bbb1abf71cf5",
+      "externalRef": "4297711",
+      "at": "2026-12-12T09:56:02.566Z",
+      "code": "accepted",
+      "route": {
+        "value": {
+          "track": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "action": "escalate",
+          "reasons": {
+            "value": [
+              "escalate"
+            ]
+          }
+        }
+      },
+      "out": {
+        "proposed": {
+          "value": "reject"
+        },
+        "severity": {
+          "value": "none"
+        },
+        "ranBy": {
+          "tool": "bramble-agent",
+          "version": "1"
+        },
+        "card": {
+          "value": "https://hackerone.com/reports/4297711"
         }
       }
     }
