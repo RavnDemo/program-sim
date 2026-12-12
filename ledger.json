@@ -673,8 +673,8 @@
       "report_id": "4271907",
       "filed_at": "2026-12-05T04:48:35.686Z",
       "speed": 1,
-      "next_step": 2,
-      "last_at": "2026-12-06T05:13:35.686Z",
+      "next_step": 3,
+      "last_at": "2026-12-12T05:13:35.686Z",
       "failures": 0
     },
     "BRM-077": {
@@ -846,8 +846,28 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
+      "next_step": 2,
+      "last_at": "2026-12-12T06:46:39.121Z",
+      "failures": 0
+    },
+    "BRM-094": {
+      "report_id": "4297709",
+      "filed_at": "2026-12-12T03:34:14.131Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "slopstorm",
+      "next_step": 1,
+      "last_at": "2026-12-12T08:34:14.131Z",
+      "failures": 0
+    },
+    "BRM-095": {
+      "report_id": "4297711",
+      "filed_at": "2026-12-12T08:40:41.639Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "quillfeather",
       "next_step": 0,
-      "last_at": "2026-12-11T22:26:39.121Z"
+      "last_at": "2026-12-12T08:40:41.639Z"
     }
   },
   "log": [
@@ -4077,9 +4097,48 @@
       "action": "file",
       "ok": true,
       "detail": "#4296467 as quillfeather"
+    },
+    {
+      "at": "2026-12-12T09:25:03.421Z",
+      "id": "BRM-094",
+      "action": "file",
+      "ok": true,
+      "detail": "#4297709 as slopstorm"
+    },
+    {
+      "at": "2026-12-12T09:25:03.421Z",
+      "id": "BRM-095",
+      "action": "file",
+      "ok": true,
+      "detail": "#4297711 as quillfeather"
+    },
+    {
+      "at": "2026-12-12T09:25:03.421Z",
+      "id": "BRM-076",
+      "action": "team state → resolved",
+      "ok": true
+    },
+    {
+      "at": "2026-12-12T09:25:03.421Z",
+      "id": "BRM-093",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-12T09:25:03.421Z",
+      "id": "BRM-093",
+      "action": "team severity → medium",
+      "ok": true
+    },
+    {
+      "at": "2026-12-12T09:25:03.421Z",
+      "id": "BRM-094",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47461028"
     }
   ],
-  "last_arrival_at": "2026-12-11T22:26:39.121Z",
+  "last_arrival_at": "2026-12-12T08:40:41.639Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
