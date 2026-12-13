@@ -673,9 +673,10 @@
       "report_id": "4271907",
       "filed_at": "2026-12-05T04:48:35.686Z",
       "speed": 1,
-      "next_step": 3,
-      "last_at": "2026-12-12T05:13:35.686Z",
-      "failures": 0
+      "next_step": 4,
+      "last_at": "2026-12-13T05:13:35.686Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-077": {
       "report_id": "4274396",
@@ -4230,6 +4231,13 @@
       "id": "BRM-097",
       "action": "team severity → medium",
       "ok": true
+    },
+    {
+      "at": "2026-12-13T05:14:07.698Z",
+      "id": "BRM-076",
+      "action": "team bounty $150",
+      "ok": true,
+      "detail": "skipped: bounties disabled in config/cadence.yml ($150)"
     }
   ],
   "last_arrival_at": "2026-12-13T01:00:34.363Z",
