@@ -949,8 +949,9 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-13T16:51:09.671Z"
+      "next_step": 1,
+      "last_at": "2026-12-13T18:39:09.671Z",
+      "failures": 0
     }
   },
   "log": [
@@ -4388,6 +4389,12 @@
       "action": "file",
       "ok": true,
       "detail": "#4301524 as quillfeather"
+    },
+    {
+      "at": "2026-12-13T18:40:39.865Z",
+      "id": "BRM-103",
+      "action": "team state → triaged",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-13T16:51:09.671Z",
