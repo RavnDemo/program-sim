@@ -949,8 +949,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-13T18:39:09.671Z",
+      "next_step": 2,
+      "last_at": "2026-12-13T18:42:09.671Z",
       "failures": 0
     }
   },
@@ -4394,6 +4394,12 @@
       "at": "2026-12-13T18:40:39.865Z",
       "id": "BRM-103",
       "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-13T18:55:45.777Z",
+      "id": "BRM-103",
+      "action": "team severity → medium",
       "ok": true
     }
   ],
