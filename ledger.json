@@ -13100,6 +13100,138 @@
           "version": "bramble-agent/1"
         }
       }
+    },
+    "2abe7891-8ab0-4a8b-8759-43b031ab780d": {
+      "stage": "classify",
+      "stageRunId": "2abe7891-8ab0-4a8b-8759-43b031ab780d",
+      "attempt": 1,
+      "reportId": "124813df-0b29-432e-844d-b1b82d7f6ad5",
+      "externalRef": "4301411",
+      "at": "2026-12-13T16:24:03.042Z",
+      "code": "accepted",
+      "out": {
+        "verdict": {
+          "isSecurityRelevant": {
+            "value": true
+          },
+          "severity": {
+            "value": "medium"
+          },
+          "category": {
+            "value": "business-logic"
+          },
+          "isLikelyAiSlop": {
+            "value": false
+          },
+          "hasPoc": {
+            "value": true
+          },
+          "confidence": {
+            "value": 0.8
+          },
+          "weaknesses": {
+            "value": [
+              {
+                "cwe": "CWE-840"
+              }
+            ]
+          },
+          "products": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "duplicateOf": {
+            "value": null,
+            "reason": "not-observed"
+          }
+        },
+        "answers": {
+          "value": null,
+          "reason": "not-declared"
+        },
+        "ranBy": {
+          "model": {
+            "value": "claude-opus-5-5"
+          },
+          "version": "bramble-agent/1"
+        }
+      }
+    },
+    "3b43e24d-363b-4ff2-884c-0501f13dddda": {
+      "stage": "assess",
+      "stageRunId": "3b43e24d-363b-4ff2-884c-0501f13dddda",
+      "attempt": 1,
+      "reportId": "80355472-6a57-4e4c-83c6-06c4a087baca",
+      "externalRef": "4301369",
+      "at": "2026-12-13T16:24:13.671Z",
+      "code": "accepted",
+      "route": {
+        "value": {
+          "track": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "action": "escalate",
+          "reasons": {
+            "value": [
+              "escalate"
+            ]
+          }
+        }
+      },
+      "out": {
+        "proposed": {
+          "value": "accept"
+        },
+        "severity": {
+          "value": "low"
+        },
+        "ranBy": {
+          "tool": "bramble-agent",
+          "version": "1"
+        },
+        "card": {
+          "value": "https://hackerone.com/reports/4301369"
+        }
+      }
+    },
+    "1c01e399-33c1-41d0-b587-7cd3ac972c3f": {
+      "stage": "assess",
+      "stageRunId": "1c01e399-33c1-41d0-b587-7cd3ac972c3f",
+      "attempt": 1,
+      "reportId": "b01c71aa-01e2-4a4e-9764-60864f7a66ef",
+      "externalRef": "4301370",
+      "at": "2026-12-13T16:24:19.017Z",
+      "code": "accepted",
+      "route": {
+        "value": {
+          "track": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "action": "auto-close",
+          "reasons": {
+            "value": [
+              "below-floor"
+            ]
+          }
+        }
+      },
+      "out": {
+        "proposed": {
+          "value": "accept"
+        },
+        "severity": {
+          "value": "low"
+        },
+        "ranBy": {
+          "tool": "bramble-agent",
+          "version": "1"
+        },
+        "card": {
+          "value": "https://hackerone.com/reports/4301370"
+        }
+      }
     }
   }
 }

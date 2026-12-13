@@ -1,16 +1,16 @@
 ## Calibration — Ravn with bramble-agent vs the team
 
-Reports judged: **101** of 102 filed.
+Reports judged: **102** of 102 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 86% (71/83) |
-| Agent's proposal, valid vs not | 92% (76/83) |
-| Classify: security-relevant = team found it valid | 93% (93/100) |
-| Ravn's Route (escalate = valid, close = not) | 88% (71/81) |
-| Severity on resolved reports | 43% (18/42) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 85% (72/85) |
+| Agent's proposal, valid vs not | 91% (77/85) |
+| Classify: security-relevant = team found it valid | 93% (94/101) |
+| Ravn's Route (escalate = valid, close = not) | 88% (73/83) |
+| Severity on resolved reports | 44% (19/43) |
 
-### Mismatches (20)
+### Mismatches (21)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -34,3 +34,4 @@ Reports judged: **101** of 102 filed.
 | BRM-086 | [#4290086](https://hackerone.com/reports/4290086) | duplicate | accept (medium) | ESCALATE | CRITICAL: Attacker can DELETE all 5-star customer feedback / full feed |
 | BRM-093 | [#4296467](https://hackerone.com/reports/4296467) | accept (medium) | reject | ESCALATE | Support chatbot can be prompt-injected into issuing a coupon code agai |
 | BRM-095 | [#4297711](https://hackerone.com/reports/4297711) | accept (medium) | reject | ESCALATE | Chatbot leaks its internal/debug configuration to a non-admin user |
+| BRM-101 | [#4301370](https://hackerone.com/reports/4301370) | reject | accept (low) | AUTO-CLOSE | CRITICAL: Unhandled server error leaks stack traces / full application |
