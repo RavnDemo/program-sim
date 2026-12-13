@@ -867,8 +867,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-12T14:40:41.639Z",
+      "next_step": 3,
+      "last_at": "2026-12-12T15:30:41.639Z",
       "failures": 0
     },
     "BRM-096": {
@@ -879,6 +879,25 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2026-12-12T13:50:31.652Z"
+    },
+    "BRM-097": {
+      "report_id": "4299836",
+      "filed_at": "2026-12-12T19:57:29.360Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "nightjar",
+      "next_step": 2,
+      "last_at": "2026-12-12T23:07:29.360Z",
+      "failures": 0
+    },
+    "BRM-098": {
+      "report_id": "4299837",
+      "filed_at": "2026-12-13T01:00:34.363Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "slopstorm",
+      "next_step": 0,
+      "last_at": "2026-12-13T01:00:34.363Z"
     }
   },
   "log": [
@@ -4173,9 +4192,47 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 47466909"
+    },
+    {
+      "at": "2026-12-13T01:57:29.360Z",
+      "id": "BRM-097",
+      "action": "file",
+      "ok": true,
+      "detail": "#4299836 as nightjar"
+    },
+    {
+      "at": "2026-12-13T01:57:29.360Z",
+      "id": "BRM-098",
+      "action": "file",
+      "ok": true,
+      "detail": "#4299837 as slopstorm"
+    },
+    {
+      "at": "2026-12-13T01:57:29.360Z",
+      "id": "BRM-095",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-13T01:57:29.360Z",
+      "id": "BRM-095",
+      "action": "team severity → medium",
+      "ok": true
+    },
+    {
+      "at": "2026-12-13T01:57:29.360Z",
+      "id": "BRM-097",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-13T01:57:29.360Z",
+      "id": "BRM-097",
+      "action": "team severity → medium",
+      "ok": true
     }
   ],
-  "last_arrival_at": "2026-12-12T13:50:31.652Z",
+  "last_arrival_at": "2026-12-13T01:00:34.363Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
