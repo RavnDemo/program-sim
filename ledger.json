@@ -932,6 +932,16 @@
       "next_step": 1,
       "last_at": "2026-12-13T14:55:28.861Z",
       "failures": 0
+    },
+    "BRM-102": {
+      "report_id": "4301411",
+      "filed_at": "2026-12-13T14:32:53.017Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "quillfeather",
+      "next_step": 3,
+      "last_at": "2026-12-13T15:56:53.017Z",
+      "failures": 0
     }
   },
   "log": [
@@ -4336,9 +4346,35 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 47492789"
+    },
+    {
+      "at": "2026-12-13T16:08:27.628Z",
+      "id": "BRM-102",
+      "action": "file",
+      "ok": true,
+      "detail": "#4301411 as quillfeather"
+    },
+    {
+      "at": "2026-12-13T16:08:27.628Z",
+      "id": "BRM-102",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47493188"
+    },
+    {
+      "at": "2026-12-13T16:08:27.628Z",
+      "id": "BRM-102",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-13T16:08:27.628Z",
+      "id": "BRM-102",
+      "action": "team severity → high",
+      "ok": true
     }
   ],
-  "last_arrival_at": "2026-12-13T12:13:28.861Z",
+  "last_arrival_at": "2026-12-13T14:32:53.017Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
@@ -12950,6 +12986,118 @@
         },
         "card": {
           "value": "https://hackerone.com/reports/4300200"
+        }
+      }
+    },
+    "41c16c37-b4c7-4c52-a895-48e9f4d6415d": {
+      "stage": "classify",
+      "stageRunId": "41c16c37-b4c7-4c52-a895-48e9f4d6415d",
+      "attempt": 1,
+      "reportId": "80355472-6a57-4e4c-83c6-06c4a087baca",
+      "externalRef": "4301369",
+      "at": "2026-12-13T16:08:43.938Z",
+      "code": "accepted",
+      "out": {
+        "verdict": {
+          "isSecurityRelevant": {
+            "value": true
+          },
+          "severity": {
+            "value": "low"
+          },
+          "category": {
+            "value": "business-logic"
+          },
+          "isLikelyAiSlop": {
+            "value": false
+          },
+          "hasPoc": {
+            "value": true
+          },
+          "confidence": {
+            "value": 0.8
+          },
+          "weaknesses": {
+            "value": [
+              {
+                "cwe": "CWE-362"
+              }
+            ]
+          },
+          "products": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "duplicateOf": {
+            "value": null,
+            "reason": "not-observed"
+          }
+        },
+        "answers": {
+          "value": null,
+          "reason": "not-declared"
+        },
+        "ranBy": {
+          "model": {
+            "value": "claude-opus-5-5"
+          },
+          "version": "bramble-agent/1"
+        }
+      }
+    },
+    "e63012a0-fc87-4561-acaf-b2f9fbb9faab": {
+      "stage": "classify",
+      "stageRunId": "e63012a0-fc87-4561-acaf-b2f9fbb9faab",
+      "attempt": 1,
+      "reportId": "b01c71aa-01e2-4a4e-9764-60864f7a66ef",
+      "externalRef": "4301370",
+      "at": "2026-12-13T16:08:52.308Z",
+      "code": "accepted",
+      "out": {
+        "verdict": {
+          "isSecurityRelevant": {
+            "value": false
+          },
+          "severity": {
+            "value": "none"
+          },
+          "category": {
+            "value": "best-practice"
+          },
+          "isLikelyAiSlop": {
+            "value": true
+          },
+          "hasPoc": {
+            "value": false
+          },
+          "confidence": {
+            "value": 0.62
+          },
+          "weaknesses": {
+            "value": [
+              {
+                "cwe": "CWE-209"
+              }
+            ]
+          },
+          "products": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "duplicateOf": {
+            "value": null,
+            "reason": "not-observed"
+          }
+        },
+        "answers": {
+          "value": null,
+          "reason": "not-declared"
+        },
+        "ranBy": {
+          "model": {
+            "value": "claude-opus-5-5"
+          },
+          "version": "bramble-agent/1"
         }
       }
     }

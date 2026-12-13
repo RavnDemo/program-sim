@@ -1,12 +1,12 @@
 ## Calibration — Ravn with bramble-agent vs the team
 
-Reports judged: **99** of 101 filed.
+Reports judged: **101** of 102 filed.
 
 | measure | match |
 | --- | --- |
 | Agent's proposal = team's decision (accept / reject / duplicate) | 86% (71/83) |
 | Agent's proposal, valid vs not | 92% (76/83) |
-| Classify: security-relevant = team found it valid | 93% (91/98) |
+| Classify: security-relevant = team found it valid | 93% (93/100) |
 | Ravn's Route (escalate = valid, close = not) | 88% (71/81) |
 | Severity on resolved reports | 43% (18/42) |
 
