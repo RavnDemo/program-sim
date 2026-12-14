@@ -1016,6 +1016,15 @@
       "next_step": 1,
       "last_at": "2026-12-14T11:31:23.841Z",
       "failures": 0
+    },
+    "BRM-110": {
+      "report_id": "4304289",
+      "filed_at": "2026-12-14T11:46:17.398Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "nightjar",
+      "next_step": 0,
+      "last_at": "2026-12-14T11:46:17.398Z"
     }
   },
   "log": [
@@ -4602,9 +4611,16 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 47521274"
+    },
+    {
+      "at": "2026-12-14T11:54:43.237Z",
+      "id": "BRM-110",
+      "action": "file",
+      "ok": true,
+      "detail": "#4304289 as nightjar"
     }
   ],
-  "last_arrival_at": "2026-12-14T09:31:23.841Z",
+  "last_arrival_at": "2026-12-14T11:46:17.398Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
