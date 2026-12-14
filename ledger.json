@@ -983,8 +983,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-14T04:14:26.390Z",
+      "next_step": 2,
+      "last_at": "2026-12-14T11:26:26.390Z",
       "failures": 0
     },
     "BRM-107": {
@@ -1013,8 +1013,9 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 0,
-      "last_at": "2026-12-14T09:31:23.841Z"
+      "next_step": 1,
+      "last_at": "2026-12-14T11:31:23.841Z",
+      "failures": 0
     }
   },
   "log": [
@@ -4587,6 +4588,20 @@
       "action": "file",
       "ok": true,
       "detail": "#4303961 as nightjar"
+    },
+    {
+      "at": "2026-12-14T11:39:35.823Z",
+      "id": "BRM-106",
+      "action": "reporter comment",
+      "ok": true,
+      "detail": "skipped: Hacker API cannot comment"
+    },
+    {
+      "at": "2026-12-14T11:39:35.823Z",
+      "id": "BRM-109",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47521274"
     }
   ],
   "last_arrival_at": "2026-12-14T09:31:23.841Z",
