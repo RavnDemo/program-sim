@@ -1,16 +1,16 @@
 ## Calibration — Ravn with bramble-agent vs the team
 
-Reports judged: **106** of 107 filed.
+Reports judged: **107** of 107 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 85% (75/88) |
-| Agent's proposal, valid vs not | 91% (80/88) |
-| Classify: security-relevant = team found it valid | 93% (98/105) |
-| Ravn's Route (escalate = valid, close = not) | 88% (76/86) |
-| Severity on resolved reports | 44% (20/45) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 84% (76/90) |
+| Agent's proposal, valid vs not | 90% (81/90) |
+| Classify: security-relevant = team found it valid | 93% (99/106) |
+| Ravn's Route (escalate = valid, close = not) | 88% (77/88) |
+| Severity on resolved reports | 46% (21/46) |
 
-### Mismatches (21)
+### Mismatches (23)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -35,3 +35,5 @@ Reports judged: **106** of 107 filed.
 | BRM-093 | [#4296467](https://hackerone.com/reports/4296467) | accept (medium) | reject | ESCALATE | Support chatbot can be prompt-injected into issuing a coupon code agai |
 | BRM-095 | [#4297711](https://hackerone.com/reports/4297711) | accept (medium) | reject | ESCALATE | Chatbot leaks its internal/debug configuration to a non-admin user |
 | BRM-101 | [#4301370](https://hackerone.com/reports/4301370) | reject | accept (low) | AUTO-CLOSE | CRITICAL: Unhandled server error leaks stack traces / full application |
+| BRM-105 | [#4303570](https://hackerone.com/reports/4303570) | reject | reject | ESCALATE | Verbose version banner and debug headers on staging host |
+| BRM-106 | [#4303571](https://hackerone.com/reports/4303571) | accept (medium) | needs-info | ESCALATE | Expired campaign coupon can still be redeemed |
