@@ -4,11 +4,11 @@ Reports judged: **107** of 107 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 84% (76/90) |
-| Agent's proposal, valid vs not | 90% (81/90) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 85% (77/91) |
+| Agent's proposal, valid vs not | 90% (82/91) |
 | Classify: security-relevant = team found it valid | 93% (99/106) |
-| Ravn's Route (escalate = valid, close = not) | 88% (77/88) |
-| Severity on resolved reports | 46% (21/46) |
+| Ravn's Route (escalate = valid, close = not) | 88% (78/89) |
+| Severity on resolved reports | 47% (22/47) |
 
 ### Mismatches (23)
 
