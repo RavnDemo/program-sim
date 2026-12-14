@@ -1003,8 +1003,9 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 0,
-      "last_at": "2026-12-14T07:19:52.197Z"
+      "next_step": 2,
+      "last_at": "2026-12-14T08:16:52.197Z",
+      "failures": 0
     }
   },
   "log": [
@@ -4558,6 +4559,18 @@
       "action": "file",
       "ok": true,
       "detail": "#4303673 as nightjar"
+    },
+    {
+      "at": "2026-12-14T08:23:08.877Z",
+      "id": "BRM-108",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-14T08:23:08.877Z",
+      "id": "BRM-108",
+      "action": "team severity → medium",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-14T07:19:52.197Z",
