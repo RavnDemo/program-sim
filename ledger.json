@@ -1033,9 +1033,10 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-15T00:08:52.507Z",
-      "failures": 0
+      "next_step": 2,
+      "last_at": "2026-12-15T00:22:22.507Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-112": {
       "report_id": "4307778",
@@ -1043,8 +1044,20 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-15T01:14:01.068Z"
+      "next_step": 2,
+      "last_at": "2026-12-15T03:20:01.068Z",
+      "failures": 0,
+      "done": true
+    },
+    "BRM-113": {
+      "report_id": "4307804",
+      "filed_at": "2026-12-15T03:32:17.130Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "slopstorm",
+      "next_step": 1,
+      "last_at": "2026-12-15T05:02:17.130Z",
+      "failures": 0
     }
   },
   "log": [
@@ -4702,9 +4715,42 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 47555808"
+    },
+    {
+      "at": "2026-12-15T05:12:44.270Z",
+      "id": "BRM-113",
+      "action": "file",
+      "ok": true,
+      "detail": "#4307804 as slopstorm"
+    },
+    {
+      "at": "2026-12-15T05:12:44.270Z",
+      "id": "BRM-111",
+      "action": "team state → duplicate",
+      "ok": true
+    },
+    {
+      "at": "2026-12-15T05:12:44.270Z",
+      "id": "BRM-112",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47556149"
+    },
+    {
+      "at": "2026-12-15T05:12:44.270Z",
+      "id": "BRM-112",
+      "action": "team state → duplicate",
+      "ok": true
+    },
+    {
+      "at": "2026-12-15T05:12:44.270Z",
+      "id": "BRM-113",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47556158"
     }
   ],
-  "last_arrival_at": "2026-12-15T01:14:01.068Z",
+  "last_arrival_at": "2026-12-15T03:32:17.130Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
@@ -14283,6 +14329,117 @@
         },
         "card": {
           "value": "https://hackerone.com/reports/4304289"
+        }
+      }
+    },
+    "ca0ba141-3cc6-4dd3-be7e-e06aeae90926": {
+      "stage": "classify",
+      "stageRunId": "ca0ba141-3cc6-4dd3-be7e-e06aeae90926",
+      "attempt": 1,
+      "reportId": "32e6b552-c744-4251-ab92-cdb5a769e90b",
+      "externalRef": "4307777",
+      "at": "2026-12-15T05:13:00.919Z",
+      "code": "accepted",
+      "out": {
+        "verdict": {
+          "isSecurityRelevant": {
+            "value": true
+          },
+          "severity": {
+            "value": "low"
+          },
+          "category": {
+            "value": "business-logic"
+          },
+          "isLikelyAiSlop": {
+            "value": false
+          },
+          "hasPoc": {
+            "value": true
+          },
+          "confidence": {
+            "value": 0.85
+          },
+          "weaknesses": {
+            "value": [
+              {
+                "cwe": "CWE-502"
+              }
+            ]
+          },
+          "products": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "duplicateOf": {
+            "value": "4304289"
+          }
+        },
+        "answers": {
+          "value": null,
+          "reason": "not-declared"
+        },
+        "ranBy": {
+          "model": {
+            "value": "claude-opus-4-8"
+          },
+          "version": "bramble-agent/1"
+        }
+      }
+    },
+    "459446eb-251d-477d-b227-f12bc3366d03": {
+      "stage": "classify",
+      "stageRunId": "459446eb-251d-477d-b227-f12bc3366d03",
+      "attempt": 1,
+      "reportId": "c312382a-e6b8-403d-8853-34f9f1a60887",
+      "externalRef": "4307778",
+      "at": "2026-12-15T05:13:11.470Z",
+      "code": "accepted",
+      "out": {
+        "verdict": {
+          "isSecurityRelevant": {
+            "value": true
+          },
+          "severity": {
+            "value": "low"
+          },
+          "category": {
+            "value": "out-of-scope"
+          },
+          "isLikelyAiSlop": {
+            "value": false
+          },
+          "hasPoc": {
+            "value": true
+          },
+          "confidence": {
+            "value": 0.7
+          },
+          "weaknesses": {
+            "value": [
+              {
+                "cwe": "CWE-776"
+              }
+            ]
+          },
+          "products": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "duplicateOf": {
+            "value": null,
+            "reason": "not-observed"
+          }
+        },
+        "answers": {
+          "value": null,
+          "reason": "not-declared"
+        },
+        "ranBy": {
+          "model": {
+            "value": "claude-opus-4-8"
+          },
+          "version": "bramble-agent/1"
         }
       }
     }
