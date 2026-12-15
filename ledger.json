@@ -1069,6 +1069,15 @@
       "next_step": 3,
       "last_at": "2026-12-15T06:48:40.694Z",
       "failures": 0
+    },
+    "BRM-115": {
+      "report_id": "4308141",
+      "filed_at": "2026-12-15T08:12:11.760Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "slopstorm",
+      "next_step": 0,
+      "last_at": "2026-12-15T08:12:11.760Z"
     }
   },
   "log": [
@@ -4791,9 +4800,16 @@
       "id": "BRM-114",
       "action": "team severity → critical",
       "ok": true
+    },
+    {
+      "at": "2026-12-15T08:15:07.605Z",
+      "id": "BRM-115",
+      "action": "file",
+      "ok": true,
+      "detail": "#4308141 as slopstorm"
     }
   ],
-  "last_arrival_at": "2026-12-15T05:51:40.694Z",
+  "last_arrival_at": "2026-12-15T08:12:11.760Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
