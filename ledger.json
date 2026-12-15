@@ -1066,8 +1066,9 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 0,
-      "last_at": "2026-12-15T05:51:40.694Z"
+      "next_step": 1,
+      "last_at": "2026-12-15T06:27:40.694Z",
+      "failures": 0
     }
   },
   "log": [
@@ -4771,6 +4772,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4307877 as nightjar"
+    },
+    {
+      "at": "2026-12-15T06:29:22.608Z",
+      "id": "BRM-114",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47557776"
     }
   ],
   "last_arrival_at": "2026-12-15T05:51:40.694Z",
@@ -14686,6 +14694,44 @@
             "value": "claude-opus-5-5"
           },
           "version": "bramble-agent/1"
+        }
+      }
+    },
+    "170fa622-7d7c-4f8f-8b89-aba6d0081547": {
+      "stage": "assess",
+      "stageRunId": "170fa622-7d7c-4f8f-8b89-aba6d0081547",
+      "attempt": 1,
+      "reportId": "9e4a34ca-e240-41e6-9014-50bd0cef8018",
+      "externalRef": "4307877",
+      "at": "2026-12-15T06:29:26.167Z",
+      "code": "accepted",
+      "route": {
+        "value": {
+          "track": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "action": "escalate",
+          "reasons": {
+            "value": [
+              "escalate"
+            ]
+          }
+        }
+      },
+      "out": {
+        "proposed": {
+          "value": "needs-info"
+        },
+        "severity": {
+          "value": "none"
+        },
+        "ranBy": {
+          "tool": "bramble-agent",
+          "version": "1"
+        },
+        "card": {
+          "value": "https://hackerone.com/reports/4307877"
         }
       }
     }
