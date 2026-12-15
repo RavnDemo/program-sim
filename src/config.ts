@@ -12,7 +12,7 @@ export interface Persona { h1_username: string; email: string; /** false = the a
 export interface Role { account?: string | null; fallback: string }
 export interface Personas { hackers: Record<string, Persona>; team: Record<string, Persona>; roles?: Record<string, Role> }
 export interface Cadence {
-  arrivals: { enabled: boolean; per_week: number; jitter: number; max_per_tick: number }
+  arrivals: { enabled: boolean; per_week: number; jitter: number; max_per_tick: number; catch_up?: string }
   steps: { enabled: boolean; speed: number; max_per_tick: number; lag?: boolean }
   backfill: { count: number; speed: number; gap: string; max_per_tick?: number }
   bounties?: { enabled: boolean }

@@ -68,7 +68,9 @@ export async function tick(now: number, c: Corpus, cfg: Config, l: Ledger, h1: H
     const gap = backfilling() ? parseDuration(cfg.cadence.backfill.gap) : arrivalGap(cfg, id)
     const due = l.last_arrival_at ? Date.parse(l.last_arrival_at) + gap : now
     if (due > now) break
-    const at = Math.max(due, now - 6 * 3_600_000) // never chain from further back than 6h; a long outage doesn't flood
+    // Never chain from further back than `arrivals.catch_up` (default 24h): GitHub drops scheduled runs for up to ~14h,
+    // and a 6h window lost every arrival in the gap. Older than that, a long outage restarts the chain instead of flooding.
+    const at = Math.max(due, now - parseDuration(cfg.cadence.arrivals.catch_up ?? '24h'))
     try {
       const as = resolveReporter(cfg, s.row.reporter)
       const reportId = await fileScenario(s, cfg, l, h1, as)

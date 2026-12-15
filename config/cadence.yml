@@ -4,6 +4,7 @@ arrivals:
   per_week: 56             # average new reports per week once live: one every ~3h
   jitter: 0.8              # each gap is per_week-average × [1-jitter, 1+jitter] (~36m to ~5h24m)
   max_per_tick: 2          # catch-up limit when a scheduled run was late or dropped
+  catch_up: 24h            # arrivals missed while no run was going are filed late, up to this far back (GitHub skips runs for up to ~14h)
 steps:
   enabled: true
   speed: 1.0               # multiplies every timeline `after` (0.5 = team works twice as fast); each scenario also
