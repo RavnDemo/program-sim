@@ -1,16 +1,16 @@
 ## Calibration — Ravn with bramble-agent vs the team
 
-Reports judged: **112** of 113 filed.
+Reports judged: **113** of 113 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 85% (80/94) |
-| Agent's proposal, valid vs not | 90% (85/94) |
-| Classify: security-relevant = team found it valid | 94% (103/110) |
-| Ravn's Route (escalate = valid, close = not) | 88% (80/91) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 84% (81/96) |
+| Agent's proposal, valid vs not | 90% (86/96) |
+| Classify: security-relevant = team found it valid | 94% (104/111) |
+| Ravn's Route (escalate = valid, close = not) | 88% (82/93) |
 | Severity on resolved reports | 44% (22/50) |
 
-### Mismatches (23)
+### Mismatches (24)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -37,3 +37,4 @@ Reports judged: **112** of 113 filed.
 | BRM-101 | [#4301370](https://hackerone.com/reports/4301370) | reject | accept (low) | AUTO-CLOSE | CRITICAL: Unhandled server error leaks stack traces / full application |
 | BRM-105 | [#4303570](https://hackerone.com/reports/4303570) | reject | reject | ESCALATE | Verbose version banner and debug headers on staging host |
 | BRM-106 | [#4303571](https://hackerone.com/reports/4303571) | accept (medium) | needs-info | ESCALATE | Expired campaign coupon can still be redeemed |
+| BRM-112 | [#4307778](https://hackerone.com/reports/4307778) | duplicate | reject | ESCALATE | XML upload parser resolves external entities (XXE) — resource exhausti |
