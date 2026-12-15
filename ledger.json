@@ -983,8 +983,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 2,
-      "last_at": "2026-12-14T11:26:26.390Z",
+      "next_step": 4,
+      "last_at": "2026-12-14T12:23:26.390Z",
       "failures": 0
     },
     "BRM-107": {
@@ -1013,8 +1013,8 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 1,
-      "last_at": "2026-12-14T11:31:23.841Z",
+      "next_step": 3,
+      "last_at": "2026-12-14T12:31:23.841Z",
       "failures": 0
     },
     "BRM-110": {
@@ -1023,8 +1023,28 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
+      "next_step": 3,
+      "last_at": "2026-12-14T12:16:17.398Z",
+      "failures": 0
+    },
+    "BRM-111": {
+      "report_id": "4307777",
+      "filed_at": "2026-12-14T22:56:52.507Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "quillfeather",
+      "next_step": 1,
+      "last_at": "2026-12-15T00:08:52.507Z",
+      "failures": 0
+    },
+    "BRM-112": {
+      "report_id": "4307778",
+      "filed_at": "2026-12-15T01:14:01.068Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "quillfeather",
       "next_step": 0,
-      "last_at": "2026-12-14T11:46:17.398Z"
+      "last_at": "2026-12-15T01:14:01.068Z"
     }
   },
   "log": [
@@ -4618,9 +4638,73 @@
       "action": "file",
       "ok": true,
       "detail": "#4304289 as nightjar"
+    },
+    {
+      "at": "2026-12-15T04:56:52.507Z",
+      "id": "BRM-111",
+      "action": "file",
+      "ok": true,
+      "detail": "#4307777 as quillfeather"
+    },
+    {
+      "at": "2026-12-15T04:56:52.507Z",
+      "id": "BRM-112",
+      "action": "file",
+      "ok": true,
+      "detail": "#4307778 as quillfeather"
+    },
+    {
+      "at": "2026-12-15T04:56:52.507Z",
+      "id": "BRM-110",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47555797"
+    },
+    {
+      "at": "2026-12-15T04:56:52.507Z",
+      "id": "BRM-110",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-15T04:56:52.507Z",
+      "id": "BRM-110",
+      "action": "team severity → critical",
+      "ok": true
+    },
+    {
+      "at": "2026-12-15T04:56:52.507Z",
+      "id": "BRM-106",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-15T04:56:52.507Z",
+      "id": "BRM-109",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-15T04:56:52.507Z",
+      "id": "BRM-106",
+      "action": "team severity → medium",
+      "ok": true
+    },
+    {
+      "at": "2026-12-15T04:56:52.507Z",
+      "id": "BRM-109",
+      "action": "team severity → high",
+      "ok": true
+    },
+    {
+      "at": "2026-12-15T04:56:52.507Z",
+      "id": "BRM-111",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47555808"
     }
   ],
-  "last_arrival_at": "2026-12-14T11:46:17.398Z",
+  "last_arrival_at": "2026-12-15T01:14:01.068Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
@@ -14171,6 +14255,34 @@
         },
         "card": {
           "value": "https://hackerone.com/reports/4303961"
+        }
+      }
+    },
+    "1177413a-cf08-4376-bb59-10da5c9849e3": {
+      "stage": "assess",
+      "stageRunId": "1177413a-cf08-4376-bb59-10da5c9849e3",
+      "attempt": 1,
+      "reportId": "b72085a8-5971-4d99-9900-e1dcb4de7878",
+      "externalRef": "4304289",
+      "at": "2026-12-15T04:57:29.127Z",
+      "code": "accepted",
+      "route": {
+        "value": null,
+        "reason": "not-run"
+      },
+      "out": {
+        "proposed": {
+          "value": "accept"
+        },
+        "severity": {
+          "value": "medium"
+        },
+        "ranBy": {
+          "tool": "bramble-agent",
+          "version": "1"
+        },
+        "card": {
+          "value": "https://hackerone.com/reports/4304289"
         }
       }
     }
