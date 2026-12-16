@@ -1130,6 +1130,15 @@
       "as": "quillfeather",
       "next_step": 0,
       "last_at": "2026-12-15T21:32:41.504Z"
+    },
+    "BRM-121": {
+      "report_id": "4311585",
+      "filed_at": "2026-12-16T00:11:48.139Z",
+      "speed": 1,
+      "lag": 3,
+      "as": "slopstorm",
+      "next_step": 0,
+      "last_at": "2026-12-16T00:11:48.139Z"
     }
   },
   "log": [
@@ -4971,6 +4980,13 @@
       "id": "BRM-118",
       "action": "team state → triaged",
       "ok": true
+    },
+    {
+      "at": "2026-12-16T00:11:48.139Z",
+      "id": "BRM-121",
+      "action": "file (manual)",
+      "ok": true,
+      "detail": "#4311585"
     }
   ],
   "last_arrival_at": "2026-12-15T21:32:41.504Z",
