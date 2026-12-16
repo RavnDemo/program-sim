@@ -941,9 +941,10 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 4,
-      "last_at": "2026-12-15T18:20:53.017Z",
-      "failures": 0
+      "next_step": 5,
+      "last_at": "2026-12-16T01:32:53.017Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-103": {
       "report_id": "4301524",
@@ -994,8 +995,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 3,
-      "last_at": "2026-12-14T05:56:43.051Z",
+      "next_step": 4,
+      "last_at": "2026-12-16T01:08:43.051Z",
       "failures": 0
     },
     "BRM-108": {
@@ -1109,8 +1110,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 2,
-      "last_at": "2026-12-16T00:02:29.940Z",
+      "next_step": 3,
+      "last_at": "2026-12-16T00:12:29.940Z",
       "failures": 0
     },
     "BRM-119": {
@@ -1157,6 +1158,15 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2026-12-16T00:56:27.882Z"
+    },
+    "BRM-122": {
+      "report_id": "4311962",
+      "filed_at": "2026-12-16T01:58:07.025Z",
+      "speed": 1,
+      "lag": 3,
+      "as": "nightjar",
+      "next_step": 0,
+      "last_at": "2026-12-16T01:58:07.025Z"
     }
   },
   "log": [
@@ -5019,9 +5029,35 @@
       "action": "file (manual)",
       "ok": true,
       "detail": "#4311709"
+    },
+    {
+      "at": "2026-12-16T02:12:34.689Z",
+      "id": "BRM-122",
+      "action": "file",
+      "ok": true,
+      "detail": "#4311962 as nightjar"
+    },
+    {
+      "at": "2026-12-16T02:12:34.689Z",
+      "id": "BRM-118",
+      "action": "team severity → medium",
+      "ok": true
+    },
+    {
+      "at": "2026-12-16T02:12:34.689Z",
+      "id": "BRM-107",
+      "action": "team state → resolved",
+      "ok": true
+    },
+    {
+      "at": "2026-12-16T02:12:34.689Z",
+      "id": "BRM-102",
+      "action": "team bounty $1500",
+      "ok": true,
+      "detail": "skipped: bounties disabled in config/cadence.yml ($1500)"
     }
   ],
-  "last_arrival_at": "2026-12-15T21:32:41.504Z",
+  "last_arrival_at": "2026-12-16T01:58:07.025Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
@@ -15708,6 +15744,44 @@
             "value": "claude-opus-5-5"
           },
           "version": "bramble-agent/1"
+        }
+      }
+    },
+    "70846f4b-d1e6-475e-90fe-ad9de1f20566": {
+      "stage": "assess",
+      "stageRunId": "70846f4b-d1e6-475e-90fe-ad9de1f20566",
+      "attempt": 1,
+      "reportId": "6e418329-f44e-4ef5-990b-b1dd99aa0ec6",
+      "externalRef": "4311709",
+      "at": "2026-12-16T02:12:46.874Z",
+      "code": "accepted",
+      "route": {
+        "value": {
+          "track": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "action": "auto-close",
+          "reasons": {
+            "value": [
+              "slop"
+            ]
+          }
+        }
+      },
+      "out": {
+        "proposed": {
+          "value": "reject"
+        },
+        "severity": {
+          "value": "none"
+        },
+        "ranBy": {
+          "tool": "bramble-agent",
+          "version": "1"
+        },
+        "card": {
+          "value": "https://hackerone.com/reports/4311709"
         }
       }
     }
