@@ -1163,9 +1163,9 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2026-12-16T00:56:27.882Z",
-      "failures": 3,
+      "failures": 4,
       "last_error": "POST /reports/4311709/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Base' Cannot transition from spam to not-applicable.\",\"source\":{\"parameter\":\"Base\"}}]}",
-      "retry_after": "2026-12-16T17:03:16.287Z"
+      "retry_after": "2026-12-16T19:03:40.416Z"
     },
     "BRM-122": {
       "report_id": "4311962",
@@ -5213,6 +5213,13 @@
     },
     {
       "at": "2026-12-16T16:03:16.287Z",
+      "id": "BRM-148",
+      "action": "team state → not-applicable",
+      "ok": false,
+      "detail": "POST /reports/4311709/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Base' Cannot transition from spam to not-applicable.\",\"source\":{\"parameter\":\"Base\"}}]}"
+    },
+    {
+      "at": "2026-12-16T17:03:40.416Z",
       "id": "BRM-148",
       "action": "team state → not-applicable",
       "ok": false,
