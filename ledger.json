@@ -1162,9 +1162,9 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2026-12-16T00:56:27.882Z",
-      "failures": 1,
+      "failures": 2,
       "last_error": "POST /reports/4311709/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Base' Cannot transition from spam to not-applicable.\",\"source\":{\"parameter\":\"Base\"}}]}",
-      "retry_after": "2026-12-16T15:32:04.464Z"
+      "retry_after": "2026-12-16T16:02:30.137Z"
     },
     "BRM-122": {
       "report_id": "4311962",
@@ -1193,6 +1193,15 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2026-12-16T10:52:20.572Z"
+    },
+    "BRM-126": {
+      "report_id": "4314997",
+      "filed_at": "2026-12-16T15:22:16.099Z",
+      "speed": 1,
+      "lag": 3,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2026-12-16T15:22:16.099Z"
     }
   },
   "log": [
@@ -5179,9 +5188,23 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 47626314"
+    },
+    {
+      "at": "2026-12-16T15:32:30.137Z",
+      "id": "BRM-126",
+      "action": "file",
+      "ok": true,
+      "detail": "#4314997 as quillfeather (beginner)"
+    },
+    {
+      "at": "2026-12-16T15:32:30.137Z",
+      "id": "BRM-148",
+      "action": "team state → not-applicable",
+      "ok": false,
+      "detail": "POST /reports/4311709/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Base' Cannot transition from spam to not-applicable.\",\"source\":{\"parameter\":\"Base\"}}]}"
     }
   ],
-  "last_arrival_at": "2026-12-16T10:52:20.572Z",
+  "last_arrival_at": "2026-12-16T15:22:16.099Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
@@ -16094,6 +16117,62 @@
         },
         "card": {
           "value": "https://hackerone.com/reports/4312752"
+        }
+      }
+    },
+    "2e1b2899-56bf-4c66-841f-4a5812cf5124": {
+      "stage": "classify",
+      "stageRunId": "2e1b2899-56bf-4c66-841f-4a5812cf5124",
+      "attempt": 1,
+      "reportId": "fc507cae-ef33-4a5f-bd9a-25e6435d159f",
+      "externalRef": "4314890",
+      "at": "2026-12-16T15:32:40.697Z",
+      "code": "accepted",
+      "out": {
+        "verdict": {
+          "isSecurityRelevant": {
+            "value": true
+          },
+          "severity": {
+            "value": "low"
+          },
+          "category": {
+            "value": "business-logic"
+          },
+          "isLikelyAiSlop": {
+            "value": true
+          },
+          "hasPoc": {
+            "value": true
+          },
+          "confidence": {
+            "value": 0.6
+          },
+          "weaknesses": {
+            "value": [
+              {
+                "cwe": "CWE-434"
+              }
+            ]
+          },
+          "products": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "duplicateOf": {
+            "value": null,
+            "reason": "not-observed"
+          }
+        },
+        "answers": {
+          "value": null,
+          "reason": "not-declared"
+        },
+        "ranBy": {
+          "model": {
+            "value": "claude-opus-5-5"
+          },
+          "version": "bramble-agent/1"
         }
       }
     }
