@@ -1139,6 +1139,15 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2026-12-16T00:11:48.139Z"
+    },
+    "BRM-123": {
+      "report_id": "4311588",
+      "filed_at": "2026-12-16T00:13:09.788Z",
+      "speed": 1,
+      "lag": 3,
+      "as": "slopstorm",
+      "next_step": 0,
+      "last_at": "2026-12-16T00:13:09.788Z"
     }
   },
   "log": [
@@ -4987,6 +4996,13 @@
       "action": "file (manual)",
       "ok": true,
       "detail": "#4311585"
+    },
+    {
+      "at": "2026-12-16T00:13:09.788Z",
+      "id": "BRM-123",
+      "action": "file (manual)",
+      "ok": true,
+      "detail": "#4311588"
     }
   ],
   "last_arrival_at": "2026-12-15T21:32:41.504Z",
