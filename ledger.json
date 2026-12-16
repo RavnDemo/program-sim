@@ -1132,8 +1132,9 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-15T21:32:41.504Z"
+      "next_step": 1,
+      "last_at": "2026-12-16T15:32:41.504Z",
+      "failures": 0
     },
     "BRM-121": {
       "report_id": "4311585",
@@ -5202,6 +5203,13 @@
       "action": "team state → not-applicable",
       "ok": false,
       "detail": "POST /reports/4311709/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Base' Cannot transition from spam to not-applicable.\",\"source\":{\"parameter\":\"Base\"}}]}"
+    },
+    {
+      "at": "2026-12-16T15:47:55.359Z",
+      "id": "BRM-120",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47627835"
     }
   ],
   "last_arrival_at": "2026-12-16T15:22:16.099Z",
@@ -16173,6 +16181,100 @@
             "value": "claude-opus-5-5"
           },
           "version": "bramble-agent/1"
+        }
+      }
+    },
+    "40f31a49-e89f-413b-b0ca-4226f5e117fe": {
+      "stage": "classify",
+      "stageRunId": "40f31a49-e89f-413b-b0ca-4226f5e117fe",
+      "attempt": 1,
+      "reportId": "9f8f0424-9158-450d-a8a1-c44873126a41",
+      "externalRef": "4314997",
+      "at": "2026-12-16T15:47:57.753Z",
+      "code": "accepted",
+      "out": {
+        "verdict": {
+          "isSecurityRelevant": {
+            "value": false
+          },
+          "severity": {
+            "value": "none"
+          },
+          "category": {
+            "value": "best-practice"
+          },
+          "isLikelyAiSlop": {
+            "value": false
+          },
+          "hasPoc": {
+            "value": false
+          },
+          "confidence": {
+            "value": 0.93
+          },
+          "weaknesses": {
+            "value": [
+              {
+                "cwe": "CWE-693"
+              }
+            ]
+          },
+          "products": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "duplicateOf": {
+            "value": null,
+            "reason": "not-observed"
+          }
+        },
+        "answers": {
+          "value": null,
+          "reason": "not-declared"
+        },
+        "ranBy": {
+          "model": {
+            "value": "claude-opus-5-5"
+          },
+          "version": "bramble-agent/1"
+        }
+      }
+    },
+    "2067dfbe-8017-4cc4-8246-c78c32dd2266": {
+      "stage": "assess",
+      "stageRunId": "2067dfbe-8017-4cc4-8246-c78c32dd2266",
+      "attempt": 1,
+      "reportId": "fc507cae-ef33-4a5f-bd9a-25e6435d159f",
+      "externalRef": "4314890",
+      "at": "2026-12-16T15:48:06.305Z",
+      "code": "accepted",
+      "route": {
+        "value": {
+          "track": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "action": "auto-close",
+          "reasons": {
+            "value": [
+              "below-floor"
+            ]
+          }
+        }
+      },
+      "out": {
+        "proposed": {
+          "value": "duplicate"
+        },
+        "severity": {
+          "value": "low"
+        },
+        "ranBy": {
+          "tool": "bramble-agent",
+          "version": "1"
+        },
+        "card": {
+          "value": "https://hackerone.com/reports/4314890"
         }
       }
     }

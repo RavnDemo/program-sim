@@ -1,16 +1,16 @@
 ## Calibration — Ravn with bramble-agent vs the team
 
-Reports judged: **126** of 127 filed.
+Reports judged: **127** of 127 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 81% (88/109) |
-| Agent's proposal, valid vs not | 87% (95/109) |
-| Classify: security-relevant = team found it valid | 93% (115/123) |
-| Ravn's Route (escalate = valid, close = not) | 90% (94/105) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 81% (89/110) |
+| Agent's proposal, valid vs not | 87% (96/110) |
+| Classify: security-relevant = team found it valid | 94% (116/124) |
+| Ravn's Route (escalate = valid, close = not) | 89% (94/106) |
 | Severity on resolved reports | 43% (24/56) |
 
-### Mismatches (30)
+### Mismatches (31)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -44,3 +44,4 @@ Reports judged: **126** of 127 filed.
 | BRM-119 | [#4311011](https://hackerone.com/reports/4311011) | reject | needs-info | AUTO-CLOSE | CRITICAL: Hidden internal admin/metrics page exposed to the public |
 | BRM-120 | [#4311028](https://hackerone.com/reports/4311028) | accept (medium) | needs-info | — | Infrastructure-as-Code files accidentally bundled into the web deliver |
 | BRM-122 | [#4311962](https://hackerone.com/reports/4311962) | accept (critical) | needs-info | ESCALATE | Passkey login signature not properly verified — authenticate as passke |
+| BRM-125 | [#4314890](https://hackerone.com/reports/4314890) | duplicate | duplicate | AUTO-CLOSE | CRITICAL: Arbitrary file upload — any file type accepted, full server  |
