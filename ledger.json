@@ -15784,6 +15784,62 @@
           "value": "https://hackerone.com/reports/4311709"
         }
       }
+    },
+    "bae7175c-8dbf-45b8-a1d4-ce86987625d0": {
+      "stage": "classify",
+      "stageRunId": "bae7175c-8dbf-45b8-a1d4-ce86987625d0",
+      "attempt": 1,
+      "reportId": "72152311-b902-4a86-9759-fa29d6dd88fc",
+      "externalRef": "4311962",
+      "at": "2026-12-16T02:27:55.858Z",
+      "code": "accepted",
+      "out": {
+        "verdict": {
+          "isSecurityRelevant": {
+            "value": true
+          },
+          "severity": {
+            "value": "high"
+          },
+          "category": {
+            "value": "auth-bypass"
+          },
+          "isLikelyAiSlop": {
+            "value": false
+          },
+          "hasPoc": {
+            "value": true
+          },
+          "confidence": {
+            "value": 0.55
+          },
+          "weaknesses": {
+            "value": [
+              {
+                "cwe": "CWE-347"
+              }
+            ]
+          },
+          "products": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "duplicateOf": {
+            "value": null,
+            "reason": "not-observed"
+          }
+        },
+        "answers": {
+          "value": null,
+          "reason": "not-declared"
+        },
+        "ranBy": {
+          "model": {
+            "value": "claude-opus-4-8"
+          },
+          "version": "bramble-agent/1"
+        }
+      }
     }
   }
 }
