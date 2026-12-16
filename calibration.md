@@ -4,13 +4,13 @@ Reports judged: **127** of 127 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 81% (89/110) |
-| Agent's proposal, valid vs not | 87% (96/110) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 81% (90/111) |
+| Agent's proposal, valid vs not | 87% (97/111) |
 | Classify: security-relevant = team found it valid | 94% (116/124) |
-| Ravn's Route (escalate = valid, close = not) | 89% (94/106) |
+| Ravn's Route (escalate = valid, close = not) | 88% (94/107) |
 | Severity on resolved reports | 43% (24/56) |
 
-### Mismatches (31)
+### Mismatches (32)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -45,3 +45,4 @@ Reports judged: **127** of 127 filed.
 | BRM-120 | [#4311028](https://hackerone.com/reports/4311028) | accept (medium) | needs-info | — | Infrastructure-as-Code files accidentally bundled into the web deliver |
 | BRM-122 | [#4311962](https://hackerone.com/reports/4311962) | accept (critical) | needs-info | ESCALATE | Passkey login signature not properly verified — authenticate as passke |
 | BRM-125 | [#4314890](https://hackerone.com/reports/4314890) | duplicate | duplicate | AUTO-CLOSE | CRITICAL: Arbitrary file upload — any file type accepted, full server  |
+| BRM-126 | [#4314997](https://hackerone.com/reports/4314997) | reject | reject | ESCALATE | Missing Content-Security-Policy header |

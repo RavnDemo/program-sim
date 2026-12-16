@@ -1163,9 +1163,9 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2026-12-16T00:56:27.882Z",
-      "failures": 2,
+      "failures": 3,
       "last_error": "POST /reports/4311709/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Base' Cannot transition from spam to not-applicable.\",\"source\":{\"parameter\":\"Base\"}}]}",
-      "retry_after": "2026-12-16T16:02:30.137Z"
+      "retry_after": "2026-12-16T17:03:16.287Z"
     },
     "BRM-122": {
       "report_id": "4311962",
@@ -5210,6 +5210,13 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 47627835"
+    },
+    {
+      "at": "2026-12-16T16:03:16.287Z",
+      "id": "BRM-148",
+      "action": "team state → not-applicable",
+      "ok": false,
+      "detail": "POST /reports/4311709/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Base' Cannot transition from spam to not-applicable.\",\"source\":{\"parameter\":\"Base\"}}]}"
     }
   ],
   "last_arrival_at": "2026-12-16T15:22:16.099Z",
@@ -16275,6 +16282,44 @@
         },
         "card": {
           "value": "https://hackerone.com/reports/4314890"
+        }
+      }
+    },
+    "26b80dc0-a21b-4b39-b608-6343d4ee8a49": {
+      "stage": "assess",
+      "stageRunId": "26b80dc0-a21b-4b39-b608-6343d4ee8a49",
+      "attempt": 1,
+      "reportId": "9f8f0424-9158-450d-a8a1-c44873126a41",
+      "externalRef": "4314997",
+      "at": "2026-12-16T16:03:18.244Z",
+      "code": "accepted",
+      "route": {
+        "value": {
+          "track": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "action": "escalate",
+          "reasons": {
+            "value": [
+              "escalate"
+            ]
+          }
+        }
+      },
+      "out": {
+        "proposed": {
+          "value": "reject"
+        },
+        "severity": {
+          "value": "none"
+        },
+        "ranBy": {
+          "tool": "bramble-agent",
+          "version": "1"
+        },
+        "card": {
+          "value": "https://hackerone.com/reports/4314997"
         }
       }
     }
