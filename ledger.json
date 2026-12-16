@@ -1120,8 +1120,9 @@
       "speed": 1,
       "lag": 1,
       "as": "slopstorm",
-      "next_step": 0,
-      "last_at": "2026-12-15T17:09:30.986Z"
+      "next_step": 1,
+      "last_at": "2026-12-16T03:09:30.986Z",
+      "failures": 0
     },
     "BRM-120": {
       "report_id": "4311028",
@@ -5055,6 +5056,13 @@
       "action": "team bounty $1500",
       "ok": true,
       "detail": "skipped: bounties disabled in config/cadence.yml ($1500)"
+    },
+    {
+      "at": "2026-12-16T03:13:21.039Z",
+      "id": "BRM-119",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47601715"
     }
   ],
   "last_arrival_at": "2026-12-16T01:58:07.025Z",
