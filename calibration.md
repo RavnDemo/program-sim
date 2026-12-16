@@ -4,13 +4,13 @@ Reports judged: **124** of 124 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 81% (87/107) |
-| Agent's proposal, valid vs not | 88% (94/107) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 81% (87/108) |
+| Agent's proposal, valid vs not | 87% (94/108) |
 | Classify: security-relevant = team found it valid | 93% (113/121) |
-| Ravn's Route (escalate = valid, close = not) | 89% (92/103) |
-| Severity on resolved reports | 41% (22/54) |
+| Ravn's Route (escalate = valid, close = not) | 89% (93/104) |
+| Severity on resolved reports | 42% (23/55) |
 
-### Mismatches (29)
+### Mismatches (30)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -43,3 +43,4 @@ Reports judged: **124** of 124 filed.
 | BRM-118 | [#4311010](https://hackerone.com/reports/4311010) | accept (medium) | needs-info | ESCALATE | Compromised npm dependency in the build puts developer credentials at  |
 | BRM-119 | [#4311011](https://hackerone.com/reports/4311011) | reject | needs-info | AUTO-CLOSE | CRITICAL: Hidden internal admin/metrics page exposed to the public |
 | BRM-120 | [#4311028](https://hackerone.com/reports/4311028) | accept (medium) | needs-info | — | Infrastructure-as-Code files accidentally bundled into the web deliver |
+| BRM-122 | [#4311962](https://hackerone.com/reports/4311962) | accept (critical) | needs-info | ESCALATE | Passkey login signature not properly verified — authenticate as passke |
