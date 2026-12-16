@@ -1132,8 +1132,8 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-16T15:32:41.504Z",
+      "next_step": 2,
+      "last_at": "2026-12-16T17:47:41.504Z",
       "failures": 0
     },
     "BRM-121": {
@@ -5224,6 +5224,12 @@
       "action": "team state → not-applicable",
       "ok": false,
       "detail": "POST /reports/4311709/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Base' Cannot transition from spam to not-applicable.\",\"source\":{\"parameter\":\"Base\"}}]}"
+    },
+    {
+      "at": "2026-12-16T17:48:50.083Z",
+      "id": "BRM-120",
+      "action": "team state → triaged",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-16T15:22:16.099Z",
