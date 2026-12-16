@@ -1,16 +1,16 @@
 ## Calibration — Ravn with bramble-agent vs the team
 
-Reports judged: **119** of 120 filed.
+Reports judged: **120** of 120 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 83% (84/101) |
-| Agent's proposal, valid vs not | 89% (90/101) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 81% (84/104) |
+| Agent's proposal, valid vs not | 88% (91/104) |
 | Classify: security-relevant = team found it valid | 93% (109/117) |
-| Ravn's Route (escalate = valid, close = not) | 89% (87/98) |
-| Severity on resolved reports | 42% (22/52) |
+| Ravn's Route (escalate = valid, close = not) | 89% (89/100) |
+| Severity on resolved reports | 41% (22/54) |
 
-### Mismatches (26)
+### Mismatches (29)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -40,3 +40,6 @@ Reports judged: **119** of 120 filed.
 | BRM-112 | [#4307778](https://hackerone.com/reports/4307778) | duplicate | reject | ESCALATE | XML upload parser resolves external entities (XXE) — resource exhausti |
 | BRM-114 | [#4307877](https://hackerone.com/reports/4307877) | accept (critical) | needs-info | ESCALATE | Passkey registration can overwrite another user's credential, enabling |
 | BRM-116 | [#4310855](https://hackerone.com/reports/4310855) | accept (high) | duplicate | ESCALATE | CSP bypass enables script-based XSS via username on a legacy page |
+| BRM-118 | [#4311010](https://hackerone.com/reports/4311010) | accept (medium) | needs-info | ESCALATE | Compromised npm dependency in the build puts developer credentials at  |
+| BRM-119 | [#4311011](https://hackerone.com/reports/4311011) | reject | needs-info | AUTO-CLOSE | CRITICAL: Hidden internal admin/metrics page exposed to the public |
+| BRM-120 | [#4311028](https://hackerone.com/reports/4311028) | accept (medium) | needs-info | — | Infrastructure-as-Code files accidentally bundled into the web deliver |
