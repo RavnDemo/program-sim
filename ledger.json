@@ -985,8 +985,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 4,
-      "last_at": "2026-12-14T12:23:26.390Z",
+      "next_step": 5,
+      "last_at": "2026-12-16T07:35:26.390Z",
       "failures": 0
     },
     "BRM-107": {
@@ -1166,8 +1166,8 @@
       "speed": 1,
       "lag": 3,
       "as": "nightjar",
-      "next_step": 2,
-      "last_at": "2026-12-16T07:13:07.025Z",
+      "next_step": 3,
+      "last_at": "2026-12-16T07:43:07.025Z",
       "failures": 0
     },
     "BRM-124": {
@@ -5098,6 +5098,18 @@
       "at": "2026-12-16T07:14:36.488Z",
       "id": "BRM-122",
       "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-16T07:44:44.659Z",
+      "id": "BRM-106",
+      "action": "team state → resolved",
+      "ok": true
+    },
+    {
+      "at": "2026-12-16T07:44:44.659Z",
+      "id": "BRM-122",
+      "action": "team severity → critical",
       "ok": true
     }
   ],
