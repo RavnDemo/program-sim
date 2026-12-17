@@ -892,8 +892,8 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 2,
-      "last_at": "2026-12-12T23:07:29.360Z",
+      "next_step": 3,
+      "last_at": "2026-12-17T23:07:29.360Z",
       "failures": 0
     },
     "BRM-098": {
@@ -5580,6 +5580,12 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 47697300"
+    },
+    {
+      "at": "2026-12-17T23:14:22.128Z",
+      "id": "BRM-097",
+      "action": "team state → resolved",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-17T21:56:18.485Z",
