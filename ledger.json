@@ -1286,6 +1286,15 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2026-12-17T17:09:36.478Z"
+    },
+    "BRM-135": {
+      "report_id": "4322472",
+      "filed_at": "2026-12-17T19:34:38.734Z",
+      "speed": 1,
+      "lag": 3,
+      "as": "nightjar",
+      "next_step": 0,
+      "last_at": "2026-12-17T19:34:38.734Z"
     }
   },
   "log": [
@@ -5519,9 +5528,16 @@
       "action": "team state → not-applicable",
       "ok": false,
       "detail": "POST /reports/4311709/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Base' Cannot transition from spam to not-applicable.\",\"source\":{\"parameter\":\"Base\"}}]}"
+    },
+    {
+      "at": "2026-12-17T19:42:08.166Z",
+      "id": "BRM-135",
+      "action": "file",
+      "ok": true,
+      "detail": "#4322472 as nightjar (pro)"
     }
   ],
-  "last_arrival_at": "2026-12-17T17:09:36.478Z",
+  "last_arrival_at": "2026-12-17T19:34:38.734Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
