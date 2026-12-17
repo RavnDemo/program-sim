@@ -4,13 +4,13 @@ Reports judged: **133** of 133 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 80% (93/116) |
-| Agent's proposal, valid vs not | 86% (100/116) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 79% (93/117) |
+| Agent's proposal, valid vs not | 85% (100/117) |
 | Classify: security-relevant = team found it valid | 92% (119/130) |
-| Ravn's Route (escalate = valid, close = not) | 88% (98/112) |
-| Severity on resolved reports | 41% (24/58) |
+| Ravn's Route (escalate = valid, close = not) | 88% (99/113) |
+| Severity on resolved reports | 41% (24/59) |
 
-### Mismatches (35)
+### Mismatches (36)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -49,3 +49,4 @@ Reports judged: **133** of 133 filed.
 | BRM-127 | [#4316768](https://hackerone.com/reports/4316768) | reject | reject | ESCALATE | Language preference cookie lacks SameSite |
 | BRM-130 | [#4320007](https://hackerone.com/reports/4320007) | accept (medium) | reject | ESCALATE | Unicode-normalised email allows registering a lookalike of an existing |
 | BRM-131 | [#4320542](https://hackerone.com/reports/4320542) | accept (critical) | reject | ESCALATE | Wallet top-up credits the requested amount, not the charged amount (gi |
+| BRM-132 | [#4321057](https://hackerone.com/reports/4321057) | accept (low) | reject | ESCALATE | Photo wall exposes uploader email in image metadata |
