@@ -732,9 +732,10 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 3,
-      "last_at": "2026-12-16T08:20:41.029Z",
-      "failures": 0
+      "next_step": 4,
+      "last_at": "2026-12-17T08:20:41.029Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-083": {
       "report_id": "4287486",
@@ -5385,6 +5386,13 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 47663320"
+    },
+    {
+      "at": "2026-12-17T08:25:52.479Z",
+      "id": "BRM-082",
+      "action": "team bounty $150",
+      "ok": true,
+      "detail": "skipped: bounties disabled in config/cadence.yml ($150)"
     }
   ],
   "last_arrival_at": "2026-12-17T07:22:42.446Z",
@@ -16770,6 +16778,62 @@
         },
         "card": {
           "value": "https://hackerone.com/reports/4319605"
+        }
+      }
+    },
+    "7da2e956-c883-4c5a-880e-904850465b80": {
+      "stage": "classify",
+      "stageRunId": "7da2e956-c883-4c5a-880e-904850465b80",
+      "attempt": 1,
+      "reportId": "c72f1e0d-ee78-46b6-b13a-30aae0ae12b7",
+      "externalRef": "4320007",
+      "at": "2026-12-17T08:25:55.407Z",
+      "code": "accepted",
+      "out": {
+        "verdict": {
+          "isSecurityRelevant": {
+            "value": false
+          },
+          "severity": {
+            "value": "none"
+          },
+          "category": {
+            "value": "business-logic"
+          },
+          "isLikelyAiSlop": {
+            "value": true
+          },
+          "hasPoc": {
+            "value": false
+          },
+          "confidence": {
+            "value": 0.7
+          },
+          "weaknesses": {
+            "value": [
+              {
+                "cwe": "CWE-176"
+              }
+            ]
+          },
+          "products": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "duplicateOf": {
+            "value": null,
+            "reason": "not-observed"
+          }
+        },
+        "answers": {
+          "value": null,
+          "reason": "not-declared"
+        },
+        "ranBy": {
+          "model": {
+            "value": "claude-opus-5-5"
+          },
+          "version": "bramble-agent/1"
         }
       }
     }
