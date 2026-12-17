@@ -1190,8 +1190,8 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-17T09:25:47.549Z",
+      "next_step": 2,
+      "last_at": "2026-12-17T10:10:47.549Z",
       "failures": 0
     },
     "BRM-125": {
@@ -5424,6 +5424,12 @@
       "action": "file",
       "ok": true,
       "detail": "#4320542 as nightjar (pro)"
+    },
+    {
+      "at": "2026-12-17T10:11:52.526Z",
+      "id": "BRM-124",
+      "action": "team severity → low",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-17T09:52:14.708Z",
@@ -16903,6 +16909,62 @@
         },
         "card": {
           "value": "https://hackerone.com/reports/4320007"
+        }
+      }
+    },
+    "92e4d53e-2500-4c73-b4b3-c962a38e8079": {
+      "stage": "classify",
+      "stageRunId": "92e4d53e-2500-4c73-b4b3-c962a38e8079",
+      "attempt": 1,
+      "reportId": "f4964ab0-e079-4551-8a5b-df5b002f1209",
+      "externalRef": "4320542",
+      "at": "2026-12-17T10:11:56.337Z",
+      "code": "accepted",
+      "out": {
+        "verdict": {
+          "isSecurityRelevant": {
+            "value": false
+          },
+          "severity": {
+            "value": "none"
+          },
+          "category": {
+            "value": "out-of-scope"
+          },
+          "isLikelyAiSlop": {
+            "value": true
+          },
+          "hasPoc": {
+            "value": false
+          },
+          "confidence": {
+            "value": 0.6
+          },
+          "weaknesses": {
+            "value": [
+              {
+                "cwe": "CWE-840"
+              }
+            ]
+          },
+          "products": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "duplicateOf": {
+            "value": null,
+            "reason": "not-observed"
+          }
+        },
+        "answers": {
+          "value": null,
+          "reason": "not-declared"
+        },
+        "ranBy": {
+          "model": {
+            "value": "claude-opus-5-5"
+          },
+          "version": "bramble-agent/1"
         }
       }
     }
