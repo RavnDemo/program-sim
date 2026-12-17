@@ -4,13 +4,13 @@ Reports judged: **137** of 137 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 78% (94/120) |
-| Agent's proposal, valid vs not | 85% (102/120) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 79% (95/121) |
+| Agent's proposal, valid vs not | 85% (103/121) |
 | Classify: security-relevant = team found it valid | 91% (122/134) |
-| Ravn's Route (escalate = valid, close = not) | 88% (102/116) |
+| Ravn's Route (escalate = valid, close = not) | 87% (102/117) |
 | Severity on resolved reports | 41% (25/61) |
 
-### Mismatches (38)
+### Mismatches (39)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -52,3 +52,4 @@ Reports judged: **137** of 137 filed.
 | BRM-132 | [#4321057](https://hackerone.com/reports/4321057) | accept (low) | reject | ESCALATE | Photo wall exposes uploader email in image metadata |
 | BRM-133 | [#4321482](https://hackerone.com/reports/4321482) | accept (low) | duplicate | ESCALATE | Open redirect via userinfo in the redirect allowlist check |
 | BRM-135 | [#4322472](https://hackerone.com/reports/4322472) | accept (high) | reject | ESCALATE | Data export can be pointed at another user's account (gift-shop subdom |
+| BRM-136 | [#4323053](https://hackerone.com/reports/4323053) | reject | reject | ESCALATE | Language preference cookie lacks SameSite |
