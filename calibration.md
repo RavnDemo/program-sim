@@ -4,13 +4,13 @@ Reports judged: **132** of 132 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 81% (93/115) |
-| Agent's proposal, valid vs not | 87% (100/115) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 80% (93/116) |
+| Agent's proposal, valid vs not | 86% (100/116) |
 | Classify: security-relevant = team found it valid | 92% (119/129) |
-| Ravn's Route (escalate = valid, close = not) | 87% (97/111) |
-| Severity on resolved reports | 42% (24/57) |
+| Ravn's Route (escalate = valid, close = not) | 88% (98/112) |
+| Severity on resolved reports | 41% (24/58) |
 
-### Mismatches (34)
+### Mismatches (35)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -48,3 +48,4 @@ Reports judged: **132** of 132 filed.
 | BRM-126 | [#4314997](https://hackerone.com/reports/4314997) | reject | reject | ESCALATE | Missing Content-Security-Policy header |
 | BRM-127 | [#4316768](https://hackerone.com/reports/4316768) | reject | reject | ESCALATE | Language preference cookie lacks SameSite |
 | BRM-130 | [#4320007](https://hackerone.com/reports/4320007) | accept (medium) | reject | ESCALATE | Unicode-normalised email allows registering a lookalike of an existing |
+| BRM-131 | [#4320542](https://hackerone.com/reports/4320542) | accept (critical) | reject | ESCALATE | Wallet top-up credits the requested amount, not the charged amount (gi |
