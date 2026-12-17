@@ -4,13 +4,13 @@ Reports judged: **131** of 131 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 82% (93/114) |
-| Agent's proposal, valid vs not | 88% (100/114) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 81% (93/115) |
+| Agent's proposal, valid vs not | 87% (100/115) |
 | Classify: security-relevant = team found it valid | 93% (119/128) |
-| Ravn's Route (escalate = valid, close = not) | 87% (96/110) |
-| Severity on resolved reports | 43% (24/56) |
+| Ravn's Route (escalate = valid, close = not) | 87% (97/111) |
+| Severity on resolved reports | 42% (24/57) |
 
-### Mismatches (33)
+### Mismatches (34)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -47,3 +47,4 @@ Reports judged: **131** of 131 filed.
 | BRM-125 | [#4314890](https://hackerone.com/reports/4314890) | duplicate | duplicate | AUTO-CLOSE | CRITICAL: Arbitrary file upload — any file type accepted, full server  |
 | BRM-126 | [#4314997](https://hackerone.com/reports/4314997) | reject | reject | ESCALATE | Missing Content-Security-Policy header |
 | BRM-127 | [#4316768](https://hackerone.com/reports/4316768) | reject | reject | ESCALATE | Language preference cookie lacks SameSite |
+| BRM-130 | [#4320007](https://hackerone.com/reports/4320007) | accept (medium) | reject | ESCALATE | Unicode-normalised email allows registering a lookalike of an existing |
