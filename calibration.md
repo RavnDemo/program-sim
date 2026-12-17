@@ -4,13 +4,13 @@ Reports judged: **136** of 136 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 79% (94/119) |
-| Agent's proposal, valid vs not | 86% (102/119) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 78% (94/120) |
+| Agent's proposal, valid vs not | 85% (102/120) |
 | Classify: security-relevant = team found it valid | 91% (121/133) |
-| Ravn's Route (escalate = valid, close = not) | 88% (101/115) |
-| Severity on resolved reports | 42% (25/60) |
+| Ravn's Route (escalate = valid, close = not) | 88% (102/116) |
+| Severity on resolved reports | 41% (25/61) |
 
-### Mismatches (37)
+### Mismatches (38)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -51,3 +51,4 @@ Reports judged: **136** of 136 filed.
 | BRM-131 | [#4320542](https://hackerone.com/reports/4320542) | accept (critical) | reject | ESCALATE | Wallet top-up credits the requested amount, not the charged amount (gi |
 | BRM-132 | [#4321057](https://hackerone.com/reports/4321057) | accept (low) | reject | ESCALATE | Photo wall exposes uploader email in image metadata |
 | BRM-133 | [#4321482](https://hackerone.com/reports/4321482) | accept (low) | duplicate | ESCALATE | Open redirect via userinfo in the redirect allowlist check |
+| BRM-135 | [#4322472](https://hackerone.com/reports/4322472) | accept (high) | reject | ESCALATE | Data export can be pointed at another user's account (gift-shop subdom |
