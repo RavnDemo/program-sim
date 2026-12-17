@@ -763,8 +763,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 3,
-      "last_at": "2026-12-10T04:45:39.286Z",
+      "next_step": 4,
+      "last_at": "2026-12-17T04:45:39.286Z",
       "failures": 0
     },
     "BRM-086": {
@@ -1168,9 +1168,9 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2026-12-16T00:56:27.882Z",
-      "failures": 6,
+      "failures": 7,
       "last_error": "POST /reports/4311709/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Base' Cannot transition from spam to not-applicable.\",\"source\":{\"parameter\":\"Base\"}}]}",
-      "retry_after": "2026-12-17T05:15:19.838Z"
+      "retry_after": "2026-12-17T11:39:30.056Z"
     },
     "BRM-122": {
       "report_id": "4311962",
@@ -1226,6 +1226,15 @@
       "as": "quillfeather",
       "next_step": 0,
       "last_at": "2026-12-17T00:23:14.656Z"
+    },
+    "BRM-129": {
+      "report_id": "4319605",
+      "filed_at": "2026-12-17T04:54:17.685Z",
+      "speed": 1,
+      "lag": 3,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2026-12-17T04:54:17.685Z"
     }
   },
   "log": [
@@ -5332,9 +5341,29 @@
       "id": "BRM-119",
       "action": "team state → informative",
       "ok": true
+    },
+    {
+      "at": "2026-12-17T05:39:30.056Z",
+      "id": "BRM-129",
+      "action": "file",
+      "ok": true,
+      "detail": "#4319605 as quillfeather (beginner)"
+    },
+    {
+      "at": "2026-12-17T05:39:30.056Z",
+      "id": "BRM-148",
+      "action": "team state → not-applicable",
+      "ok": false,
+      "detail": "POST /reports/4311709/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Base' Cannot transition from spam to not-applicable.\",\"source\":{\"parameter\":\"Base\"}}]}"
+    },
+    {
+      "at": "2026-12-17T05:39:30.056Z",
+      "id": "BRM-085",
+      "action": "team state → resolved",
+      "ok": true
     }
   ],
-  "last_arrival_at": "2026-12-17T00:23:14.656Z",
+  "last_arrival_at": "2026-12-17T04:54:17.685Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
