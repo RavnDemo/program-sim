@@ -17274,6 +17274,62 @@
           "value": "https://hackerone.com/reports/4321482"
         }
       }
+    },
+    "db6d77fa-127e-4954-97d8-e500e4427473": {
+      "stage": "classify",
+      "stageRunId": "db6d77fa-127e-4954-97d8-e500e4427473",
+      "attempt": 1,
+      "reportId": "3caf0eda-88b1-40f3-9753-f949cce2f2c7",
+      "externalRef": "4321986",
+      "at": "2026-12-17T17:38:43.294Z",
+      "code": "accepted",
+      "out": {
+        "verdict": {
+          "isSecurityRelevant": {
+            "value": false
+          },
+          "severity": {
+            "value": "none"
+          },
+          "category": {
+            "value": "best-practice"
+          },
+          "isLikelyAiSlop": {
+            "value": true
+          },
+          "hasPoc": {
+            "value": false
+          },
+          "confidence": {
+            "value": 0.85
+          },
+          "weaknesses": {
+            "value": [
+              {
+                "cwe": "CWE-540"
+              }
+            ]
+          },
+          "products": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "duplicateOf": {
+            "value": null,
+            "reason": "not-observed"
+          }
+        },
+        "answers": {
+          "value": null,
+          "reason": "not-declared"
+        },
+        "ranBy": {
+          "model": {
+            "value": "claude-opus-5-5"
+          },
+          "version": "bramble-agent/1"
+        }
+      }
     }
   }
 }
