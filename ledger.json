@@ -1361,6 +1361,15 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2026-12-18T14:11:18.674Z"
+    },
+    "BRM-142": {
+      "report_id": "4326250",
+      "filed_at": "2026-12-18T18:45:45.392Z",
+      "speed": 1,
+      "lag": 3,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2026-12-18T18:45:45.392Z"
     }
   },
   "log": [
@@ -5789,9 +5798,16 @@
       "action": "team bounty $1500",
       "ok": true,
       "detail": "skipped: bounties disabled in config/cadence.yml ($1500)"
+    },
+    {
+      "at": "2026-12-18T18:46:57.599Z",
+      "id": "BRM-142",
+      "action": "file",
+      "ok": true,
+      "detail": "#4326250 as quillfeather (dup-filer)"
     }
   ],
-  "last_arrival_at": "2026-12-18T14:11:18.674Z",
+  "last_arrival_at": "2026-12-18T18:45:45.392Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
