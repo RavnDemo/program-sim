@@ -4,13 +4,13 @@ Reports judged: **138** of 138 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 79% (95/121) |
-| Agent's proposal, valid vs not | 85% (103/121) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 79% (96/122) |
+| Agent's proposal, valid vs not | 85% (104/122) |
 | Classify: security-relevant = team found it valid | 91% (123/135) |
-| Ravn's Route (escalate = valid, close = not) | 87% (102/117) |
+| Ravn's Route (escalate = valid, close = not) | 86% (102/118) |
 | Severity on resolved reports | 41% (25/61) |
 
-### Mismatches (39)
+### Mismatches (40)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -53,3 +53,4 @@ Reports judged: **138** of 138 filed.
 | BRM-133 | [#4321482](https://hackerone.com/reports/4321482) | accept (low) | duplicate | ESCALATE | Open redirect via userinfo in the redirect allowlist check |
 | BRM-135 | [#4322472](https://hackerone.com/reports/4322472) | accept (high) | reject | ESCALATE | Data export can be pointed at another user's account (gift-shop subdom |
 | BRM-136 | [#4323053](https://hackerone.com/reports/4323053) | reject | reject | ESCALATE | Language preference cookie lacks SameSite |
+| BRM-137 | [#4323460](https://hackerone.com/reports/4323460) | reject | reject | ESCALATE | 2FA accepts codes from the previous 30-second window |
