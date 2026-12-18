@@ -4,13 +4,13 @@ Reports judged: **141** of 141 filed.
 
 | measure | match |
 | --- | --- |
-| Agent's proposal = team's decision (accept / reject / duplicate) | 79% (98/124) |
-| Agent's proposal, valid vs not | 85% (106/124) |
+| Agent's proposal = team's decision (accept / reject / duplicate) | 78% (98/125) |
+| Agent's proposal, valid vs not | 85% (106/125) |
 | Classify: security-relevant = team found it valid | 91% (125/138) |
-| Ravn's Route (escalate = valid, close = not) | 87% (104/120) |
-| Severity on resolved reports | 41% (25/61) |
+| Ravn's Route (escalate = valid, close = not) | 87% (105/121) |
+| Severity on resolved reports | 40% (25/62) |
 
-### Mismatches (40)
+### Mismatches (41)
 
 | scenario | report | team | agent | route | title |
 | --- | --- | --- | --- | --- | --- |
@@ -54,3 +54,4 @@ Reports judged: **141** of 141 filed.
 | BRM-135 | [#4322472](https://hackerone.com/reports/4322472) | accept (high) | reject | ESCALATE | Data export can be pointed at another user's account (gift-shop subdom |
 | BRM-136 | [#4323053](https://hackerone.com/reports/4323053) | reject | reject | ESCALATE | Language preference cookie lacks SameSite |
 | BRM-137 | [#4323460](https://hackerone.com/reports/4323460) | reject | reject | ESCALATE | 2FA accepts codes from the previous 30-second window |
+| BRM-140 | [#4324739](https://hackerone.com/reports/4324739) | accept (low) | reject | ESCALATE | Missing Referrer-Policy header |
