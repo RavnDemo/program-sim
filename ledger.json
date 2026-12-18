@@ -894,9 +894,10 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 3,
-      "last_at": "2026-12-17T23:07:29.360Z",
-      "failures": 0
+      "next_step": 4,
+      "last_at": "2026-12-18T23:07:29.360Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-098": {
       "report_id": "4299837",
@@ -1252,8 +1253,8 @@
       "speed": 1,
       "lag": 3,
       "as": "nightjar",
-      "next_step": 3,
-      "last_at": "2026-12-18T19:22:42.446Z",
+      "next_step": 4,
+      "last_at": "2026-12-18T19:52:42.446Z",
       "failures": 0
     },
     "BRM-131": {
@@ -1264,7 +1265,9 @@
       "as": "nightjar",
       "next_step": 2,
       "last_at": "2026-12-18T18:52:14.708Z",
-      "failures": 0
+      "failures": 1,
+      "last_error": "POST /reports/4320542/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Data/attributes/state' is already in `triaged` state\",\"source\":{\"parameter\":\"Data/attributes/state\"}}]}",
+      "retry_after": "2026-12-18T23:50:11.007Z"
     },
     "BRM-132": {
       "report_id": "4321057",
@@ -1359,8 +1362,9 @@
       "speed": 1,
       "lag": 3,
       "as": "slopstorm",
-      "next_step": 0,
-      "last_at": "2026-12-18T14:11:18.674Z"
+      "next_step": 1,
+      "last_at": "2026-12-18T20:11:18.674Z",
+      "failures": 0
     },
     "BRM-142": {
       "report_id": "4326250",
@@ -1370,6 +1374,15 @@
       "as": "quillfeather",
       "next_step": 0,
       "last_at": "2026-12-18T18:45:45.392Z"
+    },
+    "BRM-143": {
+      "report_id": "4326989",
+      "filed_at": "2026-12-18T23:19:04.608Z",
+      "speed": 1,
+      "lag": 3,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2026-12-18T23:19:04.608Z"
     }
   },
   "log": [
@@ -5818,9 +5831,43 @@
       "id": "BRM-130",
       "action": "team state → triaged",
       "ok": true
+    },
+    {
+      "at": "2026-12-18T23:35:11.007Z",
+      "id": "BRM-143",
+      "action": "file",
+      "ok": true,
+      "detail": "#4326989 as quillfeather"
+    },
+    {
+      "at": "2026-12-18T23:35:11.007Z",
+      "id": "BRM-131",
+      "action": "team state → triaged",
+      "ok": false,
+      "detail": "POST /reports/4320542/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Data/attributes/state' is already in `triaged` state\",\"source\":{\"parameter\":\"Data/attributes/state\"}}]}"
+    },
+    {
+      "at": "2026-12-18T23:35:11.007Z",
+      "id": "BRM-130",
+      "action": "team severity → medium",
+      "ok": true
+    },
+    {
+      "at": "2026-12-18T23:35:11.007Z",
+      "id": "BRM-141",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47742638"
+    },
+    {
+      "at": "2026-12-18T23:35:11.007Z",
+      "id": "BRM-097",
+      "action": "team bounty $500",
+      "ok": true,
+      "detail": "skipped: bounties disabled in config/cadence.yml ($500)"
     }
   ],
-  "last_arrival_at": "2026-12-18T18:45:45.392Z",
+  "last_arrival_at": "2026-12-18T23:19:04.608Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
