@@ -1296,8 +1296,8 @@
       "speed": 1,
       "lag": 3,
       "as": "nightjar",
-      "next_step": 2,
-      "last_at": "2026-12-18T03:04:38.734Z",
+      "next_step": 3,
+      "last_at": "2026-12-18T04:04:38.734Z",
       "failures": 0
     },
     "BRM-136": {
@@ -5674,6 +5674,12 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 47706260"
+    },
+    {
+      "at": "2026-12-18T04:17:26.545Z",
+      "id": "BRM-135",
+      "action": "team state → triaged",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-18T02:38:30.485Z",
