@@ -1329,8 +1329,9 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-18T02:38:30.485Z"
+      "next_step": 1,
+      "last_at": "2026-12-18T08:38:30.485Z",
+      "failures": 0
     },
     "BRM-139": {
       "report_id": "4324109",
@@ -5733,6 +5734,13 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 47711499"
+    },
+    {
+      "at": "2026-12-18T08:49:29.893Z",
+      "id": "BRM-138",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47713467"
     }
   ],
   "last_arrival_at": "2026-12-18T04:59:02.734Z",
