@@ -744,9 +744,10 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 4,
-      "last_at": "2026-12-17T14:49:52.942Z",
-      "failures": 0
+      "next_step": 5,
+      "last_at": "2026-12-18T14:49:52.942Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-084": {
       "report_id": "4287561",
@@ -5781,6 +5782,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4325381 as slopstorm"
+    },
+    {
+      "at": "2026-12-18T15:01:56.917Z",
+      "id": "BRM-083",
+      "action": "team bounty $1500",
+      "ok": true,
+      "detail": "skipped: bounties disabled in config/cadence.yml ($1500)"
     }
   ],
   "last_arrival_at": "2026-12-18T14:11:18.674Z",
