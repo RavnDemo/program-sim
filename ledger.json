@@ -1296,8 +1296,8 @@
       "speed": 1,
       "lag": 3,
       "as": "nightjar",
-      "next_step": 1,
-      "last_at": "2026-12-18T01:34:38.734Z",
+      "next_step": 2,
+      "last_at": "2026-12-18T03:04:38.734Z",
       "failures": 0
     },
     "BRM-136": {
@@ -5659,6 +5659,13 @@
       "id": "BRM-110",
       "action": "team state → resolved",
       "ok": true
+    },
+    {
+      "at": "2026-12-18T03:17:02.454Z",
+      "id": "BRM-135",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47705206"
     }
   ],
   "last_arrival_at": "2026-12-18T02:38:30.485Z",
@@ -17849,6 +17856,44 @@
             "value": "claude-opus-5-5"
           },
           "version": "bramble-agent/1"
+        }
+      }
+    },
+    "64c369ca-6f1c-4508-b830-5237acba398c": {
+      "stage": "assess",
+      "stageRunId": "64c369ca-6f1c-4508-b830-5237acba398c",
+      "attempt": 1,
+      "reportId": "0798b142-486d-4564-ad9b-32557b376741",
+      "externalRef": "4323751",
+      "at": "2026-12-18T03:17:05.789Z",
+      "code": "accepted",
+      "route": {
+        "value": {
+          "track": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "action": "auto-close",
+          "reasons": {
+            "value": [
+              "slop"
+            ]
+          }
+        }
+      },
+      "out": {
+        "proposed": {
+          "value": "reject"
+        },
+        "severity": {
+          "value": "none"
+        },
+        "ranBy": {
+          "tool": "bramble-agent",
+          "version": "1"
+        },
+        "card": {
+          "value": "https://hackerone.com/reports/4323751"
         }
       }
     }
