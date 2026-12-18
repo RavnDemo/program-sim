@@ -1289,8 +1289,10 @@
       "speed": 1,
       "lag": 3,
       "as": "slopstorm",
-      "next_step": 0,
-      "last_at": "2026-12-17T17:09:36.478Z"
+      "next_step": 1,
+      "last_at": "2026-12-18T05:09:36.478Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-135": {
       "report_id": "4322472",
@@ -5718,6 +5720,12 @@
       "action": "file",
       "ok": true,
       "detail": "#4324109 as quillfeather (dup-filer)"
+    },
+    {
+      "at": "2026-12-18T05:18:00.634Z",
+      "id": "BRM-134",
+      "action": "team state → informative",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-18T04:59:02.734Z",
@@ -17946,6 +17954,61 @@
         },
         "card": {
           "value": "https://hackerone.com/reports/4323751"
+        }
+      }
+    },
+    "b1930013-8963-492f-ad2a-e8015bd7c582": {
+      "stage": "classify",
+      "stageRunId": "b1930013-8963-492f-ad2a-e8015bd7c582",
+      "attempt": 1,
+      "reportId": "ab93d0f6-9991-4a0a-b92b-cc08b737a02f",
+      "externalRef": "4324109",
+      "at": "2026-12-18T05:18:05.165Z",
+      "code": "accepted",
+      "out": {
+        "verdict": {
+          "isSecurityRelevant": {
+            "value": true
+          },
+          "severity": {
+            "value": "medium"
+          },
+          "category": {
+            "value": "auth-bypass"
+          },
+          "isLikelyAiSlop": {
+            "value": false
+          },
+          "hasPoc": {
+            "value": true
+          },
+          "confidence": {
+            "value": 0.8
+          },
+          "weaknesses": {
+            "value": [
+              {
+                "cwe": "CWE-176"
+              }
+            ]
+          },
+          "products": {
+            "value": null,
+            "reason": "not-declared"
+          },
+          "duplicateOf": {
+            "value": "4320007"
+          }
+        },
+        "answers": {
+          "value": null,
+          "reason": "not-declared"
+        },
+        "ranBy": {
+          "model": {
+            "value": "claude-opus-5-5"
+          },
+          "version": "bramble-agent/1"
         }
       }
     }
