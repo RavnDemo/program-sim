@@ -1265,9 +1265,9 @@
       "as": "nightjar",
       "next_step": 2,
       "last_at": "2026-12-18T18:52:14.708Z",
-      "failures": 5,
+      "failures": 6,
       "last_error": "POST /reports/4320542/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Data/attributes/state' is already in `triaged` state\",\"source\":{\"parameter\":\"Data/attributes/state\"}}]}",
-      "retry_after": "2026-12-19T07:20:51.875Z"
+      "retry_after": "2026-12-19T13:21:57.068Z"
     },
     "BRM-132": {
       "report_id": "4321057",
@@ -5915,6 +5915,13 @@
       "id": "BRM-114",
       "action": "team state → resolved",
       "ok": true
+    },
+    {
+      "at": "2026-12-19T07:21:57.068Z",
+      "id": "BRM-131",
+      "action": "team state → triaged",
+      "ok": false,
+      "detail": "POST /reports/4320542/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Data/attributes/state' is already in `triaged` state\",\"source\":{\"parameter\":\"Data/attributes/state\"}}]}"
     }
   ],
   "last_arrival_at": "2026-12-19T03:51:16.322Z",
