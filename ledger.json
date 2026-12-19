@@ -873,8 +873,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 3,
-      "last_at": "2026-12-12T15:30:41.639Z",
+      "next_step": 4,
+      "last_at": "2026-12-19T15:30:41.639Z",
       "failures": 0
     },
     "BRM-096": {
@@ -1166,9 +1166,9 @@
       "as": "slopstorm",
       "next_step": 1,
       "last_at": "2026-12-16T15:13:09.788Z",
-      "failures": 1,
+      "failures": 2,
       "last_error": "POST /reports/4311588/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Base' Cannot transition from spam to not-applicable.\",\"source\":{\"parameter\":\"Base\"}}]}",
-      "retry_after": "2026-12-19T15:38:29.077Z"
+      "retry_after": "2026-12-19T16:08:34.863Z"
     },
     "BRM-148": {
       "report_id": "4311709",
@@ -5994,6 +5994,19 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 47760498"
+    },
+    {
+      "at": "2026-12-19T15:38:34.863Z",
+      "id": "BRM-123",
+      "action": "team state → not-applicable",
+      "ok": false,
+      "detail": "POST /reports/4311588/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Base' Cannot transition from spam to not-applicable.\",\"source\":{\"parameter\":\"Base\"}}]}"
+    },
+    {
+      "at": "2026-12-19T15:38:34.863Z",
+      "id": "BRM-095",
+      "action": "team state → resolved",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-19T12:52:17.246Z",
