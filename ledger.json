@@ -1383,6 +1383,15 @@
       "as": "quillfeather",
       "next_step": 0,
       "last_at": "2026-12-18T23:19:04.608Z"
+    },
+    "BRM-144": {
+      "report_id": "4327503",
+      "filed_at": "2026-12-19T03:51:16.322Z",
+      "speed": 1,
+      "lag": 3,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2026-12-19T03:51:16.322Z"
     }
   },
   "log": [
@@ -5893,9 +5902,16 @@
       "action": "team state → triaged",
       "ok": false,
       "detail": "POST /reports/4320542/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Data/attributes/state' is already in `triaged` state\",\"source\":{\"parameter\":\"Data/attributes/state\"}}]}"
+    },
+    {
+      "at": "2026-12-19T04:05:57.398Z",
+      "id": "BRM-144",
+      "action": "file",
+      "ok": true,
+      "detail": "#4327503 as quillfeather (dup-filer)"
     }
   ],
-  "last_arrival_at": "2026-12-18T23:19:04.608Z",
+  "last_arrival_at": "2026-12-19T03:51:16.322Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
