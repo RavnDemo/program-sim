@@ -1079,8 +1079,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 3,
-      "last_at": "2026-12-15T06:48:40.694Z",
+      "next_step": 4,
+      "last_at": "2026-12-19T04:24:40.694Z",
       "failures": 0
     },
     "BRM-115": {
@@ -5909,6 +5909,12 @@
       "action": "file",
       "ok": true,
       "detail": "#4327503 as quillfeather (dup-filer)"
+    },
+    {
+      "at": "2026-12-19T04:36:11.430Z",
+      "id": "BRM-114",
+      "action": "team state → resolved",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-19T03:51:16.322Z",
