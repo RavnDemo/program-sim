@@ -1265,9 +1265,9 @@
       "as": "nightjar",
       "next_step": 2,
       "last_at": "2026-12-18T18:52:14.708Z",
-      "failures": 6,
+      "failures": 7,
       "last_error": "POST /reports/4320542/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Data/attributes/state' is already in `triaged` state\",\"source\":{\"parameter\":\"Data/attributes/state\"}}]}",
-      "retry_after": "2026-12-19T13:21:57.068Z"
+      "retry_after": "2026-12-19T19:23:13.308Z"
     },
     "BRM-132": {
       "report_id": "4321057",
@@ -5962,6 +5962,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4328661 as quillfeather (dup-filer)"
+    },
+    {
+      "at": "2026-12-19T13:23:13.308Z",
+      "id": "BRM-131",
+      "action": "team state → triaged",
+      "ok": false,
+      "detail": "POST /reports/4320542/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Data/attributes/state' is already in `triaged` state\",\"source\":{\"parameter\":\"Data/attributes/state\"}}]}"
     }
   ],
   "last_arrival_at": "2026-12-19T12:52:17.246Z",
