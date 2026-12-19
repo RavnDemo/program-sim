@@ -1415,6 +1415,15 @@
       "as": "quillfeather",
       "next_step": 0,
       "last_at": "2026-12-19T12:52:17.246Z"
+    },
+    "BRM-147": {
+      "report_id": "4329495",
+      "filed_at": "2026-12-19T17:21:06.455Z",
+      "speed": 1,
+      "lag": 3,
+      "as": "slopstorm",
+      "next_step": 0,
+      "last_at": "2026-12-19T17:21:06.455Z"
     }
   },
   "log": [
@@ -6021,9 +6030,16 @@
       "action": "team state → not-applicable",
       "ok": false,
       "detail": "POST /reports/4311588/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Base' Cannot transition from spam to not-applicable.\",\"source\":{\"parameter\":\"Base\"}}]}"
+    },
+    {
+      "at": "2026-12-19T17:23:51.451Z",
+      "id": "BRM-147",
+      "action": "file",
+      "ok": true,
+      "detail": "#4329495 as slopstorm (slop2)"
     }
   ],
-  "last_arrival_at": "2026-12-19T12:52:17.246Z",
+  "last_arrival_at": "2026-12-19T17:21:06.455Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
