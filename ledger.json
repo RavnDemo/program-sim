@@ -1392,6 +1392,15 @@
       "as": "quillfeather",
       "next_step": 0,
       "last_at": "2026-12-19T03:51:16.322Z"
+    },
+    "BRM-145": {
+      "report_id": "4328024",
+      "filed_at": "2026-12-19T08:22:20.535Z",
+      "speed": 1,
+      "lag": 3,
+      "as": "nightjar",
+      "next_step": 0,
+      "last_at": "2026-12-19T08:22:20.535Z"
     }
   },
   "log": [
@@ -5922,9 +5931,16 @@
       "action": "team state → triaged",
       "ok": false,
       "detail": "POST /reports/4320542/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Data/attributes/state' is already in `triaged` state\",\"source\":{\"parameter\":\"Data/attributes/state\"}}]}"
+    },
+    {
+      "at": "2026-12-19T08:37:07.669Z",
+      "id": "BRM-145",
+      "action": "file",
+      "ok": true,
+      "detail": "#4328024 as nightjar (pro)"
     }
   ],
-  "last_arrival_at": "2026-12-19T03:51:16.322Z",
+  "last_arrival_at": "2026-12-19T08:22:20.535Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
