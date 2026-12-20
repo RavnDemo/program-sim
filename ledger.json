@@ -1387,8 +1387,8 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 3,
-      "last_at": "2026-12-20T11:19:04.608Z",
+      "next_step": 4,
+      "last_at": "2026-12-20T11:49:04.608Z",
       "failures": 0
     },
     "BRM-144": {
@@ -6266,6 +6266,12 @@
       "action": "file",
       "ok": true,
       "detail": "#4332058 as nightjar (pro)"
+    },
+    {
+      "at": "2026-12-20T11:58:46.623Z",
+      "id": "BRM-143",
+      "action": "team severity → high",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-20T11:38:51.550Z",
