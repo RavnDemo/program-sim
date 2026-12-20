@@ -1434,8 +1434,8 @@
       "speed": 1,
       "lag": 3,
       "as": "nightjar",
-      "next_step": 1,
-      "last_at": "2026-12-20T00:20:40.687Z",
+      "next_step": 2,
+      "last_at": "2026-12-20T01:50:40.687Z",
       "failures": 0
     }
   },
@@ -6113,6 +6113,13 @@
       "action": "team state → triaged",
       "ok": false,
       "detail": "POST /reports/4320542/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Data/attributes/state' is already in `triaged` state\",\"source\":{\"parameter\":\"Data/attributes/state\"}}]}"
+    },
+    {
+      "at": "2026-12-20T01:56:02.213Z",
+      "id": "BRM-149",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47773290"
     }
   ],
   "last_arrival_at": "2026-12-19T22:05:40.687Z",
