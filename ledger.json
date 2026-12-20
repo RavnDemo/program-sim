@@ -1429,8 +1429,10 @@
       "speed": 1,
       "lag": 3,
       "as": "slopstorm",
-      "next_step": 0,
-      "last_at": "2026-12-19T17:21:06.455Z"
+      "next_step": 1,
+      "last_at": "2026-12-20T17:21:06.455Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-149": {
       "report_id": "4330305",
@@ -6357,6 +6359,12 @@
       "at": "2026-12-20T17:15:30.593Z",
       "id": "BRM-145",
       "action": "team severity → high",
+      "ok": true
+    },
+    {
+      "at": "2026-12-20T17:30:38.346Z",
+      "id": "BRM-147",
+      "action": "team state → spam",
       "ok": true
     }
   ],
