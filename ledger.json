@@ -1169,9 +1169,9 @@
       "as": "slopstorm",
       "next_step": 1,
       "last_at": "2026-12-16T15:13:09.788Z",
-      "failures": 9,
+      "failures": 10,
       "last_error": "POST /reports/4311588/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Base' Cannot transition from spam to not-applicable.\",\"source\":{\"parameter\":\"Base\"}}]}",
-      "retry_after": "2026-12-20T23:15:30.593Z"
+      "retry_after": "2026-12-21T05:16:44.195Z"
     },
     "BRM-148": {
       "report_id": "4311709",
@@ -6382,6 +6382,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4334210 as quillfeather"
+    },
+    {
+      "at": "2026-12-20T23:16:44.195Z",
+      "id": "BRM-123",
+      "action": "team state → not-applicable",
+      "ok": false,
+      "detail": "POST /reports/4311588/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Base' Cannot transition from spam to not-applicable.\",\"source\":{\"parameter\":\"Base\"}}]}"
     }
   ],
   "last_arrival_at": "2026-12-20T20:37:36.287Z",
