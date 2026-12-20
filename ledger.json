@@ -1240,8 +1240,9 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-17T00:23:14.656Z"
+      "next_step": 1,
+      "last_at": "2026-12-20T00:23:14.656Z",
+      "failures": 0
     },
     "BRM-129": {
       "report_id": "4319605",
@@ -1433,8 +1434,9 @@
       "speed": 1,
       "lag": 3,
       "as": "nightjar",
-      "next_step": 0,
-      "last_at": "2026-12-19T22:05:40.687Z"
+      "next_step": 1,
+      "last_at": "2026-12-20T00:20:40.687Z",
+      "failures": 0
     }
   },
   "log": [
@@ -6090,6 +6092,20 @@
       "action": "team state → not-applicable",
       "ok": false,
       "detail": "POST /reports/4311588/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Base' Cannot transition from spam to not-applicable.\",\"source\":{\"parameter\":\"Base\"}}]}"
+    },
+    {
+      "at": "2026-12-20T00:25:46.886Z",
+      "id": "BRM-149",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47771963"
+    },
+    {
+      "at": "2026-12-20T00:25:46.886Z",
+      "id": "BRM-128",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47771964"
     }
   ],
   "last_arrival_at": "2026-12-19T22:05:40.687Z",
