@@ -1387,8 +1387,8 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 2,
-      "last_at": "2026-12-20T08:19:04.608Z",
+      "next_step": 3,
+      "last_at": "2026-12-20T11:19:04.608Z",
       "failures": 0
     },
     "BRM-144": {
@@ -1416,8 +1416,8 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 3,
-      "last_at": "2026-12-20T10:52:17.246Z",
+      "next_step": 4,
+      "last_at": "2026-12-20T11:22:17.246Z",
       "failures": 0
     },
     "BRM-147": {
@@ -6238,6 +6238,18 @@
       "action": "team state → not-applicable",
       "ok": false,
       "detail": "POST /reports/4311588/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Base' Cannot transition from spam to not-applicable.\",\"source\":{\"parameter\":\"Base\"}}]}"
+    },
+    {
+      "at": "2026-12-20T11:28:30.928Z",
+      "id": "BRM-143",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-20T11:28:30.928Z",
+      "id": "BRM-146",
+      "action": "team severity → high",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-20T07:06:40.427Z",
