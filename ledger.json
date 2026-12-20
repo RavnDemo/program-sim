@@ -1434,8 +1434,8 @@
       "speed": 1,
       "lag": 3,
       "as": "nightjar",
-      "next_step": 2,
-      "last_at": "2026-12-20T01:50:40.687Z",
+      "next_step": 3,
+      "last_at": "2026-12-20T02:50:40.687Z",
       "failures": 0
     },
     "BRM-150": {
@@ -6136,6 +6136,12 @@
       "action": "file",
       "ok": true,
       "detail": "#4330868 as nightjar"
+    },
+    {
+      "at": "2026-12-20T02:56:17.334Z",
+      "id": "BRM-149",
+      "action": "team state → triaged",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-20T02:35:36.806Z",
