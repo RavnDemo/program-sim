@@ -1271,9 +1271,9 @@
       "as": "nightjar",
       "next_step": 2,
       "last_at": "2026-12-18T18:52:14.708Z",
-      "failures": 9,
+      "failures": 10,
       "last_error": "POST /reports/4320542/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Data/attributes/state' is already in `triaged` state\",\"source\":{\"parameter\":\"Data/attributes/state\"}}]}",
-      "retry_after": "2026-12-20T07:25:58.108Z"
+      "retry_after": "2026-12-20T13:27:30.878Z"
     },
     "BRM-132": {
       "report_id": "4321057",
@@ -6198,6 +6198,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4331345 as slopstorm (slop2)"
+    },
+    {
+      "at": "2026-12-20T07:27:30.878Z",
+      "id": "BRM-131",
+      "action": "team state → triaged",
+      "ok": false,
+      "detail": "POST /reports/4320542/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Data/attributes/state' is already in `triaged` state\",\"source\":{\"parameter\":\"Data/attributes/state\"}}]}"
     }
   ],
   "last_arrival_at": "2026-12-20T07:06:40.427Z",
