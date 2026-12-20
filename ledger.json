@@ -1387,8 +1387,8 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-19T14:19:04.608Z",
+      "next_step": 2,
+      "last_at": "2026-12-20T08:19:04.608Z",
       "failures": 0
     },
     "BRM-144": {
@@ -6205,6 +6205,13 @@
       "action": "team state → triaged",
       "ok": false,
       "detail": "POST /reports/4320542/state_changes → 400 {\"errors\":[{\"status\":400,\"title\":\"Invalid Parameter\",\"detail\":\"The parameter 'Data/attributes/state' is already in `triaged` state\",\"source\":{\"parameter\":\"Data/attributes/state\"}}]}"
+    },
+    {
+      "at": "2026-12-20T08:27:37.162Z",
+      "id": "BRM-143",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47778459"
     }
   ],
   "last_arrival_at": "2026-12-20T07:06:40.427Z",
