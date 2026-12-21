@@ -1353,9 +1353,10 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-21T04:59:02.734Z",
-      "failures": 0
+      "next_step": 2,
+      "last_at": "2026-12-21T05:44:02.734Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-140": {
       "report_id": "4324739",
@@ -6435,6 +6436,12 @@
       "action": "file",
       "ok": true,
       "detail": "#4335432 as quillfeather (dup-filer)"
+    },
+    {
+      "at": "2026-12-21T05:48:11.143Z",
+      "id": "BRM-139",
+      "action": "team state → duplicate",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-21T05:31:51.017Z",
