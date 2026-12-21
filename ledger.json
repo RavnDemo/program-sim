@@ -1510,8 +1510,8 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-21T07:46:51.017Z",
+      "next_step": 2,
+      "last_at": "2026-12-21T09:16:51.017Z",
       "failures": 0
     }
   },
@@ -6466,6 +6466,13 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 47810349"
+    },
+    {
+      "at": "2026-12-21T09:19:01.983Z",
+      "id": "BRM-156",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47812874"
     }
   ],
   "last_arrival_at": "2026-12-21T05:31:51.017Z",
