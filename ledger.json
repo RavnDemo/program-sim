@@ -1376,9 +1376,10 @@
       "speed": 1,
       "lag": 3,
       "as": "slopstorm",
-      "next_step": 1,
-      "last_at": "2026-12-18T20:11:18.674Z",
-      "failures": 0
+      "next_step": 2,
+      "last_at": "2026-12-21T20:11:18.674Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-142": {
       "report_id": "4326250",
@@ -6578,6 +6579,12 @@
       "at": "2026-12-21T19:41:58.500Z",
       "id": "BRM-142",
       "action": "team state → duplicate",
+      "ok": true
+    },
+    {
+      "at": "2026-12-21T20:12:06.960Z",
+      "id": "BRM-141",
+      "action": "team state → informative",
       "ok": true
     }
   ],
