@@ -843,8 +843,8 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 3,
-      "last_at": "2026-12-11T20:48:26.603Z",
+      "next_step": 4,
+      "last_at": "2026-12-22T20:48:26.603Z",
       "failures": 0
     },
     "BRM-093": {
@@ -1636,8 +1636,8 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-22T19:08:07.551Z",
+      "next_step": 2,
+      "last_at": "2026-12-22T20:38:07.551Z",
       "failures": 0
     },
     "BRM-169": {
@@ -6893,6 +6893,19 @@
       "at": "2026-12-22T20:03:28.576Z",
       "id": "BRM-127",
       "action": "team state → informative",
+      "ok": true
+    },
+    {
+      "at": "2026-12-22T20:48:36.511Z",
+      "id": "BRM-168",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47901546"
+    },
+    {
+      "at": "2026-12-22T20:48:36.511Z",
+      "id": "BRM-092",
+      "action": "team state → resolved",
       "ok": true
     }
   ],
