@@ -1225,9 +1225,10 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-19T15:22:16.099Z",
-      "failures": 0
+      "next_step": 2,
+      "last_at": "2026-12-22T15:22:16.099Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-127": {
       "report_id": "4316768",
@@ -1537,8 +1538,8 @@
       "speed": 1,
       "lag": 3,
       "as": "nightjar",
-      "next_step": 2,
-      "last_at": "2026-12-22T10:54:35.767Z",
+      "next_step": 4,
+      "last_at": "2026-12-22T14:24:35.767Z",
       "failures": 0
     },
     "BRM-159": {
@@ -1583,8 +1584,8 @@
       "speed": 1,
       "lag": 3,
       "as": "nightjar",
-      "next_step": 3,
-      "last_at": "2026-12-22T11:51:46.930Z",
+      "next_step": 4,
+      "last_at": "2026-12-22T12:21:46.930Z",
       "failures": 0
     },
     "BRM-164": {
@@ -1593,8 +1594,10 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-22T07:28:30.055Z"
+      "next_step": 2,
+      "last_at": "2026-12-22T14:13:30.055Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-165": {
       "report_id": "4340618",
@@ -1605,6 +1608,24 @@
       "next_step": 1,
       "last_at": "2026-12-22T12:04:05.678Z",
       "failures": 0
+    },
+    "BRM-166": {
+      "report_id": "4342885",
+      "filed_at": "2026-12-22T12:13:03.806Z",
+      "speed": 1,
+      "lag": 3,
+      "as": "slopstorm",
+      "next_step": 0,
+      "last_at": "2026-12-22T12:13:03.806Z"
+    },
+    "BRM-167": {
+      "report_id": "4342886",
+      "filed_at": "2026-12-22T14:35:54.433Z",
+      "speed": 1,
+      "lag": 3,
+      "as": "slopstorm",
+      "next_step": 0,
+      "last_at": "2026-12-22T14:35:54.433Z"
     }
   },
   "log": [
@@ -6767,9 +6788,60 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 47872704"
+    },
+    {
+      "at": "2026-12-22T15:47:03.372Z",
+      "id": "BRM-166",
+      "action": "file",
+      "ok": true,
+      "detail": "#4342885 as slopstorm (slop2)"
+    },
+    {
+      "at": "2026-12-22T15:47:03.372Z",
+      "id": "BRM-167",
+      "action": "file",
+      "ok": true,
+      "detail": "#4342886 as slopstorm"
+    },
+    {
+      "at": "2026-12-22T15:47:03.372Z",
+      "id": "BRM-163",
+      "action": "team severity → critical",
+      "ok": true
+    },
+    {
+      "at": "2026-12-22T15:47:03.372Z",
+      "id": "BRM-164",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47886144"
+    },
+    {
+      "at": "2026-12-22T15:47:03.372Z",
+      "id": "BRM-158",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-22T15:47:03.372Z",
+      "id": "BRM-164",
+      "action": "team state → duplicate",
+      "ok": true
+    },
+    {
+      "at": "2026-12-22T15:47:03.372Z",
+      "id": "BRM-158",
+      "action": "team severity → high",
+      "ok": true
+    },
+    {
+      "at": "2026-12-22T15:47:03.372Z",
+      "id": "BRM-126",
+      "action": "team state → informative",
+      "ok": true
     }
   ],
-  "last_arrival_at": "2026-12-22T09:49:05.678Z",
+  "last_arrival_at": "2026-12-22T14:35:54.433Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
