@@ -1608,8 +1608,8 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-22T12:04:05.678Z",
+      "next_step": 2,
+      "last_at": "2026-12-23T06:04:05.678Z",
       "failures": 0
     },
     "BRM-166": {
@@ -6965,6 +6965,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4346506 as slopstorm (slop2)"
+    },
+    {
+      "at": "2026-12-23T06:10:34.300Z",
+      "id": "BRM-165",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47920353"
     }
   ],
   "last_arrival_at": "2026-12-23T04:37:15.314Z",
