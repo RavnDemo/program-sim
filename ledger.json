@@ -1668,6 +1668,16 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2026-12-23T04:37:15.314Z"
+    },
+    "BRM-172": {
+      "report_id": "4348143",
+      "filed_at": "2026-12-23T09:18:27.633Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "slopstorm",
+      "next_step": 1,
+      "last_at": "2026-12-23T11:06:27.633Z",
+      "failures": 0
     }
   },
   "log": [
@@ -6984,9 +6994,22 @@
       "id": "BRM-165",
       "action": "team severity → high",
       "ok": true
+    },
+    {
+      "at": "2026-12-23T11:22:09.617Z",
+      "id": "BRM-172",
+      "action": "file",
+      "ok": true,
+      "detail": "#4348143 as slopstorm (slop2)"
+    },
+    {
+      "at": "2026-12-23T11:22:09.617Z",
+      "id": "BRM-172",
+      "action": "team state → needs-more-info",
+      "ok": true
     }
   ],
-  "last_arrival_at": "2026-12-23T04:37:15.314Z",
+  "last_arrival_at": "2026-12-23T09:18:27.633Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
