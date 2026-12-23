@@ -1679,6 +1679,15 @@
       "next_step": 1,
       "last_at": "2026-12-23T11:06:27.633Z",
       "failures": 0
+    },
+    "BRM-173": {
+      "report_id": "4348899",
+      "filed_at": "2026-12-23T14:00:47.454Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "slopstorm",
+      "next_step": 0,
+      "last_at": "2026-12-23T14:00:47.454Z"
     }
   },
   "log": [
@@ -7014,9 +7023,16 @@
       "id": "BRM-169",
       "action": "team state → needs-more-info",
       "ok": true
+    },
+    {
+      "at": "2026-12-23T14:07:43.757Z",
+      "id": "BRM-173",
+      "action": "file",
+      "ok": true,
+      "detail": "#4348899 as slopstorm"
     }
   ],
-  "last_arrival_at": "2026-12-23T09:18:27.633Z",
+  "last_arrival_at": "2026-12-23T14:00:47.454Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
