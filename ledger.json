@@ -1659,6 +1659,15 @@
       "as": "quillfeather",
       "next_step": 0,
       "last_at": "2026-12-22T23:52:40.490Z"
+    },
+    "BRM-171": {
+      "report_id": "4346506",
+      "filed_at": "2026-12-23T04:37:15.314Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "slopstorm",
+      "next_step": 0,
+      "last_at": "2026-12-23T04:37:15.314Z"
     }
   },
   "log": [
@@ -6949,9 +6958,16 @@
       "id": "BRM-150",
       "action": "team state → needs-more-info",
       "ok": true
+    },
+    {
+      "at": "2026-12-23T04:40:12.196Z",
+      "id": "BRM-171",
+      "action": "file",
+      "ok": true,
+      "detail": "#4346506 as slopstorm (slop2)"
     }
   ],
-  "last_arrival_at": "2026-12-22T23:52:40.490Z",
+  "last_arrival_at": "2026-12-23T04:37:15.314Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
