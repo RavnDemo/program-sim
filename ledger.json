@@ -1464,8 +1464,9 @@
       "speed": 1,
       "lag": 3,
       "as": "nightjar",
-      "next_step": 0,
-      "last_at": "2026-12-20T02:35:36.806Z"
+      "next_step": 1,
+      "last_at": "2026-12-23T02:35:36.806Z",
+      "failures": 0
     },
     "BRM-151": {
       "report_id": "4331345",
@@ -6941,6 +6942,12 @@
       "at": "2026-12-23T00:24:21.204Z",
       "id": "BRM-128",
       "action": "team state → informative",
+      "ok": true
+    },
+    {
+      "at": "2026-12-23T02:39:36.651Z",
+      "id": "BRM-150",
+      "action": "team state → needs-more-info",
       "ok": true
     }
   ],
