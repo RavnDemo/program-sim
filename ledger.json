@@ -1247,9 +1247,10 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-20T00:23:14.656Z",
-      "failures": 0
+      "next_step": 2,
+      "last_at": "2026-12-23T00:23:14.656Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-129": {
       "report_id": "4319605",
@@ -6934,6 +6935,12 @@
       "at": "2026-12-23T00:09:15.935Z",
       "id": "BRM-168",
       "action": "team severity → high",
+      "ok": true
+    },
+    {
+      "at": "2026-12-23T00:24:21.204Z",
+      "id": "BRM-128",
+      "action": "team state → informative",
       "ok": true
     }
   ],
