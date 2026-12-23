@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "program": "RavnDemo/bramble-sdk",
+  "scenarios": {
+    "SDK-001": {
+      "report_id": "9000001",
+      "filed_at": "2026-12-23T13:26:51.835Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "demo",
+      "next_step": 0,
+      "last_at": "2026-12-23T13:26:51.835Z"
+    }
+  },
+  "log": [
+    {
+      "at": "2026-12-23T13:26:51.835Z",
+      "id": "SDK-001",
+      "action": "file",
+      "ok": true,
+      "detail": "#9000001 as demo (pro)",
+      "dry_run": true
+    }
+  ],
+  "last_arrival_at": "2026-12-23T13:26:51.835Z"
+}
