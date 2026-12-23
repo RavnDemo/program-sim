@@ -1,0 +1,28 @@
+id: SDK-003
+title: Prototype pollution in mergeCart through a saved cart
+vulnerability_information: |
+  `mergeCart` in `src/cart.js` recurses into every own key of the source, including `__proto__`, which `JSON.parse` creates as an own key.
+
+  ```js
+  mergeCart({}, JSON.parse('{"__proto__":{"polluted":1}}'))
+  ;({}).polluted // → 1
+  ```
+
+  Skip `__proto__`, `constructor` and `prototype`.
+impact: |
+  A saved cart is customer input. One request changes `Object.prototype` for the whole process, for every customer.
+timeline:
+  - after: 8h
+    by: team
+    do: state
+    state: triaged
+    message: Reproduced with your snippet. Accepting.
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 3d
+    by: team
+    do: state
+    state: resolved
+    message: "`mergeCart` now skips `__proto__`, `constructor` and `prototype`."

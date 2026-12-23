@@ -3,11 +3,13 @@ import { join } from 'node:path'
 import { parse } from 'yaml'
 
 export interface ProgramConfig {
+  /** Where reports are filed. Absent = hackerone. */
+  provider?: 'hackerone' | 'github'
   program: { handle: string; name: string; base_url: string; source_url: string }
   assets: Record<string, string>
   team: { api_identifier: string }
 }
-export interface Persona { h1_username: string; email: string; /** false = the account exists but can't file yet (no program seat); roles fall back. */ active?: boolean }
+export interface Persona { h1_username?: string; github_login?: string; email?: string; /** false = the account exists but can't file yet (no program seat); roles fall back. */ active?: boolean }
 /** A reporter role the corpus names instead of an account: who files it, and who stands in until that account can. */
 export interface Role { account?: string | null; fallback: string }
 export interface Personas { hackers: Record<string, Persona>; team: Record<string, Persona>; roles?: Record<string, Role> }

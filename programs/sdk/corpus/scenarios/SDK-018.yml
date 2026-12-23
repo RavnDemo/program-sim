@@ -1,0 +1,12 @@
+id: SDK-018
+title: Error messages contain the full URL
+vulnerability_information: |
+  When a request fails the error says `GET https://bramble.example/api/products/x failed: 404`. Attackers could learn the API address from it.
+impact: |
+  Information disclosure.
+timeline:
+  - after: 8h
+    by: team
+    do: state
+    state: informative
+    message: The API address is public and it's in our README. The error goes to the developer calling the library, not to an attacker. Nothing to fix, but thanks for looking.

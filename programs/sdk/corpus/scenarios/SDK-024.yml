@@ -1,0 +1,21 @@
+id: SDK-024
+title: Expired sessions still work
+vulnerability_information: |
+  I made a token with `exp` set to last year and signed it with the right secret. `readSession` still returned the claims. I looked in `src/session.js` and `exp` isn't used anywhere.
+impact: |
+  Sessions never end, so a stolen token works forever.
+timeline:
+  - after: 8h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed, we never read `exp`. That means no session ever expires, so I am raising this to high.
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 2d
+    by: team
+    do: state
+    state: resolved
+    message: "`readSession` returns null once `exp` has passed."

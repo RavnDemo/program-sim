@@ -1,0 +1,12 @@
+# The GitHub private vulnerability reporting program. Separate from the HackerOne one: own corpus, cadence and ledger.
+provider: github
+program:
+  handle: RavnDemo/bramble-sdk     # the repository that takes the reports
+  name: Bramble SDK
+  base_url: https://bramble.example
+  source_url: https://github.com/RavnDemo/bramble-sdk
+assets:
+  source: https://github.com/RavnDemo/bramble-sdk
+team:
+  # The maintainer. Token: GH_TEAM_TOKEN (Repository security advisories: read and write on this repo).
+  api_identifier: dwelch2344

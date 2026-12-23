@@ -1,0 +1,73 @@
+name: sim-sdk
+# Works the GitHub private vulnerability reporting program (programs/sdk). Apart from `sim` on purpose: its own ledger
+# branch and concurrency group, so neither can hold up or break the other.
+# Scheduled runs do nothing until SIM_SDK_ENABLED is "true", and act on GitHub only when SIM_SDK_LIVE is "true".
+on:
+  schedule:
+    - cron: '37 */2 * * *'   # about one report a day, so one tick per run is enough; the engine catches up
+  workflow_dispatch:
+    inputs:
+      command:
+        description: What to run
+        type: choice
+        default: tick
+        options: [tick, status, check, finish, file, step, backfill, retry, validate]
+      arg:
+        description: Scenario id (file/step/retry) or count (backfill/finish)
+        type: string
+        required: false
+      live:
+        description: Act on GitHub (unchecked = dry run)
+        type: boolean
+        default: false
+
+concurrency:
+  group: sim-sdk
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    if: github.event_name == 'workflow_dispatch' || vars.SIM_SDK_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      LIVE: ${{ github.event_name == 'workflow_dispatch' && inputs.live || github.event_name == 'schedule' && vars.SIM_SDK_LIVE == 'true' }}
+      COMMAND: ${{ inputs.command || 'tick' }}
+      ARG: ${{ inputs.arg }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the ledger branch
+        run: |
+          if git fetch origin ledger-sdk:ledger-sdk 2>/dev/null; then
+            git worktree add .ledger ledger-sdk
+          else
+            git worktree add --detach .ledger
+            git -C .ledger switch --orphan ledger-sdk
+          fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Run
+        env:
+          GH_TEAM_TOKEN: ${{ secrets.GH_TEAM_TOKEN }}
+          GH_DEMO_TOKEN: ${{ secrets.GH_DEMO_TOKEN }}
+        run: |
+          set -o pipefail
+          flags=(--program sdk --ledger ".ledger/$([ "$LIVE" = true ] && echo ledger.json || echo dry-run.json)")
+          [ "$LIVE" = true ] && flags+=(--live)
+          node src/cli.ts "$COMMAND" ${ARG:+"$ARG"} "${flags[@]}" | tee run.log
+          { echo '```'; tail -n 200 run.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Save the ledger
+        if: always()
+        run: |
+          cd .ledger
+          git add -A
+          git diff --cached --quiet && exit 0
+          git -c user.name='program-sim[bot]' -c user.email='program-sim@users.noreply.github.com' \
+            commit -q -m "ledger: $COMMAND ${ARG} ($([ "$LIVE" = true ] && echo live || echo dry run))"
+          git push -q origin ledger-sdk

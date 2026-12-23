@@ -1,0 +1,27 @@
+id: SDK-010
+title: Stored XSS in receiptHtml through customer and product names
+vulnerability_information: |
+  `receiptHtml` in `src/receipt.js` puts `customerName` and `items[].name` into HTML without escaping.
+
+  ```js
+  receiptHtml({ id: 1, customerName: '<img src=x onerror=alert(1)>', items: [] })
+  ```
+
+  The markup comes back intact. Customers choose their own name.
+impact: |
+  Script runs for whoever opens the receipt, including shop staff.
+timeline:
+  - after: 8h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed. Accepting.
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 3d
+    by: team
+    do: state
+    state: resolved
+    message: Every value in the receipt is HTML-escaped.

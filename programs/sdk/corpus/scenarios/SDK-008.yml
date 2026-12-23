@@ -1,0 +1,26 @@
+id: SDK-008
+title: API key is sent to other hosts when the API redirects
+vulnerability_information: |
+  `request()` in `src/client.js` follows redirects by hand and sends the same headers to whatever host `Location` names.
+
+  1. The API answers `302` with `Location: https://evil.example/x`
+  2. The client requests `https://evil.example/x` with `Authorization: Bearer <apiKey>` and `x-customer-token`
+
+  `fetch` strips credentials across origins when it follows redirects itself. This loop doesn't.
+impact: |
+  Any open redirect on the API host becomes theft of the application's API key.
+timeline:
+  - after: 8h
+    by: team
+    do: state
+    state: triaged
+    message: Reproduced with a local redirect. Accepting.
+  - after: 10m
+    by: team
+    do: severity
+    rating: high
+  - after: 3d
+    by: team
+    do: state
+    state: resolved
+    message: Both credentials are dropped when a redirect leaves the original origin.

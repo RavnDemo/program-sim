@@ -1,0 +1,19 @@
+# An open-source library gets far fewer reports than the shop. Same meanings as config/cadence.yml.
+arrivals:
+  enabled: true
+  per_week: 7
+  jitter: 0.6
+  max_per_tick: 1
+  catch_up: 24h
+steps:
+  enabled: true
+  speed: 1.0
+  lag: true
+  max_per_tick: 8
+backfill:
+  count: 10
+  speed: 0.25
+  gap: 3h
+  max_per_tick: 2
+bounties:
+  enabled: false          # GitHub has none

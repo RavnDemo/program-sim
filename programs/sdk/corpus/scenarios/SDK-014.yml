@@ -1,0 +1,14 @@
+id: SDK-014
+title: Boost your repository security with our certified audit package
+vulnerability_information: |
+  Hello dear maintainer,
+
+  Our certified experts can secure your repository today! **50% discount** on a full audit this week only. We have helped over 1000 projects. Reply to receive our price list.
+impact: |
+  Your project is at risk without a professional audit.
+timeline:
+  - after: 2h
+    by: team
+    do: state
+    state: spam
+    message: This is an advertisement, not a report. Closing.

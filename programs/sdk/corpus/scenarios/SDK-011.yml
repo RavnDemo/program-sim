@@ -1,0 +1,27 @@
+id: SDK-011
+title: parseCoupon hangs on a long coupon code
+vulnerability_information: |
+  Hi, I was testing long coupon codes and the process froze.
+
+  ```js
+  parseCoupon('A'.repeat(28) + '!') // takes several seconds
+  ```
+
+  Adding a few more letters makes it much slower. I read about this and I think it's called ReDoS, from the `([A-Z0-9]+-?)+` part of the pattern in `src/coupon.js`.
+impact: |
+  One request can block the server for a long time.
+timeline:
+  - after: 8h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed, and you have the right part of the pattern. Accepting.
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 3d
+    by: team
+    do: state
+    state: resolved
+    message: The pattern no longer backtracks, and codes over 64 characters are refused.

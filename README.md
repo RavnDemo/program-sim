@@ -29,5 +29,11 @@ node src/cli.ts simulate 30d --backfill --verbose   # what the next month would 
 node src/cli.ts tick                   # one dry-run tick against .ledger/dry-run.json
 ```
 
+## The GitHub program
+
+`programs/sdk` is a second, separate program: private vulnerability reports on
+[RavnDemo/bramble-sdk](https://github.com/RavnDemo/bramble-sdk). Same engine, own corpus, cadence, workflow (`sim-sdk`)
+and ledger branch (`ledger-sdk`). Add `--program sdk` to any command. See [docs/github-pvr.md](docs/github-pvr.md).
+
 See [docs/corpus.md](docs/corpus.md) for the corpus format and [docs/operating.md](docs/operating.md) for setup,
 secrets and known limits.

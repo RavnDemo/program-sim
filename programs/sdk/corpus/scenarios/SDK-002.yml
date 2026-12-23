@@ -1,0 +1,21 @@
+id: SDK-002
+title: "CRITICAL: Remote Code Execution in bramble-sdk via eval()"
+vulnerability_information: |
+  Dear Security Team,
+
+  During my comprehensive security assessment I discovered a **critical Remote Code Execution** vulnerability. The SDK passes user input to the dangerous `eval()` function in `src/parser.js`.
+
+  **Steps to reproduce**
+  1. Install the SDK
+  2. Send a malicious payload to the parser
+  3. Observe code execution
+
+  **Remediation:** avoid eval(), sanitize all inputs, implement a WAF and follow OWASP best practices.
+impact: |
+  Complete compromise of confidentiality, integrity and availability.
+timeline:
+  - after: 5h
+    by: team
+    do: state
+    state: not-applicable
+    message: There's no `src/parser.js` in this repository, and nothing calls `eval`. Closing.

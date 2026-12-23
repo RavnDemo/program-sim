@@ -1,0 +1,16 @@
+id: SDK-009
+title: "High Severity: Missing Security Headers (CSP, HSTS, X-Frame-Options)"
+vulnerability_information: |
+  Hello Team,
+
+  I found that your SDK does not implement important security headers such as **Content-Security-Policy**, **Strict-Transport-Security** and **X-Frame-Options**.
+
+  Please fix as soon as possible and let me know about the reward.
+impact: |
+  Attackers may perform clickjacking and man-in-the-middle attacks.
+timeline:
+  - after: 4h
+    by: team
+    do: state
+    state: not-applicable
+    message: This is a client library. It doesn't serve pages, so it has no response headers to set. Closing.

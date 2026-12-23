@@ -1,0 +1,13 @@
+# Who files. Token env var: GH_<KEY>_TOKEN. GitHub refuses a private report from anyone who administers the repository,
+# so a reporter must NOT be an owner of RavnDemo.
+# GitHub allows one free account per person (plus one machine account), so reporters are real people's accounts. To add
+# one: add it here, add its token, and point a role's `account` at it. The corpus doesn't change.
+hackers:
+  demo:
+    github_login: dtw-ravn-demo
+roles:
+  pro:       { account: null, fallback: demo }
+  beginner:  { account: null, fallback: demo }
+  dup-filer: { account: null, fallback: demo }
+  slop:      { account: null, fallback: demo }
+team: {}

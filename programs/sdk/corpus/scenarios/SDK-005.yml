@@ -1,0 +1,28 @@
+id: SDK-005
+title: Response cache returns one customer's profile to another
+vulnerability_information: |
+  `BrambleClient` caches GET responses by path only (`src/client.js`). `profile()` always requests `/me`, so the customer token isn't part of the key.
+
+  ```js
+  await client.profile(aliceToken) // Alice
+  await client.profile(bobToken)   // Alice again, no request made
+  ```
+
+  Any server sharing one client between customers is affected, which is the documented usage.
+impact: |
+  Customers see each other's name, address and orders. No attacker is needed; ordinary traffic triggers it.
+timeline:
+  - after: 8h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed, and worse than you rated it, since normal use triggers it. Raising to critical.
+  - after: 10m
+    by: team
+    do: severity
+    rating: critical
+  - after: 1d
+    by: team
+    do: state
+    state: resolved
+    message: Requests with a customer token are no longer cached.

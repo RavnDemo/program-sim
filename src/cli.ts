@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /**
- * program-sim — works the Bramble Market HackerOne sandbox program, deterministically.
+ * program-sim — works the Bramble demo programs, deterministically: the HackerOne sandbox by default, or the one in
+ * programs/<name>/ with --program <name> (sdk = GitHub private vulnerability reporting).
  *
  *   node src/cli.ts validate                    check the corpus against docs/corpus.md
  *   node src/cli.ts status                      where the program stands
@@ -21,6 +22,7 @@ import { loadCorpus, validate } from './corpus.ts'
 import { readLedger, writeLedger, emptyLedger } from './ledger.ts'
 import { tick, status, fileNow, stepNow, finishNow } from './engine.ts'
 import { DryRunH1, LiveH1, type H1 } from './h1.ts'
+import { LiveGithub } from './github.ts'
 import { iso, parseDuration } from './util.ts'
 import { RavnIsa } from './ravn.ts'
 import { runAgent } from './agent.ts'
@@ -31,23 +33,29 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const argv = process.argv.slice(2)
 const flag = (n: string) => argv.includes(`--${n}`)
 const opt = (n: string) => { const i = argv.indexOf(`--${n}`); return i >= 0 ? argv[i + 1] : undefined }
-const positional = argv.filter((a, i) => !a.startsWith('--') && !(i > 0 && ['--ledger', '--now'].includes(argv[i - 1])))
+const positional = argv.filter((a, i) => !a.startsWith('--') && !(i > 0 && ['--ledger', '--now', '--program'].includes(argv[i - 1])))
 const [cmd, arg] = positional
 
 const live = flag('live') || process.env.SIM_LIVE === '1'
-const cfg = loadConfig(root)
-const corpus = loadCorpus(root)
+const program = opt('program')
+const programRoot = program ? join(root, 'programs', program) : root
+const cfg = loadConfig(programRoot)
+const corpus = loadCorpus(programRoot)
+const github = cfg.program.provider === 'github'
+const ledgerDir = join(root, '.ledger', program ?? '')
 const handle = cfg.program.program.handle
-const ledgerPath = opt('ledger') ?? join(root, '.ledger', live ? 'ledger.json' : 'dry-run.json')
+const ledgerPath = opt('ledger') ?? join(ledgerDir, live ? 'ledger.json' : 'dry-run.json')
 const now = opt('now') ? Date.parse(opt('now')!) : process.env.SIM_NOW ? Date.parse(process.env.SIM_NOW) : Date.now()
 const log = (s: string) => console.log(s)
-const isaFile = join(dirname(opt('ledger') ?? join(root, '.ledger', 'x')), 'isa.enc')
+const isaFile = join(dirname(opt('ledger') ?? join(ledgerDir, 'x')), 'isa.enc')
 
 function h1(): H1 {
-  return live ? new LiveH1(cfg) : new DryRunH1(log)
+  if (!live) return new DryRunH1(log)
+  return github ? new LiveGithub(cfg) : new LiveH1(cfg)
 }
 
 async function main() {
+  if (github && ['agent', 'calibrate', 'probe'].includes(cmd)) throw new Error(`${cmd} only works on the HackerOne program`)
   switch (cmd) {
     case 'validate': {
       const problems = [...checkRoles(cfg), ...validate(corpus, cfg.program.assets, reporterNames(cfg))]
@@ -67,7 +75,7 @@ async function main() {
       await tick(now, corpus, cfg, l, h1(), { dryRun: !live, log, save })
       save()
       // The team's own agent, when it's set up: answers whatever Ravn has waiting for it.
-      if (live && process.env.RAVN_ISA_KEY && process.env.ANTHROPIC_API_KEY) {
+      if (live && !github && process.env.RAVN_ISA_KEY && process.env.ANTHROPIC_API_KEY) {
         try { await runAgent(now, cfg, l, new RavnIsa(isaFile), h1() as LiveH1, log, { max: 20 }) } catch (e) { log(`agent: ${(e as Error).message}`) }
         save()
       }
@@ -158,7 +166,7 @@ async function main() {
     case 'check': {
       const client = h1()
       const out: Record<string, unknown> = await client.check()
-      if (live && process.env.RAVN_ISA_KEY) {
+      if (live && !github && process.env.RAVN_ISA_KEY) {
         try {
           const ravn = new RavnIsa(isaFile)
           const { dispatches = [] } = await ravn.mcp<{ dispatches: any[] }>('list_dispatches', { asOf: iso(now) })
@@ -176,7 +184,7 @@ async function main() {
 }
 
 function readFileHeader() {
-  return 'usage: node src/cli.ts <validate|status|tick|backfill|file|step|retry|simulate|check> [--live] [--ledger path] [--now ISO]'
+  return 'usage: node src/cli.ts <validate|status|tick|backfill|file|step|retry|simulate|check> [--live] [--program name] [--ledger path] [--now ISO]'
 }
 
 main().catch((e) => { console.error(e instanceof Error ? e.message : e); process.exit(1) })

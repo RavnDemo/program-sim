@@ -14,6 +14,7 @@ jobs:
           cache: npm
       - run: npm ci --no-audit --no-fund
       - run: node src/cli.ts validate
+      - run: node src/cli.ts validate --program sdk
       - run: npm test
       - name: Dry-run 30 days of the program
         run: node src/cli.ts simulate 30d --backfill >> "$GITHUB_STEP_SUMMARY"

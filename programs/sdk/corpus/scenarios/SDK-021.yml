@@ -1,0 +1,27 @@
+id: SDK-021
+title: cartTotal accepts negative quantities
+vulnerability_information: |
+  A negative quantity lowers the total.
+
+  ```js
+  cartTotal([{ priceCents: 5000, quantity: 1 }, { priceCents: 4900, quantity: -1 }]) // → 100
+  ```
+
+  I couldn't check whether the real shop refuses this at checkout, only the library.
+impact: |
+  If the application charges this total, someone could pay less.
+timeline:
+  - after: 8h
+    by: team
+    do: state
+    state: triaged
+    message: The API checks quantities again at checkout, but an application charging from this total would be affected. Accepting as medium.
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 3d
+    by: team
+    do: state
+    state: resolved
+    message: "`cartTotal` refuses quantities that are not positive whole numbers."
