@@ -1608,8 +1608,8 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 2,
-      "last_at": "2026-12-23T06:04:05.678Z",
+      "next_step": 3,
+      "last_at": "2026-12-23T07:04:05.678Z",
       "failures": 0
     },
     "BRM-166": {
@@ -6972,6 +6972,12 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 47920353"
+    },
+    {
+      "at": "2026-12-23T07:10:45.249Z",
+      "id": "BRM-165",
+      "action": "team state → triaged",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-23T04:37:15.314Z",
