@@ -1,0 +1,16 @@
+id: SDK-020
+title: "CRITICAL: Hardcoded credentials exposed in source code"
+vulnerability_information: |
+  Dear Team,
+
+  My analysis found **hardcoded credentials** in the public repository: `apiKey: 'k'` in `test/sdk.test.js`.
+
+  An attacker may use this API key to access your production environment. Kindly rotate all credentials immediately. I look forward to your bounty.
+impact: |
+  Full access to production systems.
+timeline:
+  - after: 3h
+    by: team
+    do: state
+    state: not-applicable
+    message: That's the single letter `k`, used as a placeholder in a unit test. It isn't a credential. Closing.

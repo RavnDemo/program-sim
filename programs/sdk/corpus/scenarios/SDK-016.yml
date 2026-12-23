@@ -1,0 +1,35 @@
+id: SDK-016
+title: Product id can change which API path is called
+vulnerability_information: |
+  `product(id)` puts the id straight into the URL.
+
+  ```js
+  client.product('../orders/42') // requests /api/orders/42
+  ```
+
+  The same happens in `order()`. I think it should use `encodeURIComponent`.
+impact: |
+  If the id comes from a user, they can make the server call other endpoints with its API key.
+timeline:
+  - after: 7h
+    by: team
+    do: comment
+    message: Thanks. Does this work for write endpoints too, or only reads?
+  - after: 9h
+    by: reporter
+    do: comment
+    message: Only reads. `product()` and `order()` are always GET.
+  - after: 5h
+    by: team
+    do: state
+    state: triaged
+    message: That matches what I see. Accepting, and rating it medium because it only reaches reads.
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 3d
+    by: team
+    do: state
+    state: resolved
+    message: Ids are passed through `encodeURIComponent`.

@@ -1,0 +1,24 @@
+id: SDK-007
+title: cartTotal is wrong for very large quantities
+vulnerability_information: |
+  If quantity is bigger than `Number.MAX_SAFE_INTEGER` the total loses precision.
+
+  ```js
+  cartTotal([{ priceCents: 1, quantity: 9007199254740993 }]) // → 9007199254740992
+  ```
+impact: |
+  The total could be wrong by a cent.
+timeline:
+  - after: 9h
+    by: team
+    do: comment
+    message: Thanks. Can an order this large actually be placed, or is this about the arithmetic alone?
+  - after: 10h
+    by: reporter
+    do: comment
+    message: Just the arithmetic, I did not get an order through.
+  - after: 6h
+    by: team
+    do: state
+    state: informative
+    message: Thanks for checking. That's true of any JavaScript number, but nobody can place an order of nine quadrillion items, so there's no security impact.

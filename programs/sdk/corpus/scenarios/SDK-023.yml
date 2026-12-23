@@ -1,0 +1,23 @@
+id: SDK-023
+title: Idempotency keys come from Math.random
+vulnerability_information: |
+  `request()` builds `idempotency-key` with `Math.random().toString(36).slice(2)`. It isn't cryptographically random, and the length varies. Two checkouts that collide would be treated as one.
+
+  `crypto.randomUUID()` is a one-line fix.
+impact: |
+  A small chance that a customer's order is dropped as a repeat.
+timeline:
+  - after: 8h
+    by: team
+    do: state
+    state: triaged
+    message: Fair point and an easy fix. Accepting as low.
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 7d
+    by: team
+    do: state
+    state: resolved
+    message: Idempotency keys use `crypto.randomUUID()`.

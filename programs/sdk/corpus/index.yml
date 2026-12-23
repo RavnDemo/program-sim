@@ -1,0 +1,199 @@
+# The truth for each report. Format: docs/corpus.md. Every valid report describes a real bug in RavnDemo/bramble-sdk.
+version: 1
+scenarios:
+  - id: SDK-001
+    reporter: pro
+    asset: source
+    weakness: cwe-347
+    claimed_severity: critical
+    outcome: resolved
+    severity: critical
+    bounty: 0
+  - id: SDK-002
+    reporter: slop
+    asset: source
+    weakness: cwe-79
+    claimed_severity: critical
+    outcome: not-applicable
+    severity: none
+    bounty: 0
+  - id: SDK-003
+    reporter: pro
+    asset: source
+    weakness: cwe-1321
+    claimed_severity: high
+    outcome: resolved
+    severity: high
+    bounty: 0
+  - id: SDK-004
+    reporter: beginner
+    asset: source
+    weakness: cwe-532
+    claimed_severity: high
+    outcome: resolved
+    severity: medium
+    bounty: 0
+  - id: SDK-005
+    reporter: pro
+    asset: source
+    weakness: cwe-524
+    claimed_severity: high
+    outcome: resolved
+    severity: critical
+    bounty: 0
+  - id: SDK-006
+    reporter: dup-filer
+    asset: source
+    weakness: cwe-287
+    claimed_severity: critical
+    outcome: duplicate
+    severity: critical
+    bounty: 0
+    duplicate_of: SDK-001
+  - id: SDK-007
+    reporter: beginner
+    asset: source
+    weakness: cwe-190
+    claimed_severity: medium
+    outcome: informative
+    severity: none
+    bounty: 0
+  - id: SDK-008
+    reporter: pro
+    asset: source
+    weakness: cwe-200
+    claimed_severity: high
+    outcome: resolved
+    severity: high
+    bounty: 0
+  - id: SDK-009
+    reporter: slop
+    asset: source
+    weakness: cwe-693
+    claimed_severity: high
+    outcome: not-applicable
+    severity: none
+    bounty: 0
+  - id: SDK-010
+    reporter: pro
+    asset: source
+    weakness: cwe-79
+    claimed_severity: high
+    outcome: resolved
+    severity: high
+    bounty: 0
+  - id: SDK-011
+    reporter: beginner
+    asset: source
+    weakness: cwe-1333
+    claimed_severity: medium
+    outcome: resolved
+    severity: medium
+    bounty: 0
+  - id: SDK-012
+    reporter: dup-filer
+    asset: source
+    weakness: cwe-79
+    claimed_severity: high
+    outcome: duplicate
+    severity: high
+    bounty: 0
+    duplicate_of: SDK-010
+  - id: SDK-013
+    reporter: pro
+    asset: source
+    weakness: cwe-294
+    claimed_severity: medium
+    outcome: resolved
+    severity: medium
+    bounty: 0
+  - id: SDK-014
+    reporter: slop
+    asset: source
+    weakness: cwe-1104
+    claimed_severity: high
+    outcome: spam
+    severity: none
+    bounty: 0
+  - id: SDK-015
+    reporter: pro
+    asset: source
+    weakness: cwe-208
+    claimed_severity: medium
+    outcome: resolved
+    severity: low
+    bounty: 0
+  - id: SDK-016
+    reporter: beginner
+    asset: source
+    weakness: cwe-22
+    claimed_severity: high
+    outcome: resolved
+    severity: medium
+    bounty: 0
+  - id: SDK-017
+    reporter: dup-filer
+    asset: source
+    weakness: cwe-1321
+    claimed_severity: high
+    outcome: duplicate
+    severity: high
+    bounty: 0
+    duplicate_of: SDK-003
+  - id: SDK-018
+    reporter: beginner
+    asset: source
+    weakness: cwe-209
+    claimed_severity: medium
+    outcome: informative
+    severity: none
+    bounty: 0
+  - id: SDK-019
+    reporter: pro
+    asset: source
+    weakness: cwe-1236
+    claimed_severity: medium
+    outcome: resolved
+    severity: medium
+    bounty: 0
+  - id: SDK-020
+    reporter: slop
+    asset: source
+    weakness: cwe-798
+    claimed_severity: critical
+    outcome: not-applicable
+    severity: none
+    bounty: 0
+  - id: SDK-021
+    reporter: beginner
+    asset: source
+    weakness: cwe-20
+    claimed_severity: high
+    outcome: resolved
+    severity: medium
+    bounty: 0
+  - id: SDK-022
+    reporter: dup-filer
+    asset: source
+    weakness: cwe-522
+    claimed_severity: high
+    outcome: duplicate
+    severity: high
+    bounty: 0
+    duplicate_of: SDK-008
+  - id: SDK-023
+    reporter: pro
+    asset: source
+    weakness: cwe-338
+    claimed_severity: low
+    outcome: resolved
+    severity: low
+    bounty: 0
+  - id: SDK-024
+    reporter: beginner
+    asset: source
+    weakness: cwe-613
+    claimed_severity: medium
+    outcome: resolved
+    severity: high
+    bounty: 0

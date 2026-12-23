@@ -1,0 +1,23 @@
+id: SDK-013
+title: verifyWebhook accepts old deliveries, so they can be replayed
+vulnerability_information: |
+  `verifyWebhook` in `src/webhook.js` signs the timestamp but never compares it with the clock. A delivery captured once stays valid until the secret changes.
+
+  Signing `t` only helps if the receiver enforces a window. Five minutes is typical.
+impact: |
+  Someone who captures one "order paid" delivery can send it again at any time.
+timeline:
+  - after: 8h
+    by: team
+    do: state
+    state: triaged
+    message: Agreed, the timestamp is there and we never check it. Accepting.
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 5d
+    by: team
+    do: state
+    state: resolved
+    message: Deliveries more than five minutes old are refused.

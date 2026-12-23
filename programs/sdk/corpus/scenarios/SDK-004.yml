@@ -1,0 +1,27 @@
+id: SDK-004
+title: API key is printed in the logs
+vulnerability_information: |
+  Hi! I turned on `debug: true` to see why my request failed and my whole API key was in the console.
+
+  1. `new BrambleClient({ apiKey: 'secret', debug: true })`
+  2. Call `product('apple-juice')`
+  3. The log shows `authorization: 'Bearer secret'`
+
+  I think it's the `this.log(...)` line in `src/client.js`, which prints all the headers. The customer token is printed too.
+impact: |
+  Anyone who can read the logs gets the API key.
+timeline:
+  - after: 8h
+    by: team
+    do: state
+    state: triaged
+    message: Good find. It needs debug mode and access to the logs, so I am rating it medium.
+  - after: 10m
+    by: team
+    do: severity
+    rating: medium
+  - after: 3d
+    by: team
+    do: state
+    state: resolved
+    message: Debug output no longer includes `authorization` or `x-customer-token`.

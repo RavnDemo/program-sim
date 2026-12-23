@@ -1,0 +1,12 @@
+id: SDK-012
+title: HTML injection in order receipts
+vulnerability_information: |
+  A product name containing `<script>` is written into the output of `receiptHtml` as is. I used `items: [{ name: '<script>alert(1)</script>', quantity: 1, priceCents: 1 }]`.
+impact: |
+  XSS on the receipt page.
+timeline:
+  - after: 6h
+    by: team
+    do: state
+    state: duplicate
+    message: Yes, this is real. We're tracking this in {{report:SDK-010}}, so I'm closing this one.

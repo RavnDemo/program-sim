@@ -1,0 +1,12 @@
+id: SDK-017
+title: Object.prototype can be modified by a crafted cart
+vulnerability_information: |
+  Passing `JSON.parse('{"__proto__":{"isAdmin":true}}')` as the second argument of `mergeCart` makes `({}).isAdmin` true everywhere.
+impact: |
+  Possible privilege escalation, depending on the application.
+timeline:
+  - after: 6h
+    by: team
+    do: state
+    state: duplicate
+    message: Correct. We're tracking this in {{report:SDK-003}}, so I'm closing this one.

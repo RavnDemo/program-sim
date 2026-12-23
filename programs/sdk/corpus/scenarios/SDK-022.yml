@@ -1,0 +1,12 @@
+id: SDK-022
+title: Authorization header leaks on cross-domain redirect
+vulnerability_information: |
+  With a mock API that returns `Location: https://attacker.example/`, my server received the `Authorization: Bearer` header from the SDK.
+impact: |
+  API key disclosure.
+timeline:
+  - after: 6h
+    by: team
+    do: state
+    state: duplicate
+    message: Well tested, thank you. We're tracking this in {{report:SDK-008}}, so I'm closing this one.

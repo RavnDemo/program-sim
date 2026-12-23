@@ -1,0 +1,12 @@
+id: SDK-006
+title: JWT signature bypass in session handling
+vulnerability_information: |
+  A session token whose header is `{"alg":"none"}` passes `readSession` with an empty signature. I tested it with `sub` set to another customer and got their claims back.
+impact: |
+  Full authentication bypass.
+timeline:
+  - after: 6h
+    by: team
+    do: state
+    state: duplicate
+    message: Correct, and a clear report. We're tracking this in {{report:SDK-001}}, so I'm closing this one.

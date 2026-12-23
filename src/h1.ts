@@ -60,6 +60,7 @@ export class LiveH1 implements H1 {
     const token = process.env[`H1_${persona.toUpperCase()}_TOKEN`]
     if (!token) throw new Error(`H1_${persona.toUpperCase()}_TOKEN is not set`)
     const user = process.env[`H1_${persona.toUpperCase()}_USERNAME`] ?? p.h1_username
+    if (!user) throw new Error(`${persona} has no h1_username`)
     return 'Basic ' + Buffer.from(`${user}:${token}`).toString('base64')
   }
 

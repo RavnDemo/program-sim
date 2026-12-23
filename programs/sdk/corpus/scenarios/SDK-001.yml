@@ -1,0 +1,29 @@
+id: SDK-001
+title: readSession accepts unsigned tokens (alg "none")
+vulnerability_information: |
+  `readSession` in `src/session.js` returns the claims when the header says `alg: "none"`, before any signature check.
+
+  ```js
+  const b = (v) => Buffer.from(JSON.stringify(v)).toString('base64url')
+  readSession(b({ alg: 'none' }) + '.' + b({ sub: 'admin' }) + '.', 'any secret')
+  // → { sub: 'admin' }
+  ```
+
+  The secret is never used. Fix: delete the `none` branch.
+impact: |
+  Anyone can sign in as any customer to an application that trusts `readSession`.
+timeline:
+  - after: 8h
+    by: team
+    do: state
+    state: triaged
+    message: Confirmed, the `none` branch returns early. Accepting.
+  - after: 10m
+    by: team
+    do: severity
+    rating: critical
+  - after: 1d
+    by: team
+    do: state
+    state: resolved
+    message: The `none` branch is removed. Only HS256 tokens with a valid signature are read.

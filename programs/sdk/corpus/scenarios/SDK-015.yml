@@ -1,0 +1,23 @@
+id: SDK-015
+title: Webhook signature is compared with ===
+vulnerability_information: |
+  `verifyWebhook` compares the hex digest with `===`, which stops at the first different character. `src/session.js` already uses `timingSafeEqual`; this should too.
+
+  I haven't demonstrated a practical attack over a network.
+impact: |
+  In theory, a signature could be recovered one character at a time.
+timeline:
+  - after: 8h
+    by: team
+    do: state
+    state: triaged
+    message: Thanks for being upfront about the exploitability. Worth fixing, rated low.
+  - after: 10m
+    by: team
+    do: severity
+    rating: low
+  - after: 6d
+    by: team
+    do: state
+    state: resolved
+    message: The comparison uses `timingSafeEqual`.
