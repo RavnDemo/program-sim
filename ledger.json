@@ -1713,8 +1713,9 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 0,
-      "last_at": "2026-12-23T23:37:49.613Z"
+      "next_step": 1,
+      "last_at": "2026-12-23T23:51:19.613Z",
+      "failures": 0
     }
   },
   "log": [
@@ -7128,6 +7129,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4352289 as nightjar (pro)"
+    },
+    {
+      "at": "2026-12-23T23:57:31.120Z",
+      "id": "BRM-175",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 47968188"
     }
   ],
   "last_arrival_at": "2026-12-23T23:37:49.613Z",
