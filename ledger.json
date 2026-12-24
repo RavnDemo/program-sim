@@ -1716,6 +1716,15 @@
       "next_step": 4,
       "last_at": "2026-12-24T00:21:19.613Z",
       "failures": 0
+    },
+    "BRM-176": {
+      "report_id": "4353604",
+      "filed_at": "2026-12-24T04:23:31.939Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "nightjar",
+      "next_step": 0,
+      "last_at": "2026-12-24T04:23:31.939Z"
     }
   },
   "log": [
@@ -7161,9 +7170,16 @@
       "id": "BRM-133",
       "action": "team state → resolved",
       "ok": true
+    },
+    {
+      "at": "2026-12-24T04:28:25.556Z",
+      "id": "BRM-176",
+      "action": "file",
+      "ok": true,
+      "detail": "#4353604 as nightjar (pro)"
     }
   ],
-  "last_arrival_at": "2026-12-23T23:37:49.613Z",
+  "last_arrival_at": "2026-12-24T04:23:31.939Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
