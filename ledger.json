@@ -20,6 +20,15 @@
       "next_step": 1,
       "last_at": "2026-12-24T16:41:05.899Z",
       "done": true
+    },
+    "SDK-003": {
+      "report_id": "GHSA-whr6-4r39-rh6w",
+      "filed_at": "2026-12-24T16:43:42.748Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "demo",
+      "next_step": 0,
+      "last_at": "2026-12-24T16:43:42.748Z"
     }
   },
   "log": [
@@ -43,6 +52,13 @@
       "action": "team state (manual)",
       "ok": true,
       "detail": "closed"
+    },
+    {
+      "at": "2026-12-24T16:43:42.748Z",
+      "id": "SDK-003",
+      "action": "file (manual)",
+      "ok": true,
+      "detail": "#GHSA-whr6-4r39-rh6w"
     }
   ],
   "last_arrival_at": "2026-12-24T16:37:02.440Z"
