@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "program": "RavnDemo/bramble-sdk",
+  "scenarios": {
+    "SDK-001": {
+      "report_id": "GHSA-6w77-25p9-c2rw",
+      "filed_at": "2026-12-24T16:35:15.560Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "demo",
+      "next_step": 0,
+      "last_at": "2026-12-24T16:35:15.560Z"
+    }
+  },
+  "log": [
+    {
+      "at": "2026-12-24T16:35:15.560Z",
+      "id": "SDK-001",
+      "action": "file (manual)",
+      "ok": true,
+      "detail": "#GHSA-6w77-25p9-c2rw"
+    }
+  ]
+}
