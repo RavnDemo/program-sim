@@ -1268,9 +1268,10 @@
       "speed": 1,
       "lag": 3,
       "as": "nightjar",
-      "next_step": 5,
-      "last_at": "2026-12-24T19:52:42.446Z",
-      "failures": 0
+      "next_step": 6,
+      "last_at": "2026-12-24T22:52:42.446Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-131": {
       "report_id": "4320542",
@@ -7340,6 +7341,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4359431 as quillfeather"
+    },
+    {
+      "at": "2026-12-24T23:00:29.422Z",
+      "id": "BRM-130",
+      "action": "team bounty $500",
+      "ok": true,
+      "detail": "skipped: bounties disabled in config/cadence.yml ($500)"
     }
   ],
   "last_arrival_at": "2026-12-24T22:26:24.352Z",
