@@ -843,9 +843,10 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 4,
-      "last_at": "2026-12-22T20:48:26.603Z",
-      "failures": 0
+      "next_step": 5,
+      "last_at": "2026-12-24T20:48:26.603Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-093": {
       "report_id": "4296467",
@@ -7316,6 +7317,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4358767 as nightjar"
+    },
+    {
+      "at": "2026-12-24T20:57:29.925Z",
+      "id": "BRM-092",
+      "action": "team bounty $3000",
+      "ok": true,
+      "detail": "skipped: bounties disabled in config/cadence.yml ($3000)"
     }
   ],
   "last_arrival_at": "2026-12-24T20:23:57.870Z",
