@@ -17,9 +17,16 @@ export type Action =
   | { kind: 'file'; id: string; at: number; backfill: boolean }
   | { kind: 'step'; id: string; index: number; step: Step; at: number }
 
-/** The next scenario to file, or undefined when the corpus is used up. */
-export function nextUnfiled(c: Corpus, l: Ledger): string | undefined {
-  return c.order.find((id) => !l.scenarios[id])
+/**
+ * The next scenario to file, or undefined when there is none. With `arrivals.repeat`, a used-up corpus goes round
+ * again: the finished scenario filed longest ago is filed as a new report. One still in progress never repeats.
+ */
+export function nextUnfiled(c: Corpus, l: Ledger, cfg?: Config): string | undefined {
+  const fresh = c.order.find((id) => !l.scenarios[id])
+  if (fresh || !cfg?.cadence.arrivals.repeat) return fresh
+  return c.order
+    .filter((id) => l.scenarios[id].done)
+    .sort((a, b) => Date.parse(l.scenarios[a].filed_at) - Date.parse(l.scenarios[b].filed_at))[0]
 }
 
 /** Gap before `id` arrives in steady state: per_week average, jittered by a hash of the id. */
@@ -61,7 +68,7 @@ export async function tick(now: number, c: Corpus, cfg: Config, l: Ledger, h1: H
   const backfilling = () => (l.backfill?.remaining ?? 0) > 0
   const maxFiles = backfilling() ? (cfg.cadence.backfill.max_per_tick ?? 3) : cfg.cadence.arrivals.max_per_tick
   while (filed < maxFiles && (backfilling() || cfg.cadence.arrivals.enabled)) {
-    const id = nextUnfiled(c, l)
+    const id = nextUnfiled(c, l, cfg)
     if (!id) break
     const s = c.scenarios.get(id)
     if (!s) { say(`arrivals: ${id} has no scenario file yet; holding`); break }
@@ -169,7 +176,7 @@ export function status(now: number, c: Corpus, cfg: Config, l: Ledger) {
   const open = entries.filter(([, e]) => !e.done)
   const stuck = entries.filter(([, e]) => (e.failures ?? 0) >= PARK_AFTER)
   const retrying = entries.filter(([, e]) => (e.failures ?? 0) > 0 && (e.failures ?? 0) < PARK_AFTER)
-  const next = nextUnfiled(c, l)
+  const next = nextUnfiled(c, l, cfg)
   const nextDue = next && l.last_arrival_at ? Date.parse(l.last_arrival_at) + ((l.backfill?.remaining ?? 0) > 0 ? parseDuration(cfg.cadence.backfill.gap) : arrivalGap(cfg, next)) : undefined
   return {
     program: l.program,
@@ -190,7 +197,7 @@ export function status(now: number, c: Corpus, cfg: Config, l: Ledger) {
 export async function fileNow(now: number, id: string, c: Corpus, cfg: Config, l: Ledger, h1: H1, dryRun: boolean): Promise<string> {
   const s = c.scenarios.get(id)
   if (!s) throw new Error(`no scenario ${id}`)
-  if (l.scenarios[id]) throw new Error(`${id} is already filed as #${l.scenarios[id].report_id}`)
+  if (l.scenarios[id] && !(cfg.cadence.arrivals.repeat && l.scenarios[id].done)) throw new Error(`${id} is already filed as #${l.scenarios[id].report_id}`)
   const as = resolveReporter(cfg, s.row.reporter)
   const reportId = await fileScenario(s, cfg, l, h1, as)
   l.scenarios[id] = { report_id: reportId, filed_at: iso(now), speed: 1, lag: cfg.cadence.steps.lag === false ? 1 : lagFor(id), as, next_step: 0, last_at: iso(now) }
@@ -244,7 +251,7 @@ export async function finishNow(now: number, more: number, c: Corpus, cfg: Confi
   }
   for (const id of Object.keys(l.scenarios).filter((id) => !l.scenarios[id].done).sort()) await runAll(id)
   for (let i = 0; i < more; i++) {
-    const id = nextUnfiled(c, l)
+    const id = nextUnfiled(c, l, cfg)
     if (!id) break
     const as = resolveReporter(cfg, c.scenarios.get(id)!.row.reporter)
     const reportId = await fileScenario(c.scenarios.get(id)!, cfg, l, h1, as)

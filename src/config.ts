@@ -14,7 +14,7 @@ export interface Persona { h1_username?: string; github_login?: string; email?: 
 export interface Role { account?: string | null; fallback: string }
 export interface Personas { hackers: Record<string, Persona>; team: Record<string, Persona>; roles?: Record<string, Role> }
 export interface Cadence {
-  arrivals: { enabled: boolean; per_week: number; jitter: number; max_per_tick: number; catch_up?: string }
+  arrivals: { enabled: boolean; per_week: number; jitter: number; max_per_tick: number; catch_up?: string; /** When every scenario has been filed, start again from the oldest finished one. */ repeat?: boolean }
   steps: { enabled: boolean; speed: number; max_per_tick: number; lag?: boolean }
   backfill: { count: number; speed: number; gap: string; max_per_tick?: number }
   bounties?: { enabled: boolean }

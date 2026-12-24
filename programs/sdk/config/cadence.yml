@@ -5,6 +5,7 @@ arrivals:
   jitter: 0.6
   max_per_tick: 1
   catch_up: 24h
+  repeat: true            # 24 scenarios last about a month; then the oldest finished one is filed again
 steps:
   enabled: true
   speed: 1.0

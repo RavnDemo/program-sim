@@ -1,0 +1,22 @@
+name: File a PVR report now
+# The demo button: files one private vulnerability report on RavnDemo/bramble-sdk, for real, and prints its link.
+# It shows up in Ravn within seconds. The daily schedule carries on unchanged.
+on:
+  workflow_dispatch:
+    inputs:
+      scenario:
+        description: Scenario id, like SDK-005 (blank = the next one)
+        type: string
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  file:
+    uses: ./.github/workflows/sim-sdk.yml
+    with:
+      command: ${{ inputs.scenario && 'file' || 'next' }}
+      arg: ${{ inputs.scenario }}
+      live: true
+    secrets: inherit
