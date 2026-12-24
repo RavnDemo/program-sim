@@ -9,8 +9,9 @@ reporting. The library's bugs are real, and the corpus describes them.
    repository (403, checked 2026-12-23). List them in `programs/sdk/config/personas.yml`.
 2. **Two secrets on this repository:**
    - `GH_TEAM_TOKEN`: the maintainer's. Fine-grained, `bramble-sdk` only, *Repository security advisories: read and write*.
-   - `GH_DEMO_TOKEN`: the reporter's. Not tried yet. If a fine-grained token can't report to a repository its owner
-     doesn't own, use a classic one.
+   - `GH_DEMO_TOKEN`: the reporter's. Classic, `repo` scope; filing with it works (2026-12-24).
+
+   Both current tokens expire 2027-03-24.
 3. **RavnBot** installed on RavnDemo for `bramble-sdk`, and linked to the Ravn org `bramble-market`.
 4. Actions → **sim-sdk** → `check`, live. Then `file` `SDK-001`, live, and follow it into Ravn.
 5. Set the variables `SIM_SDK_ENABLED` and `SIM_SDK_LIVE` to `true`.
