@@ -4,7 +4,7 @@ import type { Config } from '../src/config.ts'
 import type { Corpus, IndexRow, Scenario } from '../src/corpus.ts'
 import { validate } from '../src/corpus.ts'
 import { emptyLedger } from '../src/ledger.ts'
-import { tick, arrivalGap, lagFor, stepDue, PARK_AFTER } from '../src/engine.ts'
+import { tick, nextUnfiled, fileNow, arrivalGap, lagFor, stepDue, PARK_AFTER } from '../src/engine.ts'
 import type { H1 } from '../src/h1.ts'
 import { parseDuration, unit } from '../src/util.ts'
 
@@ -202,4 +202,27 @@ test('roles: a role files as its account when active, else its fallback, and the
   assert.ok(calls[0].startsWith('file a '))
   // switching the role's account on later doesn't move the report already filed
   assert.equal(l.scenarios['T-001'].as ?? resolveReporter(withRoles(true), 'pro'), 'a')
+})
+
+test('a used-up corpus stops, or repeats its oldest finished scenario when told to', async () => {
+  const c = corpus()
+  const l = emptyLedger('p')
+  const entry = (filed_at: string, done?: boolean) => ({ report_id: '1', filed_at, speed: 1, next_step: 0, last_at: filed_at, done })
+  const again: Config = { ...cfg, cadence: { ...cfg.cadence, arrivals: { ...cfg.cadence.arrivals, repeat: true } } }
+  l.scenarios['T-001'] = entry('2026-01-02T00:00:00Z', true)
+  assert.equal(nextUnfiled(c, l, again), 'T-002') // unfiled ones first
+  l.scenarios['T-002'] = entry('2026-01-01T00:00:00Z')
+  assert.equal(nextUnfiled(c, l, cfg), undefined)
+  assert.equal(nextUnfiled(c, l, again), 'T-001') // T-002 is older, but still in progress
+  l.scenarios['T-002'].done = true
+  assert.equal(nextUnfiled(c, l, again), 'T-002')
+
+  const { h1, calls } = recorder()
+  const now = Date.parse('2026-02-01T00:00:00Z')
+  await assert.rejects(fileNow(now, 'T-002', c, cfg, l, h1, false), /already filed/)
+  assert.equal(await fileNow(now, 'T-002', c, again, l, h1, false), '101')
+  assert.equal(calls.length, 1)
+  assert.equal(l.scenarios['T-002'].next_step, 0)
+  assert.equal(l.scenarios['T-002'].done, undefined)
+  await assert.rejects(fileNow(now, 'T-002', c, again, l, h1, false), /already filed/)
 })

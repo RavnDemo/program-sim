@@ -5,13 +5,18 @@ name: sim-sdk
 on:
   schedule:
     - cron: '37 */2 * * *'   # about one report a day, so one tick per run is enough; the engine catches up
+  workflow_call:                # file-pvr-report.yml
+    inputs:
+      command: { type: string, required: true }
+      arg: { type: string, required: false }
+      live: { type: boolean, default: false }
   workflow_dispatch:
     inputs:
       command:
         description: What to run
         type: choice
         default: tick
-        options: [tick, status, check, finish, file, step, backfill, retry, validate]
+        options: [tick, status, check, finish, next, file, step, backfill, retry, validate]
       arg:
         description: Scenario id (file/step/retry) or count (backfill/finish)
         type: string

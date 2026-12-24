@@ -8,6 +8,7 @@
  *   node src/cli.ts tick [--live]               run everything due now (dry run unless --live)
  *   node src/cli.ts backfill <n> [--live]       start a fast backfill of the next n reports (runs on following ticks)
  *   node src/cli.ts file <id> [--live]          file one scenario now, out of turn
+ *   node src/cli.ts next [--live]               file the next scenario now, leaving the arrival schedule alone
  *   node src/cli.ts step <id> [--live]          run one scenario's next timeline step now
  *   node src/cli.ts retry <id|all>              clear a parked scenario's failures (all: every failing one)
  *   node src/cli.ts simulate <duration>         dry-run the program forward in virtual time (e.g. 60d) and summarise
@@ -20,7 +21,7 @@ import { fileURLToPath } from 'node:url'
 import { loadConfig, checkRoles, reporterNames } from './config.ts'
 import { loadCorpus, validate } from './corpus.ts'
 import { readLedger, writeLedger, emptyLedger } from './ledger.ts'
-import { tick, status, fileNow, stepNow, finishNow } from './engine.ts'
+import { tick, status, nextUnfiled, fileNow, stepNow, finishNow } from './engine.ts'
 import { DryRunH1, LiveH1, type H1 } from './h1.ts'
 import { LiveGithub } from './github.ts'
 import { iso, parseDuration } from './util.ts'
@@ -101,6 +102,15 @@ async function main() {
       l.backfill = { remaining: n }
       writeLedger(ledgerPath, l)
       console.log(`backfill armed: next ${n} reports file every ${cfg.cadence.backfill.gap}, timelines at ×${cfg.cadence.backfill.speed}`)
+      return
+    }
+    case 'next': {
+      const l = readLedger(ledgerPath, handle)
+      const id = nextUnfiled(corpus, l, cfg)
+      if (!id) throw new Error('nothing left to file: every scenario is filed, and none can repeat yet')
+      const reportId = await fileNow(now, id, corpus, cfg, l, h1(), !live)
+      writeLedger(ledgerPath, l)
+      console.log(`${live ? 'filed' : 'dry run: would file'} ${id} "${corpus.scenarios.get(id)!.title}" → ${live && github ? `https://github.com/${handle}/security/advisories/${reportId}` : `#${reportId}`}`)
       return
     }
     case 'file':
@@ -184,7 +194,7 @@ async function main() {
 }
 
 function readFileHeader() {
-  return 'usage: node src/cli.ts <validate|status|tick|backfill|file|step|retry|simulate|check> [--live] [--program name] [--ledger path] [--now ISO]'
+  return 'usage: node src/cli.ts <validate|status|tick|backfill|next|file|step|retry|simulate|check> [--live] [--program name] [--ledger path] [--now ISO]'
 }
 
 main().catch((e) => { console.error(e instanceof Error ? e.message : e); process.exit(1) })

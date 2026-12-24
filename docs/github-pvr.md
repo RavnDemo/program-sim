@@ -16,6 +16,20 @@ reporting. The library's bugs are real, and the corpus describes them.
 4. Actions → **sim-sdk** → `check`, live. Then `file` `SDK-001`, live, and follow it into Ravn.
 5. Set the variables `SIM_SDK_ENABLED` and `SIM_SDK_LIVE` to `true`.
 
+## File one on demand
+
+Actions → [File a PVR report now](https://github.com/RavnDemo/program-sim/actions/workflows/file-pvr-report.yml) → *Run
+workflow*. Leave the scenario blank for the next one. Or, from a terminal:
+
+```
+gh workflow run file-pvr-report.yml -R RavnDemo/program-sim
+```
+
+The run's summary links the report. The team works it on the usual timeline; to run its next step now, use **sim-sdk** →
+`step` with the scenario id, live.
+
+The corpus repeats: once all 24 are filed, the oldest finished one is filed again as a new report.
+
 ## How outcomes map
 
 | Corpus | GitHub |
