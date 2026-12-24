@@ -1371,8 +1371,8 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-21T09:35:44.455Z",
+      "next_step": 2,
+      "last_at": "2026-12-24T09:35:44.455Z",
       "failures": 0
     },
     "BRM-141": {
@@ -7228,6 +7228,12 @@
       "action": "file",
       "ok": true,
       "detail": "#4354906 as quillfeather"
+    },
+    {
+      "at": "2026-12-24T09:42:15.583Z",
+      "id": "BRM-140",
+      "action": "team state → informative",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-24T09:10:21.766Z",
