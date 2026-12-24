@@ -1756,6 +1756,15 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2026-12-24T18:20:23.886Z"
+    },
+    "BRM-180": {
+      "report_id": "4358767",
+      "filed_at": "2026-12-24T20:23:57.870Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "nightjar",
+      "next_step": 0,
+      "last_at": "2026-12-24T20:23:57.870Z"
     }
   },
   "log": [
@@ -7300,9 +7309,16 @@
       "id": "BRM-130",
       "action": "team state → resolved",
       "ok": true
+    },
+    {
+      "at": "2026-12-24T20:27:16.465Z",
+      "id": "BRM-180",
+      "action": "file",
+      "ok": true,
+      "detail": "#4358767 as nightjar"
     }
   ],
-  "last_arrival_at": "2026-12-24T18:20:23.886Z",
+  "last_arrival_at": "2026-12-24T20:23:57.870Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
