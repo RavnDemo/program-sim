@@ -1029,8 +1029,8 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 3,
-      "last_at": "2026-12-14T12:31:23.841Z",
+      "next_step": 4,
+      "last_at": "2026-12-24T12:31:23.841Z",
       "failures": 0
     },
     "BRM-110": {
@@ -7233,6 +7233,12 @@
       "at": "2026-12-24T09:42:15.583Z",
       "id": "BRM-140",
       "action": "team state → informative",
+      "ok": true
+    },
+    {
+      "at": "2026-12-24T12:42:33.352Z",
+      "id": "BRM-109",
+      "action": "team state → resolved",
       "ok": true
     }
   ],
