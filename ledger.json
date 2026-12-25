@@ -1851,6 +1851,15 @@
       "as": "quillfeather",
       "next_step": 0,
       "last_at": "2026-12-25T13:05:59.757Z"
+    },
+    "BRM-189": {
+      "report_id": "4363957",
+      "filed_at": "2026-12-25T15:17:26.252Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "slopstorm",
+      "next_step": 0,
+      "last_at": "2026-12-25T15:17:26.252Z"
     }
   },
   "log": [
@@ -7617,9 +7626,16 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 48048344"
+    },
+    {
+      "at": "2026-12-25T15:18:09.036Z",
+      "id": "BRM-189",
+      "action": "file",
+      "ok": true,
+      "detail": "#4363957 as slopstorm"
     }
   ],
-  "last_arrival_at": "2026-12-25T13:05:59.757Z",
+  "last_arrival_at": "2026-12-25T15:17:26.252Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
