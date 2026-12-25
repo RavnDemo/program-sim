@@ -28,8 +28,9 @@
       "speed": 1,
       "lag": 1,
       "as": "demo",
-      "next_step": 0,
-      "last_at": "2026-12-24T16:43:42.748Z"
+      "next_step": 2,
+      "last_at": "2026-12-25T00:53:42.748Z",
+      "failures": 0
     }
   },
   "log": [
@@ -72,6 +73,19 @@
       "at": "2026-12-24T17:26:16.977Z",
       "id": "SDK-001",
       "action": "team severity → critical",
+      "ok": true
+    },
+    {
+      "at": "2026-12-25T06:53:26.321Z",
+      "id": "SDK-003",
+      "action": "team state → triaged",
+      "ok": true,
+      "detail": "draft"
+    },
+    {
+      "at": "2026-12-25T06:53:26.321Z",
+      "id": "SDK-003",
+      "action": "team severity → high",
       "ok": true
     }
   ],
