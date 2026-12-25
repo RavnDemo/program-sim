@@ -1860,6 +1860,15 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2026-12-25T15:17:26.252Z"
+    },
+    "BRM-190": {
+      "report_id": "4365465",
+      "filed_at": "2026-12-25T19:38:14.426Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "slopstorm",
+      "next_step": 0,
+      "last_at": "2026-12-25T19:38:14.426Z"
     }
   },
   "log": [
@@ -7651,9 +7660,16 @@
       "id": "BRM-187",
       "action": "team state → informative",
       "ok": true
+    },
+    {
+      "at": "2026-12-25T19:43:42.381Z",
+      "id": "BRM-190",
+      "action": "file",
+      "ok": true,
+      "detail": "#4365465 as slopstorm (slop2)"
     }
   ],
-  "last_arrival_at": "2026-12-25T15:17:26.252Z",
+  "last_arrival_at": "2026-12-25T19:38:14.426Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
