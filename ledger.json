@@ -1757,8 +1757,10 @@
       "speed": 1,
       "lag": 0.3,
       "as": "slopstorm",
-      "next_step": 0,
-      "last_at": "2026-12-24T18:20:23.886Z"
+      "next_step": 1,
+      "last_at": "2026-12-25T01:32:23.886Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-180": {
       "report_id": "4358767",
@@ -1784,8 +1786,8 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 1,
-      "last_at": "2026-12-25T01:12:43.332Z",
+      "next_step": 2,
+      "last_at": "2026-12-25T01:42:43.332Z",
       "failures": 0
     }
   },
@@ -7413,6 +7415,19 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 48026383"
+    },
+    {
+      "at": "2026-12-25T01:46:21.287Z",
+      "id": "BRM-179",
+      "action": "team state → spam",
+      "ok": true
+    },
+    {
+      "at": "2026-12-25T01:46:21.287Z",
+      "id": "BRM-182",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48026863"
     }
   ],
   "last_arrival_at": "2026-12-25T00:27:43.332Z",
