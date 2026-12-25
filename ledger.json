@@ -1839,8 +1839,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-25T12:53:25.761Z",
+      "next_step": 2,
+      "last_at": "2026-12-25T16:53:25.761Z",
       "failures": 0
     },
     "BRM-188": {
@@ -7644,6 +7644,12 @@
       "at": "2026-12-25T15:33:24.705Z",
       "id": "BRM-186",
       "action": "team severity → critical",
+      "ok": true
+    },
+    {
+      "at": "2026-12-25T17:03:38.846Z",
+      "id": "BRM-187",
+      "action": "team state → informative",
       "ok": true
     }
   ],
