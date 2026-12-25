@@ -1738,8 +1738,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-24T23:34:21.766Z",
+      "next_step": 2,
+      "last_at": "2026-12-25T00:10:21.766Z",
       "failures": 0
     },
     "BRM-178": {
@@ -7356,6 +7356,13 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 48023537"
+    },
+    {
+      "at": "2026-12-25T00:15:40.723Z",
+      "id": "BRM-177",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48024273"
     }
   ],
   "last_arrival_at": "2026-12-24T22:26:24.352Z",
