@@ -8,9 +8,10 @@
       "speed": 1,
       "lag": 1,
       "as": "demo",
-      "next_step": 2,
-      "last_at": "2026-12-24T17:20:02.619Z",
-      "failures": 0
+      "next_step": 3,
+      "last_at": "2026-12-25T17:20:02.619Z",
+      "failures": 0,
+      "done": true
     },
     "SDK-002": {
       "report_id": "GHSA-8hhc-xv7r-v77f",
@@ -87,6 +88,13 @@
       "id": "SDK-003",
       "action": "team severity → high",
       "ok": true
+    },
+    {
+      "at": "2026-12-25T21:30:45.106Z",
+      "id": "SDK-001",
+      "action": "team state → resolved",
+      "ok": true,
+      "detail": "state unchanged on GitHub"
     }
   ],
   "last_arrival_at": "2026-12-24T16:37:02.440Z"
