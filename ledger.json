@@ -1817,8 +1817,9 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-25T06:42:55.289Z"
+      "next_step": 1,
+      "last_at": "2026-12-25T09:42:55.289Z",
+      "failures": 0
     },
     "BRM-186": {
       "report_id": "4362040",
@@ -7539,6 +7540,12 @@
       "action": "file",
       "ok": true,
       "detail": "#4362040 as quillfeather"
+    },
+    {
+      "at": "2026-12-25T09:47:08.035Z",
+      "id": "BRM-185",
+      "action": "team state → needs-more-info",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-25T08:48:44.276Z",
