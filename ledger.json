@@ -1468,8 +1468,8 @@
       "speed": 1,
       "lag": 3,
       "as": "nightjar",
-      "next_step": 2,
-      "last_at": "2026-12-26T02:35:36.806Z",
+      "next_step": 3,
+      "last_at": "2026-12-26T14:35:36.806Z",
       "failures": 0
     },
     "BRM-151": {
@@ -1825,8 +1825,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 4,
-      "last_at": "2026-12-26T14:12:55.289Z",
+      "next_step": 5,
+      "last_at": "2026-12-26T14:22:55.289Z",
       "failures": 0
     },
     "BRM-186": {
@@ -7971,6 +7971,19 @@
       "id": "BRM-185",
       "action": "team state → triaged",
       "ok": true
+    },
+    {
+      "at": "2026-12-26T14:36:29.966Z",
+      "id": "BRM-185",
+      "action": "team severity → high",
+      "ok": true
+    },
+    {
+      "at": "2026-12-26T14:36:29.966Z",
+      "id": "BRM-150",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48090922"
     }
   ],
   "last_arrival_at": "2026-12-26T13:12:42.140Z",
