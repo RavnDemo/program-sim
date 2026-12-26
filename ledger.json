@@ -1490,8 +1490,8 @@
       "speed": 1,
       "lag": 3,
       "as": "nightjar",
-      "next_step": 2,
-      "last_at": "2026-12-26T17:38:51.550Z",
+      "next_step": 3,
+      "last_at": "2026-12-26T20:38:51.550Z",
       "failures": 0
     },
     "BRM-153": {
@@ -1511,8 +1511,10 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-20T20:37:36.287Z"
+      "next_step": 1,
+      "last_at": "2026-12-26T20:37:36.287Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-155": {
       "report_id": "4334958",
@@ -8059,6 +8061,18 @@
       "at": "2026-12-26T19:46:36.209Z",
       "id": "BRM-193",
       "action": "team severity → high",
+      "ok": true
+    },
+    {
+      "at": "2026-12-26T20:46:51.274Z",
+      "id": "BRM-154",
+      "action": "team state → not-applicable",
+      "ok": true
+    },
+    {
+      "at": "2026-12-26T20:46:51.274Z",
+      "id": "BRM-152",
+      "action": "team state → triaged",
       "ok": true
     }
   ],
