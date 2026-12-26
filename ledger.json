@@ -1469,8 +1469,8 @@
       "speed": 1,
       "lag": 3,
       "as": "nightjar",
-      "next_step": 4,
-      "last_at": "2026-12-26T16:05:36.806Z",
+      "next_step": 5,
+      "last_at": "2026-12-26T16:35:36.806Z",
       "failures": 0
     },
     "BRM-151": {
@@ -8004,6 +8004,12 @@
       "at": "2026-12-26T16:06:52.721Z",
       "id": "BRM-150",
       "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-26T16:37:01.862Z",
+      "id": "BRM-150",
+      "action": "team severity → medium",
       "ok": true
     }
   ],
