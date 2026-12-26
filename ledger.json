@@ -1825,8 +1825,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 2,
-      "last_at": "2026-12-26T09:42:55.289Z",
+      "next_step": 3,
+      "last_at": "2026-12-26T13:42:55.289Z",
       "failures": 0
     },
     "BRM-186": {
@@ -7958,6 +7958,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4369716 as quillfeather (beginner)"
+    },
+    {
+      "at": "2026-12-26T13:51:16.567Z",
+      "id": "BRM-185",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48089239"
     }
   ],
   "last_arrival_at": "2026-12-26T13:12:42.140Z",
