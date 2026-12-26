@@ -1806,7 +1806,10 @@
       "lag": 1,
       "as": "quillfeather",
       "next_step": 0,
-      "last_at": "2026-12-25T02:27:54.811Z"
+      "last_at": "2026-12-25T02:27:54.811Z",
+      "failures": 1,
+      "last_error": "POST /reports/4360438/state_changes → 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal",
+      "retry_after": "2026-12-26T02:45:32.763Z"
     },
     "BRM-184": {
       "report_id": "4361154",
@@ -7743,6 +7746,13 @@
       "action": "team state → triaged",
       "ok": false,
       "detail": "POST /reports/4358767/state_changes → 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
+    },
+    {
+      "at": "2026-12-26T02:30:32.763Z",
+      "id": "BRM-183",
+      "action": "team state → not-applicable",
+      "ok": false,
+      "detail": "POST /reports/4360438/state_changes → 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
     }
   ],
   "last_arrival_at": "2026-12-26T00:00:10.102Z",
