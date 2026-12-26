@@ -1885,11 +1885,19 @@
       "speed": 1,
       "lag": 1,
       "as": "slopstorm",
+      "next_step": 1,
+      "last_at": "2026-12-26T04:00:10.102Z",
+      "failures": 0,
+      "done": true
+    },
+    "BRM-192": {
+      "report_id": "4367596",
+      "filed_at": "2026-12-26T04:23:13.280Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "quillfeather",
       "next_step": 0,
-      "last_at": "2026-12-26T00:00:10.102Z",
-      "failures": 3,
-      "last_error": "POST /reports/4366493/state_changes → 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal",
-      "retry_after": "2026-12-26T05:46:00.576Z"
+      "last_at": "2026-12-26T04:23:13.280Z"
     }
   },
   "log": [
@@ -7854,9 +7862,22 @@
       "action": "file",
       "ok": false,
       "detail": "GET /hackers/programs/bramble_market_h1b/weaknesses?page[size]=100 → 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
+    },
+    {
+      "at": "2026-12-26T05:46:14.914Z",
+      "id": "BRM-192",
+      "action": "file",
+      "ok": true,
+      "detail": "#4367596 as quillfeather (beginner)"
+    },
+    {
+      "at": "2026-12-26T05:46:14.914Z",
+      "id": "BRM-191",
+      "action": "team state → informative",
+      "ok": true
     }
   ],
-  "last_arrival_at": "2026-12-26T00:00:10.102Z",
+  "last_arrival_at": "2026-12-26T04:23:13.280Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
