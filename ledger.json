@@ -1807,9 +1807,9 @@
       "as": "quillfeather",
       "next_step": 0,
       "last_at": "2026-12-25T02:27:54.811Z",
-      "failures": 2,
+      "failures": 3,
       "last_error": "POST /reports/4360438/state_changes → 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal",
-      "retry_after": "2026-12-26T03:15:36.196Z"
+      "retry_after": "2026-12-26T04:15:43.014Z"
     },
     "BRM-184": {
       "report_id": "4361154",
@@ -7774,6 +7774,13 @@
       "action": "reporter comment",
       "ok": true,
       "detail": "skipped: Hacker API cannot comment"
+    },
+    {
+      "at": "2026-12-26T03:15:43.014Z",
+      "id": "BRM-183",
+      "action": "team state → not-applicable",
+      "ok": false,
+      "detail": "POST /reports/4360438/state_changes → 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
     }
   ],
   "last_arrival_at": "2026-12-26T00:00:10.102Z",
