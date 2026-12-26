@@ -1406,9 +1406,10 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 5,
-      "last_at": "2026-12-26T11:49:04.608Z",
-      "failures": 0
+      "next_step": 6,
+      "last_at": "2026-12-26T14:49:04.608Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-144": {
       "report_id": "4327503",
@@ -7984,6 +7985,13 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 48090922"
+    },
+    {
+      "at": "2026-12-26T14:51:37.795Z",
+      "id": "BRM-143",
+      "action": "team bounty $1500",
+      "ok": true,
+      "detail": "skipped: bounties disabled in config/cadence.yml ($1500)"
     }
   ],
   "last_arrival_at": "2026-12-26T13:12:42.140Z",
