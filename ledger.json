@@ -1789,8 +1789,9 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-24T22:26:24.352Z"
+      "next_step": 1,
+      "last_at": "2026-12-26T22:26:24.352Z",
+      "failures": 0
     },
     "BRM-182": {
       "report_id": "4359943",
@@ -8096,6 +8097,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4372488 as nightjar"
+    },
+    {
+      "at": "2026-12-26T22:32:18.315Z",
+      "id": "BRM-181",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48107674"
     }
   ],
   "last_arrival_at": "2026-12-26T22:06:41.007Z",
