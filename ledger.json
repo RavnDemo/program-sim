@@ -1895,6 +1895,15 @@
       "as": "quillfeather",
       "next_step": 0,
       "last_at": "2026-12-26T04:23:13.280Z"
+    },
+    "BRM-193": {
+      "report_id": "4368347",
+      "filed_at": "2026-12-26T08:47:23.959Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "nightjar",
+      "next_step": 0,
+      "last_at": "2026-12-26T08:47:23.959Z"
     }
   },
   "log": [
@@ -7890,9 +7899,16 @@
       "id": "BRM-180",
       "action": "team severity → medium",
       "ok": true
+    },
+    {
+      "at": "2026-12-26T09:02:19.832Z",
+      "id": "BRM-193",
+      "action": "file",
+      "ok": true,
+      "detail": "#4368347 as nightjar (pro)"
     }
   ],
-  "last_arrival_at": "2026-12-26T04:23:13.280Z",
+  "last_arrival_at": "2026-12-26T08:47:23.959Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
