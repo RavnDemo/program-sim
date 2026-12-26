@@ -7847,6 +7847,13 @@
       "action": "file",
       "ok": false,
       "detail": "GET /hackers/programs/bramble_market_h1b/weaknesses?page[size]=100 → 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
+    },
+    {
+      "at": "2026-12-26T05:31:11.302Z",
+      "id": "BRM-192",
+      "action": "file",
+      "ok": false,
+      "detail": "GET /hackers/programs/bramble_market_h1b/weaknesses?page[size]=100 → 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
     }
   ],
   "last_arrival_at": "2026-12-26T00:00:10.102Z",
