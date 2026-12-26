@@ -1774,11 +1774,9 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 2,
-      "last_at": "2026-12-25T20:53:57.870Z",
-      "failures": 5,
-      "last_error": "POST /reports/4358767/state_changes → 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal",
-      "retry_after": "2026-12-26T08:46:00.576Z"
+      "next_step": 4,
+      "last_at": "2026-12-26T01:03:57.870Z",
+      "failures": 0
     },
     "BRM-181": {
       "report_id": "4359431",
@@ -7879,6 +7877,18 @@
       "at": "2026-12-26T06:16:30.434Z",
       "id": "BRM-183",
       "action": "team state → not-applicable",
+      "ok": true
+    },
+    {
+      "at": "2026-12-26T08:47:11.127Z",
+      "id": "BRM-180",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-26T08:47:11.127Z",
+      "id": "BRM-180",
+      "action": "team severity → medium",
       "ok": true
     }
   ],
