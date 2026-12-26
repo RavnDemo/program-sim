@@ -1468,8 +1468,8 @@
       "speed": 1,
       "lag": 3,
       "as": "nightjar",
-      "next_step": 1,
-      "last_at": "2026-12-23T02:35:36.806Z",
+      "next_step": 2,
+      "last_at": "2026-12-26T02:35:36.806Z",
       "failures": 0
     },
     "BRM-151": {
@@ -1776,9 +1776,9 @@
       "as": "nightjar",
       "next_step": 2,
       "last_at": "2026-12-25T20:53:57.870Z",
-      "failures": 3,
+      "failures": 4,
       "last_error": "POST /reports/4358767/state_changes → 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal",
-      "retry_after": "2026-12-26T02:45:26.134Z"
+      "retry_after": "2026-12-26T04:45:36.196Z"
     },
     "BRM-181": {
       "report_id": "4359431",
@@ -1807,9 +1807,9 @@
       "as": "quillfeather",
       "next_step": 0,
       "last_at": "2026-12-25T02:27:54.811Z",
-      "failures": 1,
+      "failures": 2,
       "last_error": "POST /reports/4360438/state_changes → 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal",
-      "retry_after": "2026-12-26T02:45:32.763Z"
+      "retry_after": "2026-12-26T03:15:36.196Z"
     },
     "BRM-184": {
       "report_id": "4361154",
@@ -7753,6 +7753,27 @@
       "action": "team state → not-applicable",
       "ok": false,
       "detail": "POST /reports/4360438/state_changes → 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
+    },
+    {
+      "at": "2026-12-26T02:45:36.196Z",
+      "id": "BRM-180",
+      "action": "team state → triaged",
+      "ok": false,
+      "detail": "POST /reports/4358767/state_changes → 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
+    },
+    {
+      "at": "2026-12-26T02:45:36.196Z",
+      "id": "BRM-183",
+      "action": "team state → not-applicable",
+      "ok": false,
+      "detail": "POST /reports/4360438/state_changes → 403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
+    },
+    {
+      "at": "2026-12-26T02:45:36.196Z",
+      "id": "BRM-150",
+      "action": "reporter comment",
+      "ok": true,
+      "detail": "skipped: Hacker API cannot comment"
     }
   ],
   "last_arrival_at": "2026-12-26T00:00:10.102Z",
