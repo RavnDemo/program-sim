@@ -2014,6 +2014,15 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2026-12-27T14:10:53.834Z"
+    },
+    "BRM-204": {
+      "report_id": "4376612",
+      "filed_at": "2026-12-27T14:52:24.654Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "slopstorm",
+      "next_step": 0,
+      "last_at": "2026-12-27T14:52:24.654Z"
     }
   },
   "log": [
@@ -8355,9 +8364,16 @@
       "id": "BRM-175",
       "action": "team state → resolved",
       "ok": true
+    },
+    {
+      "at": "2026-12-27T15:01:24.717Z",
+      "id": "BRM-204",
+      "action": "file",
+      "ok": true,
+      "detail": "#4376612 as slopstorm (slop2)"
     }
   ],
-  "last_arrival_at": "2026-12-27T14:10:53.834Z",
+  "last_arrival_at": "2026-12-27T14:52:24.654Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
