@@ -1854,8 +1854,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 2,
-      "last_at": "2026-12-25T16:53:25.761Z",
+      "next_step": 3,
+      "last_at": "2026-12-27T16:53:25.761Z",
       "failures": 0
     },
     "BRM-188": {
@@ -8417,6 +8417,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4377026 as slopstorm (slop2)"
+    },
+    {
+      "at": "2026-12-27T17:02:17.267Z",
+      "id": "BRM-187",
+      "action": "reporter comment",
+      "ok": true,
+      "detail": "skipped: Hacker API cannot comment"
     }
   ],
   "last_arrival_at": "2026-12-27T16:18:48.800Z",
