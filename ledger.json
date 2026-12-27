@@ -2053,9 +2053,18 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 1,
-      "last_at": "2026-12-27T17:17:12.125Z",
+      "next_step": 4,
+      "last_at": "2026-12-27T18:02:12.125Z",
       "failures": 0
+    },
+    "BRM-208": {
+      "report_id": "4377454",
+      "filed_at": "2026-12-27T17:49:42.952Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "nightjar",
+      "next_step": 0,
+      "last_at": "2026-12-27T17:49:42.952Z"
     }
   },
   "log": [
@@ -8463,9 +8472,35 @@
       "id": "BRM-195",
       "action": "team state → not-applicable",
       "ok": true
+    },
+    {
+      "at": "2026-12-27T18:02:43.980Z",
+      "id": "BRM-208",
+      "action": "file",
+      "ok": true,
+      "detail": "#4377454 as nightjar (pro)"
+    },
+    {
+      "at": "2026-12-27T18:02:43.980Z",
+      "id": "BRM-207",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48141446"
+    },
+    {
+      "at": "2026-12-27T18:02:43.980Z",
+      "id": "BRM-207",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-27T18:02:43.980Z",
+      "id": "BRM-207",
+      "action": "team severity → low",
+      "ok": true
     }
   ],
-  "last_arrival_at": "2026-12-27T17:03:42.125Z",
+  "last_arrival_at": "2026-12-27T17:49:42.952Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
