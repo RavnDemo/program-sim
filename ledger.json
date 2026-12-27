@@ -1968,6 +1968,24 @@
       "last_at": "2026-12-27T08:05:09.880Z",
       "failures": 0,
       "done": true
+    },
+    "BRM-199": {
+      "report_id": "4375991",
+      "filed_at": "2026-12-27T11:36:05.569Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2026-12-27T11:36:05.569Z"
+    },
+    "BRM-200": {
+      "report_id": "4375992",
+      "filed_at": "2026-12-27T12:13:06.383Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2026-12-27T12:13:06.383Z"
     }
   },
   "log": [
@@ -8261,9 +8279,23 @@
       "id": "BRM-197",
       "action": "team severity → low",
       "ok": true
+    },
+    {
+      "at": "2026-12-27T13:00:20.736Z",
+      "id": "BRM-199",
+      "action": "file",
+      "ok": true,
+      "detail": "#4375991 as quillfeather"
+    },
+    {
+      "at": "2026-12-27T13:00:20.736Z",
+      "id": "BRM-200",
+      "action": "file",
+      "ok": true,
+      "detail": "#4375992 as quillfeather (beginner)"
     }
   ],
-  "last_arrival_at": "2026-12-27T07:05:09.880Z",
+  "last_arrival_at": "2026-12-27T12:13:06.383Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
