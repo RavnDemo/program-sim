@@ -1792,8 +1792,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 2,
-      "last_at": "2026-12-27T04:26:24.352Z",
+      "next_step": 3,
+      "last_at": "2026-12-27T05:26:24.352Z",
       "failures": 0
     },
     "BRM-182": {
@@ -8172,6 +8172,12 @@
       "at": "2026-12-27T04:48:52.627Z",
       "id": "BRM-192",
       "action": "team state → duplicate",
+      "ok": true
+    },
+    {
+      "at": "2026-12-27T05:34:04.369Z",
+      "id": "BRM-181",
+      "action": "team state → triaged",
       "ok": true
     }
   ],
