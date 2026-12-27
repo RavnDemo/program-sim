@@ -1844,8 +1844,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 4,
-      "last_at": "2026-12-25T15:28:44.276Z",
+      "next_step": 5,
+      "last_at": "2026-12-27T15:28:44.276Z",
       "failures": 0
     },
     "BRM-187": {
@@ -8378,6 +8378,12 @@
       "at": "2026-12-27T15:16:39.304Z",
       "id": "BRM-204",
       "action": "team state → spam",
+      "ok": true
+    },
+    {
+      "at": "2026-12-27T15:31:46.424Z",
+      "id": "BRM-186",
+      "action": "team state → resolved",
       "ok": true
     }
   ],
