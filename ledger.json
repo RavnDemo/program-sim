@@ -2130,6 +2130,15 @@
       "as": "nightjar",
       "next_step": 0,
       "last_at": "2026-12-27T22:13:28.353Z"
+    },
+    "BRM-215": {
+      "report_id": "4378839",
+      "filed_at": "2026-12-27T23:00:37.273Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "slopstorm",
+      "next_step": 0,
+      "last_at": "2026-12-27T23:00:37.273Z"
     }
   },
   "log": [
@@ -8710,9 +8719,16 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 48150180"
+    },
+    {
+      "at": "2026-12-27T23:06:26.829Z",
+      "id": "BRM-215",
+      "action": "file",
+      "ok": true,
+      "detail": "#4378839 as slopstorm"
     }
   ],
-  "last_arrival_at": "2026-12-27T22:13:28.353Z",
+  "last_arrival_at": "2026-12-27T23:00:37.273Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
