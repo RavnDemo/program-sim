@@ -42,6 +42,15 @@
       "next_step": 2,
       "last_at": "2026-12-26T12:11:43.127Z",
       "failures": 0
+    },
+    "SDK-005": {
+      "report_id": "GHSA-5rhv-q52x-48p5",
+      "filed_at": "2026-12-27T15:19:38.804Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "demo",
+      "next_step": 0,
+      "last_at": "2026-12-27T15:19:38.804Z"
     }
   },
   "log": [
@@ -125,7 +134,14 @@
       "id": "SDK-004",
       "action": "team severity → medium",
       "ok": true
+    },
+    {
+      "at": "2026-12-27T17:05:19.435Z",
+      "id": "SDK-005",
+      "action": "file",
+      "ok": true,
+      "detail": "#GHSA-5rhv-q52x-48p5 as demo (pro)"
     }
   ],
-  "last_arrival_at": "2026-12-26T04:01:43.127Z"
+  "last_arrival_at": "2026-12-27T15:19:38.804Z"
 }
