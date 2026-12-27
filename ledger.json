@@ -2034,6 +2034,15 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2026-12-27T15:35:02.976Z"
+    },
+    "BRM-206": {
+      "report_id": "4377026",
+      "filed_at": "2026-12-27T16:18:48.800Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "slopstorm",
+      "next_step": 0,
+      "last_at": "2026-12-27T16:18:48.800Z"
     }
   },
   "log": [
@@ -8401,9 +8410,16 @@
       "action": "file",
       "ok": true,
       "detail": "#4376836 as slopstorm (slop2)"
+    },
+    {
+      "at": "2026-12-27T16:32:04.693Z",
+      "id": "BRM-206",
+      "action": "file",
+      "ok": true,
+      "detail": "#4377026 as slopstorm (slop2)"
     }
   ],
-  "last_arrival_at": "2026-12-27T15:35:02.976Z",
+  "last_arrival_at": "2026-12-27T16:18:48.800Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
