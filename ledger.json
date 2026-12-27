@@ -1731,9 +1731,10 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 5,
-      "last_at": "2026-12-27T14:45:19.613Z",
-      "failures": 0
+      "next_step": 6,
+      "last_at": "2026-12-27T21:57:19.613Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-176": {
       "report_id": "4353604",
@@ -8663,6 +8664,13 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 48148878"
+    },
+    {
+      "at": "2026-12-27T22:06:00.628Z",
+      "id": "BRM-175",
+      "action": "team bounty $3000",
+      "ok": true,
+      "detail": "skipped: bounties disabled in config/cadence.yml ($3000)"
     }
   ],
   "last_arrival_at": "2026-12-27T21:25:11.931Z",
