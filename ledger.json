@@ -1823,8 +1823,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 3,
-      "last_at": "2026-12-27T06:55:58.801Z",
+      "next_step": 4,
+      "last_at": "2026-12-27T07:05:58.801Z",
       "failures": 0
     },
     "BRM-185": {
@@ -1956,6 +1956,15 @@
       "next_step": 1,
       "last_at": "2026-12-27T03:20:21.693Z",
       "failures": 0
+    },
+    "BRM-198": {
+      "report_id": "4374583",
+      "filed_at": "2026-12-27T07:05:09.880Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "slopstorm",
+      "next_step": 0,
+      "last_at": "2026-12-27T07:05:09.880Z"
     }
   },
   "log": [
@@ -8205,9 +8214,22 @@
       "id": "BRM-184",
       "action": "team state → triaged",
       "ok": true
+    },
+    {
+      "at": "2026-12-27T07:20:01.694Z",
+      "id": "BRM-198",
+      "action": "file",
+      "ok": true,
+      "detail": "#4374583 as slopstorm (slop2)"
+    },
+    {
+      "at": "2026-12-27T07:20:01.694Z",
+      "id": "BRM-184",
+      "action": "team severity → low",
+      "ok": true
     }
   ],
-  "last_arrival_at": "2026-12-27T02:35:21.693Z",
+  "last_arrival_at": "2026-12-27T07:05:09.880Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
