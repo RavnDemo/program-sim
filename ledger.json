@@ -1792,8 +1792,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-26T22:26:24.352Z",
+      "next_step": 2,
+      "last_at": "2026-12-27T04:26:24.352Z",
       "failures": 0
     },
     "BRM-182": {
@@ -1904,8 +1904,9 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-26T04:23:13.280Z"
+      "next_step": 1,
+      "last_at": "2026-12-27T04:23:13.280Z",
+      "failures": 0
     },
     "BRM-193": {
       "report_id": "4368347",
@@ -8143,6 +8144,20 @@
       "id": "BRM-136",
       "action": "team state → informative",
       "ok": true
+    },
+    {
+      "at": "2026-12-27T04:33:44.847Z",
+      "id": "BRM-192",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48115860"
+    },
+    {
+      "at": "2026-12-27T04:33:44.847Z",
+      "id": "BRM-181",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48115863"
     }
   ],
   "last_arrival_at": "2026-12-27T02:35:21.693Z",
