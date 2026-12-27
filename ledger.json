@@ -1942,6 +1942,15 @@
       "as": "nightjar",
       "next_step": 0,
       "last_at": "2026-12-26T22:06:41.007Z"
+    },
+    "BRM-197": {
+      "report_id": "4373553",
+      "filed_at": "2026-12-27T02:35:21.693Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "nightjar",
+      "next_step": 0,
+      "last_at": "2026-12-27T02:35:21.693Z"
     }
   },
   "log": [
@@ -8112,9 +8121,16 @@
       "id": "BRM-137",
       "action": "team state → informative",
       "ok": true
+    },
+    {
+      "at": "2026-12-27T02:48:12.607Z",
+      "id": "BRM-197",
+      "action": "file",
+      "ok": true,
+      "detail": "#4373553 as nightjar (pro)"
     }
   ],
-  "last_arrival_at": "2026-12-26T22:06:41.007Z",
+  "last_arrival_at": "2026-12-27T02:35:21.693Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
