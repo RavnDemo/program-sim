@@ -2094,8 +2094,9 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 0,
-      "last_at": "2026-12-27T20:03:16.609Z"
+      "next_step": 1,
+      "last_at": "2026-12-27T20:16:46.609Z",
+      "failures": 0
     }
   },
   "log": [
@@ -8569,6 +8570,13 @@
       "id": "BRM-210",
       "action": "team state → duplicate",
       "ok": true
+    },
+    {
+      "at": "2026-12-27T20:19:50.502Z",
+      "id": "BRM-211",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48145967"
     }
   ],
   "last_arrival_at": "2026-12-27T20:03:16.609Z",
