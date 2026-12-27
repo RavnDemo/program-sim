@@ -1575,8 +1575,9 @@
       "speed": 1,
       "lag": 3,
       "as": "nightjar",
-      "next_step": 0,
-      "last_at": "2026-12-21T21:45:52.532Z"
+      "next_step": 1,
+      "last_at": "2026-12-27T21:45:52.532Z",
+      "failures": 0
     },
     "BRM-161": {
       "report_id": "4338744",
@@ -8655,6 +8656,13 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 48148372"
+    },
+    {
+      "at": "2026-12-27T21:50:54.171Z",
+      "id": "BRM-160",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48148878"
     }
   ],
   "last_arrival_at": "2026-12-27T21:25:11.931Z",
