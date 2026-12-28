@@ -2043,8 +2043,10 @@
       "speed": 1,
       "lag": 0.3,
       "as": "slopstorm",
-      "next_step": 0,
-      "last_at": "2026-12-27T15:35:02.976Z"
+      "next_step": 1,
+      "last_at": "2026-12-28T05:59:02.976Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-206": {
       "report_id": "4377026",
@@ -9072,6 +9074,12 @@
       "action": "file",
       "ok": true,
       "detail": "#4380436 as slopstorm"
+    },
+    {
+      "at": "2026-12-28T06:01:10.802Z",
+      "id": "BRM-205",
+      "action": "team state → not-applicable",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-28T05:35:51.028Z",
