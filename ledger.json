@@ -2070,8 +2070,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 1,
-      "last_at": "2026-12-28T01:01:42.952Z",
+      "next_step": 2,
+      "last_at": "2026-12-28T01:10:42.952Z",
       "failures": 0
     },
     "BRM-209": {
@@ -8818,6 +8818,13 @@
       "id": "BRM-180",
       "action": "team state → resolved",
       "ok": true
+    },
+    {
+      "at": "2026-12-28T01:23:00.696Z",
+      "id": "BRM-208",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48154835"
     }
   ],
   "last_arrival_at": "2026-12-28T00:31:32.609Z",
