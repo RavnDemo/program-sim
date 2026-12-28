@@ -2002,8 +2002,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 2,
-      "last_at": "2026-12-28T05:03:14.698Z",
+      "next_step": 3,
+      "last_at": "2026-12-28T06:15:14.698Z",
       "failures": 0
     },
     "BRM-202": {
@@ -2144,8 +2144,10 @@
       "speed": 1,
       "lag": 0.3,
       "as": "slopstorm",
-      "next_step": 0,
-      "last_at": "2026-12-27T23:00:37.273Z"
+      "next_step": 1,
+      "last_at": "2026-12-28T06:12:37.273Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-216": {
       "report_id": "4379039",
@@ -9079,6 +9081,18 @@
       "at": "2026-12-28T06:01:10.802Z",
       "id": "BRM-205",
       "action": "team state → not-applicable",
+      "ok": true
+    },
+    {
+      "at": "2026-12-28T06:16:16.844Z",
+      "id": "BRM-215",
+      "action": "team state → not-applicable",
+      "ok": true
+    },
+    {
+      "at": "2026-12-28T06:16:16.844Z",
+      "id": "BRM-201",
+      "action": "team state → triaged",
       "ok": true
     }
   ],
