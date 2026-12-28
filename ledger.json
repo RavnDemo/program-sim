@@ -2002,8 +2002,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 3,
-      "last_at": "2026-12-28T06:15:14.698Z",
+      "next_step": 5,
+      "last_at": "2026-12-28T06:22:44.698Z",
       "failures": 0
     },
     "BRM-202": {
@@ -2125,8 +2125,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 2,
-      "last_at": "2026-12-28T05:13:11.931Z",
+      "next_step": 4,
+      "last_at": "2026-12-28T06:28:11.931Z",
       "failures": 0
     },
     "BRM-214": {
@@ -2224,6 +2224,15 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2026-12-28T05:35:51.028Z"
+    },
+    "BRM-224": {
+      "report_id": "4380597",
+      "filed_at": "2026-12-28T06:21:53.038Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2026-12-28T06:21:53.038Z"
     }
   },
   "log": [
@@ -9094,9 +9103,41 @@
       "id": "BRM-201",
       "action": "team state → triaged",
       "ok": true
+    },
+    {
+      "at": "2026-12-28T06:31:25.677Z",
+      "id": "BRM-224",
+      "action": "file",
+      "ok": true,
+      "detail": "#4380597 as quillfeather"
+    },
+    {
+      "at": "2026-12-28T06:31:25.677Z",
+      "id": "BRM-201",
+      "action": "team severity → medium",
+      "ok": true
+    },
+    {
+      "at": "2026-12-28T06:31:25.677Z",
+      "id": "BRM-201",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48162981"
+    },
+    {
+      "at": "2026-12-28T06:31:25.677Z",
+      "id": "BRM-213",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-28T06:31:25.677Z",
+      "id": "BRM-213",
+      "action": "team severity → low",
+      "ok": true
     }
   ],
-  "last_arrival_at": "2026-12-28T05:35:51.028Z",
+  "last_arrival_at": "2026-12-28T06:21:53.038Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
