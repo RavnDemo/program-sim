@@ -2071,8 +2071,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 3,
-      "last_at": "2026-12-28T02:22:42.952Z",
+      "next_step": 4,
+      "last_at": "2026-12-28T02:25:42.952Z",
       "failures": 0
     },
     "BRM-209": {
@@ -8882,6 +8882,12 @@
       "at": "2026-12-28T02:23:26.231Z",
       "id": "BRM-208",
       "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-28T02:38:41.399Z",
+      "id": "BRM-208",
+      "action": "team severity → high",
       "ok": true
     }
   ],
