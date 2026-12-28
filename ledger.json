@@ -2244,9 +2244,10 @@
       "speed": 1,
       "lag": 1,
       "as": "slopstorm",
-      "next_step": 1,
-      "last_at": "2026-12-28T09:09:02.550Z",
-      "failures": 0
+      "next_step": 2,
+      "last_at": "2026-12-28T09:24:02.550Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-226": {
       "report_id": "4380936",
@@ -9227,6 +9228,12 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 48168583"
+    },
+    {
+      "at": "2026-12-28T09:32:48.707Z",
+      "id": "BRM-225",
+      "action": "team state → duplicate",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-28T08:37:44.066Z",
