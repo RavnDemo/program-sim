@@ -2175,8 +2175,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 5,
-      "last_at": "2026-12-28T03:16:49.037Z",
+      "next_step": 6,
+      "last_at": "2026-12-28T10:28:49.037Z",
       "failures": 0
     },
     "BRM-219": {
@@ -9250,6 +9250,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4381382 as quillfeather (dup-filer)"
+    },
+    {
+      "at": "2026-12-28T10:33:06.529Z",
+      "id": "BRM-218",
+      "action": "reporter comment",
+      "ok": true,
+      "detail": "skipped: Hacker API cannot comment"
     }
   ],
   "last_arrival_at": "2026-12-28T09:37:16.096Z",
