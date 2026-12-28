@@ -2168,8 +2168,9 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-28T01:24:19.037Z"
+      "next_step": 2,
+      "last_at": "2026-12-28T03:03:19.037Z",
+      "failures": 0
     },
     "BRM-219": {
       "report_id": "4379665",
@@ -2177,9 +2178,18 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 1,
-      "last_at": "2026-12-28T02:51:57.964Z",
+      "next_step": 2,
+      "last_at": "2026-12-28T03:00:57.964Z",
       "failures": 0
+    },
+    "BRM-220": {
+      "report_id": "4379859",
+      "filed_at": "2026-12-28T03:06:29.981Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "nightjar",
+      "next_step": 0,
+      "last_at": "2026-12-28T03:06:29.981Z"
     }
   },
   "log": [
@@ -8904,9 +8914,37 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 48157175"
+    },
+    {
+      "at": "2026-12-28T03:08:55.629Z",
+      "id": "BRM-220",
+      "action": "file",
+      "ok": true,
+      "detail": "#4379859 as nightjar"
+    },
+    {
+      "at": "2026-12-28T03:08:55.629Z",
+      "id": "BRM-218",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48157650"
+    },
+    {
+      "at": "2026-12-28T03:08:55.629Z",
+      "id": "BRM-219",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48157656"
+    },
+    {
+      "at": "2026-12-28T03:08:55.629Z",
+      "id": "BRM-218",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48157658"
     }
   ],
-  "last_arrival_at": "2026-12-28T02:15:57.964Z",
+  "last_arrival_at": "2026-12-28T03:06:29.981Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
