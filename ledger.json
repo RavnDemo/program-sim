@@ -2002,8 +2002,9 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-27T12:51:14.698Z"
+      "next_step": 1,
+      "last_at": "2026-12-28T03:15:14.698Z",
+      "failures": 0
     },
     "BRM-202": {
       "report_id": "4376120",
@@ -2168,8 +2169,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 2,
-      "last_at": "2026-12-28T03:03:19.037Z",
+      "next_step": 5,
+      "last_at": "2026-12-28T03:16:49.037Z",
       "failures": 0
     },
     "BRM-219": {
@@ -2178,8 +2179,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 2,
-      "last_at": "2026-12-28T03:00:57.964Z",
+      "next_step": 4,
+      "last_at": "2026-12-28T03:21:57.964Z",
       "failures": 0
     },
     "BRM-220": {
@@ -8942,6 +8943,44 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 48157658"
+    },
+    {
+      "at": "2026-12-28T03:24:19.287Z",
+      "id": "BRM-218",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-28T03:24:19.287Z",
+      "id": "BRM-218",
+      "action": "team severity → high",
+      "ok": true
+    },
+    {
+      "at": "2026-12-28T03:24:19.287Z",
+      "id": "BRM-201",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48158087"
+    },
+    {
+      "at": "2026-12-28T03:24:19.287Z",
+      "id": "BRM-218",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48158089"
+    },
+    {
+      "at": "2026-12-28T03:24:19.287Z",
+      "id": "BRM-219",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-28T03:24:19.287Z",
+      "id": "BRM-219",
+      "action": "team severity → medium",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-28T03:06:29.981Z",
