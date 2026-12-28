@@ -2262,8 +2262,8 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 3,
-      "last_at": "2026-12-28T19:12:49.557Z",
+      "next_step": 4,
+      "last_at": "2026-12-28T19:22:49.557Z",
       "failures": 0
     },
     "BRM-227": {
@@ -2369,6 +2369,15 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2026-12-28T18:38:46.607Z"
+    },
+    "BRM-238": {
+      "report_id": "4384312",
+      "filed_at": "2026-12-28T19:27:04.212Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "nightjar",
+      "next_step": 0,
+      "last_at": "2026-12-28T19:27:04.212Z"
     }
   },
   "log": [
@@ -9587,9 +9596,22 @@
       "id": "BRM-235",
       "action": "team severity → low",
       "ok": true
+    },
+    {
+      "at": "2026-12-28T19:37:24.475Z",
+      "id": "BRM-238",
+      "action": "file",
+      "ok": true,
+      "detail": "#4384312 as nightjar (pro)"
+    },
+    {
+      "at": "2026-12-28T19:37:24.475Z",
+      "id": "BRM-226",
+      "action": "team severity → high",
+      "ok": true
     }
   ],
-  "last_arrival_at": "2026-12-28T18:38:46.607Z",
+  "last_arrival_at": "2026-12-28T19:27:04.212Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
