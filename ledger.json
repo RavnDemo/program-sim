@@ -2159,6 +2159,15 @@
       "next_step": 2,
       "last_at": "2026-12-28T00:54:02.609Z",
       "failures": 0
+    },
+    "BRM-218": {
+      "report_id": "4379492",
+      "filed_at": "2026-12-28T01:24:19.037Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2026-12-28T01:24:19.037Z"
     }
   },
   "log": [
@@ -8825,9 +8834,16 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 48154835"
+    },
+    {
+      "at": "2026-12-28T01:38:06.540Z",
+      "id": "BRM-218",
+      "action": "file",
+      "ok": true,
+      "detail": "#4379492 as quillfeather (dup-filer)"
     }
   ],
-  "last_arrival_at": "2026-12-28T00:31:32.609Z",
+  "last_arrival_at": "2026-12-28T01:24:19.037Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
