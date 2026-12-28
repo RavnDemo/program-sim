@@ -2232,8 +2232,9 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-28T06:21:53.038Z"
+      "next_step": 1,
+      "last_at": "2026-12-28T08:21:53.038Z",
+      "failures": 0
     },
     "BRM-225": {
       "report_id": "4380742",
@@ -9187,6 +9188,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4380936 as nightjar (pro)"
+    },
+    {
+      "at": "2026-12-28T08:32:29.504Z",
+      "id": "BRM-224",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48166989"
     }
   ],
   "last_arrival_at": "2026-12-28T07:52:49.557Z",
