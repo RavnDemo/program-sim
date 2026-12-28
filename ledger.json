@@ -1754,9 +1754,10 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 6,
-      "last_at": "2026-12-28T14:59:51.766Z",
-      "failures": 0
+      "next_step": 7,
+      "last_at": "2026-12-28T15:17:51.766Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-178": {
       "report_id": "4356389",
@@ -1848,8 +1849,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 5,
-      "last_at": "2026-12-27T15:28:44.276Z",
+      "next_step": 6,
+      "last_at": "2026-12-28T15:28:44.276Z",
       "failures": 0
     },
     "BRM-187": {
@@ -2139,8 +2140,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 2,
-      "last_at": "2026-12-28T14:25:28.353Z",
+      "next_step": 4,
+      "last_at": "2026-12-28T15:40:28.353Z",
       "failures": 0
     },
     "BRM-215": {
@@ -2309,6 +2310,26 @@
       "as": "quillfeather",
       "next_step": 0,
       "last_at": "2026-12-28T12:31:23.362Z"
+    },
+    "BRM-232": {
+      "report_id": "4383188",
+      "filed_at": "2026-12-28T13:30:55.984Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "slopstorm",
+      "next_step": 1,
+      "last_at": "2026-12-28T14:42:55.984Z",
+      "failures": 0,
+      "done": true
+    },
+    "BRM-233": {
+      "report_id": "4383189",
+      "filed_at": "2026-12-28T14:29:21.104Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2026-12-28T14:29:21.104Z"
     }
   },
   "log": [
@@ -9383,9 +9404,55 @@
       "id": "BRM-189",
       "action": "team state → informative",
       "ok": true
+    },
+    {
+      "at": "2026-12-28T16:35:31.541Z",
+      "id": "BRM-232",
+      "action": "file",
+      "ok": true,
+      "detail": "#4383188 as slopstorm"
+    },
+    {
+      "at": "2026-12-28T16:35:31.541Z",
+      "id": "BRM-233",
+      "action": "file",
+      "ok": true,
+      "detail": "#4383189 as quillfeather (beginner)"
+    },
+    {
+      "at": "2026-12-28T16:35:31.541Z",
+      "id": "BRM-232",
+      "action": "team state → informative",
+      "ok": true
+    },
+    {
+      "at": "2026-12-28T16:35:31.541Z",
+      "id": "BRM-177",
+      "action": "team bounty $500",
+      "ok": true,
+      "detail": "skipped: bounties disabled in config/cadence.yml ($500)"
+    },
+    {
+      "at": "2026-12-28T16:35:31.541Z",
+      "id": "BRM-186",
+      "action": "team bounty $3000",
+      "ok": true,
+      "detail": "skipped: bounties disabled in config/cadence.yml ($3000)"
+    },
+    {
+      "at": "2026-12-28T16:35:31.541Z",
+      "id": "BRM-214",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-28T16:35:31.541Z",
+      "id": "BRM-214",
+      "action": "team severity → high",
+      "ok": true
     }
   ],
-  "last_arrival_at": "2026-12-28T12:31:23.362Z",
+  "last_arrival_at": "2026-12-28T14:29:21.104Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
