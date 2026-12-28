@@ -2012,8 +2012,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-27T20:42:30.515Z",
+      "next_step": 2,
+      "last_at": "2026-12-28T11:06:30.515Z",
       "failures": 0
     },
     "BRM-203": {
@@ -2195,8 +2195,8 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 1,
-      "last_at": "2026-12-28T05:06:29.981Z",
+      "next_step": 2,
+      "last_at": "2026-12-28T11:06:29.981Z",
       "failures": 0
     },
     "BRM-221": {
@@ -9273,6 +9273,20 @@
       "action": "file",
       "ok": true,
       "detail": "#4381655 as quillfeather (dup-filer)"
+    },
+    {
+      "at": "2026-12-28T11:18:19.939Z",
+      "id": "BRM-220",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48173272"
+    },
+    {
+      "at": "2026-12-28T11:18:19.939Z",
+      "id": "BRM-202",
+      "action": "reporter comment",
+      "ok": true,
+      "detail": "skipped: Hacker API cannot comment"
     }
   ],
   "last_arrival_at": "2026-12-28T10:37:55.627Z",
