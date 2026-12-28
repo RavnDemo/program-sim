@@ -2350,6 +2350,15 @@
       "next_step": 1,
       "last_at": "2026-12-28T17:07:48.852Z",
       "failures": 0
+    },
+    "BRM-236": {
+      "report_id": "4383579",
+      "filed_at": "2026-12-28T17:35:51.480Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2026-12-28T17:35:51.480Z"
     }
   },
   "log": [
@@ -9497,9 +9506,16 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 48188360"
+    },
+    {
+      "at": "2026-12-28T17:36:17.614Z",
+      "id": "BRM-236",
+      "action": "file",
+      "ok": true,
+      "detail": "#4383579 as quillfeather"
     }
   ],
-  "last_arrival_at": "2026-12-28T16:31:48.852Z",
+  "last_arrival_at": "2026-12-28T17:35:51.480Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
