@@ -1754,8 +1754,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 5,
-      "last_at": "2026-12-25T00:35:51.766Z",
+      "next_step": 6,
+      "last_at": "2026-12-28T14:59:51.766Z",
       "failures": 0
     },
     "BRM-178": {
@@ -1879,8 +1879,10 @@
       "speed": 1,
       "lag": 1,
       "as": "slopstorm",
-      "next_step": 0,
-      "last_at": "2026-12-25T15:17:26.252Z"
+      "next_step": 1,
+      "last_at": "2026-12-28T15:17:26.252Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-190": {
       "report_id": "4365465",
@@ -1984,8 +1986,10 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-27T11:36:05.569Z"
+      "next_step": 1,
+      "last_at": "2026-12-28T11:36:05.569Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-200": {
       "report_id": "4375992",
@@ -2135,8 +2139,9 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 0,
-      "last_at": "2026-12-27T22:13:28.353Z"
+      "next_step": 2,
+      "last_at": "2026-12-28T14:25:28.353Z",
+      "failures": 0
     },
     "BRM-215": {
       "report_id": "4378839",
@@ -2195,8 +2200,8 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 3,
-      "last_at": "2026-12-28T11:26:29.981Z",
+      "next_step": 4,
+      "last_at": "2026-12-28T11:36:29.981Z",
       "failures": 0
     },
     "BRM-221": {
@@ -2225,8 +2230,9 @@
       "speed": 1,
       "lag": 1,
       "as": "slopstorm",
-      "next_step": 0,
-      "last_at": "2026-12-28T05:35:51.028Z"
+      "next_step": 1,
+      "last_at": "2026-12-28T11:35:51.028Z",
+      "failures": 0
     },
     "BRM-224": {
       "report_id": "4380597",
@@ -2255,8 +2261,9 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 0,
-      "last_at": "2026-12-28T07:52:49.557Z"
+      "next_step": 1,
+      "last_at": "2026-12-28T12:52:49.557Z",
+      "failures": 0
     },
     "BRM-227": {
       "report_id": "4381103",
@@ -2284,6 +2291,24 @@
       "as": "quillfeather",
       "next_step": 0,
       "last_at": "2026-12-28T10:37:55.627Z"
+    },
+    "BRM-230": {
+      "report_id": "4383082",
+      "filed_at": "2026-12-28T11:35:13.245Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2026-12-28T11:35:13.245Z"
+    },
+    "BRM-231": {
+      "report_id": "4383083",
+      "filed_at": "2026-12-28T12:31:23.362Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2026-12-28T12:31:23.362Z"
     }
   },
   "log": [
@@ -9293,9 +9318,74 @@
       "id": "BRM-220",
       "action": "team state → triaged",
       "ok": true
+    },
+    {
+      "at": "2026-12-28T16:19:49.472Z",
+      "id": "BRM-230",
+      "action": "file",
+      "ok": true,
+      "detail": "#4383082 as quillfeather (beginner)"
+    },
+    {
+      "at": "2026-12-28T16:19:49.472Z",
+      "id": "BRM-231",
+      "action": "file",
+      "ok": true,
+      "detail": "#4383083 as quillfeather (dup-filer)"
+    },
+    {
+      "at": "2026-12-28T16:19:49.472Z",
+      "id": "BRM-223",
+      "action": "team state → needs-more-info",
+      "ok": true
+    },
+    {
+      "at": "2026-12-28T16:19:49.472Z",
+      "id": "BRM-199",
+      "action": "team state → not-applicable",
+      "ok": true
+    },
+    {
+      "at": "2026-12-28T16:19:49.472Z",
+      "id": "BRM-220",
+      "action": "team severity → medium",
+      "ok": true
+    },
+    {
+      "at": "2026-12-28T16:19:49.472Z",
+      "id": "BRM-214",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48184720"
+    },
+    {
+      "at": "2026-12-28T16:19:49.472Z",
+      "id": "BRM-226",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48184724"
+    },
+    {
+      "at": "2026-12-28T16:19:49.472Z",
+      "id": "BRM-214",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48184726"
+    },
+    {
+      "at": "2026-12-28T16:19:49.472Z",
+      "id": "BRM-177",
+      "action": "team state → resolved",
+      "ok": true
+    },
+    {
+      "at": "2026-12-28T16:19:49.472Z",
+      "id": "BRM-189",
+      "action": "team state → informative",
+      "ok": true
     }
   ],
-  "last_arrival_at": "2026-12-28T10:37:55.627Z",
+  "last_arrival_at": "2026-12-28T12:31:23.362Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
