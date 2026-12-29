@@ -2415,6 +2415,15 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2026-12-29T03:11:28.672Z"
+    },
+    "BRM-242": {
+      "report_id": "4387163",
+      "filed_at": "2026-12-29T06:41:47.103Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2026-12-29T06:41:47.103Z"
     }
   },
   "log": [
@@ -9825,9 +9834,16 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 48219502"
+    },
+    {
+      "at": "2026-12-29T06:47:52.993Z",
+      "id": "BRM-242",
+      "action": "file",
+      "ok": true,
+      "detail": "#4387163 as quillfeather (dup-filer)"
     }
   ],
-  "last_arrival_at": "2026-12-29T03:11:28.672Z",
+  "last_arrival_at": "2026-12-29T06:41:47.103Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
