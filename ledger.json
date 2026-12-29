@@ -2404,9 +2404,10 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-29T10:38:14.316Z",
-      "failures": 0
+      "next_step": 2,
+      "last_at": "2026-12-29T10:42:44.316Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-240": {
       "report_id": "4386042",
@@ -9997,6 +9998,12 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 48232506"
+    },
+    {
+      "at": "2026-12-29T10:55:28.704Z",
+      "id": "BRM-239",
+      "action": "team state → duplicate",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-29T10:13:13.035Z",
