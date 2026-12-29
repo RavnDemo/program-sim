@@ -2332,8 +2332,10 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-28T14:29:21.104Z"
+      "next_step": 2,
+      "last_at": "2026-12-29T04:57:51.104Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-234": {
       "report_id": "4383302",
@@ -9789,6 +9791,19 @@
       "at": "2026-12-29T04:02:15.977Z",
       "id": "BRM-221",
       "action": "team state → needs-more-info",
+      "ok": true
+    },
+    {
+      "at": "2026-12-29T05:02:25.583Z",
+      "id": "BRM-233",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48217578"
+    },
+    {
+      "at": "2026-12-29T05:02:25.583Z",
+      "id": "BRM-233",
+      "action": "team state → duplicate",
       "ok": true
     }
   ],
