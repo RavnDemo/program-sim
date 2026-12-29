@@ -2474,9 +2474,10 @@
       "speed": 1,
       "lag": 1,
       "as": "slopstorm",
-      "next_step": 1,
-      "last_at": "2026-12-29T22:27:15.803Z",
-      "failures": 0
+      "next_step": 2,
+      "last_at": "2026-12-29T22:42:15.803Z",
+      "failures": 0,
+      "done": true
     }
   },
   "log": [
@@ -10103,6 +10104,12 @@
       "action": "reporter comment",
       "ok": true,
       "detail": "skipped: Hacker API cannot comment"
+    },
+    {
+      "at": "2026-12-29T22:54:18.840Z",
+      "id": "BRM-246",
+      "action": "team state → duplicate",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-29T20:27:15.803Z",
