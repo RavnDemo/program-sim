@@ -2135,8 +2135,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 4,
-      "last_at": "2026-12-28T06:28:11.931Z",
+      "next_step": 5,
+      "last_at": "2026-12-29T11:16:11.931Z",
       "failures": 0
     },
     "BRM-214": {
@@ -10003,6 +10003,12 @@
       "at": "2026-12-29T10:55:28.704Z",
       "id": "BRM-239",
       "action": "team state → duplicate",
+      "ok": true
+    },
+    {
+      "at": "2026-12-29T11:25:36.537Z",
+      "id": "BRM-213",
+      "action": "team state → resolved",
       "ok": true
     }
   ],
