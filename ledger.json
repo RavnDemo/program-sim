@@ -1432,9 +1432,10 @@
       "speed": 1,
       "lag": 3,
       "as": "nightjar",
-      "next_step": 5,
-      "last_at": "2026-12-26T17:07:20.535Z",
-      "failures": 0
+      "next_step": 6,
+      "last_at": "2026-12-29T17:07:20.535Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-146": {
       "report_id": "4328661",
@@ -2455,6 +2456,15 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2026-12-29T13:36:46.456Z"
+    },
+    "BRM-245": {
+      "report_id": "4390845",
+      "filed_at": "2026-12-29T17:01:27.379Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "nightjar",
+      "next_step": 0,
+      "last_at": "2026-12-29T17:01:27.379Z"
     }
   },
   "log": [
@@ -10033,9 +10043,23 @@
       "id": "BRM-209",
       "action": "team state → informative",
       "ok": true
+    },
+    {
+      "at": "2026-12-29T17:53:10.799Z",
+      "id": "BRM-245",
+      "action": "file",
+      "ok": true,
+      "detail": "#4390845 as nightjar (pro)"
+    },
+    {
+      "at": "2026-12-29T17:53:10.799Z",
+      "id": "BRM-145",
+      "action": "team bounty $1500",
+      "ok": true,
+      "detail": "skipped: bounties disabled in config/cadence.yml ($1500)"
     }
   ],
-  "last_arrival_at": "2026-12-29T13:36:46.456Z",
+  "last_arrival_at": "2026-12-29T17:01:27.379Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
