@@ -2071,8 +2071,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 4,
-      "last_at": "2026-12-27T18:02:12.125Z",
+      "next_step": 5,
+      "last_at": "2026-12-28T22:50:12.125Z",
       "failures": 0
     },
     "BRM-208": {
@@ -2339,8 +2339,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-28T16:25:08.729Z",
+      "next_step": 2,
+      "last_at": "2026-12-28T23:37:08.729Z",
       "failures": 0
     },
     "BRM-235": {
@@ -2359,8 +2359,10 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-28T17:35:51.480Z"
+      "next_step": 2,
+      "last_at": "2026-12-29T00:52:21.480Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-237": {
       "report_id": "4384047",
@@ -2377,8 +2379,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 1,
-      "last_at": "2026-12-28T20:57:04.212Z",
+      "next_step": 4,
+      "last_at": "2026-12-28T23:06:04.212Z",
       "failures": 0
     },
     "BRM-239": {
@@ -2389,6 +2391,15 @@
       "as": "quillfeather",
       "next_step": 0,
       "last_at": "2026-12-28T20:14:14.316Z"
+    },
+    "BRM-240": {
+      "report_id": "4386042",
+      "filed_at": "2026-12-28T23:42:17.743Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2026-12-28T23:42:17.743Z"
     }
   },
   "log": [
@@ -9647,9 +9658,62 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 48201198"
+    },
+    {
+      "at": "2026-12-29T01:46:03.993Z",
+      "id": "BRM-240",
+      "action": "file",
+      "ok": true,
+      "detail": "#4386042 as quillfeather"
+    },
+    {
+      "at": "2026-12-29T01:46:03.993Z",
+      "id": "BRM-238",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48211385"
+    },
+    {
+      "at": "2026-12-29T01:46:03.993Z",
+      "id": "BRM-207",
+      "action": "reporter comment",
+      "ok": true,
+      "detail": "skipped: Hacker API cannot comment"
+    },
+    {
+      "at": "2026-12-29T01:46:03.993Z",
+      "id": "BRM-238",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-29T01:46:03.993Z",
+      "id": "BRM-238",
+      "action": "team severity → high",
+      "ok": true
+    },
+    {
+      "at": "2026-12-29T01:46:03.993Z",
+      "id": "BRM-234",
+      "action": "reporter comment",
+      "ok": true,
+      "detail": "skipped: Hacker API cannot comment"
+    },
+    {
+      "at": "2026-12-29T01:46:03.993Z",
+      "id": "BRM-236",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48211391"
+    },
+    {
+      "at": "2026-12-29T01:46:03.993Z",
+      "id": "BRM-236",
+      "action": "team state → duplicate",
+      "ok": true
     }
   ],
-  "last_arrival_at": "2026-12-28T20:14:14.316Z",
+  "last_arrival_at": "2026-12-28T23:42:17.743Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
