@@ -1969,8 +1969,8 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 4,
-      "last_at": "2026-12-27T10:30:21.693Z",
+      "next_step": 5,
+      "last_at": "2026-12-29T10:30:21.693Z",
       "failures": 0
     },
     "BRM-198": {
@@ -2310,8 +2310,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 3,
-      "last_at": "2026-12-29T10:23:13.245Z",
+      "next_step": 5,
+      "last_at": "2026-12-29T10:35:13.245Z",
       "failures": 0
     },
     "BRM-231": {
@@ -2320,8 +2320,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 5,
-      "last_at": "2026-12-29T03:17:53.362Z",
+      "next_step": 6,
+      "last_at": "2026-12-29T10:29:53.362Z",
       "failures": 0
     },
     "BRM-232": {
@@ -2404,8 +2404,9 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-28T20:14:14.316Z"
+      "next_step": 1,
+      "last_at": "2026-12-29T10:38:14.316Z",
+      "failures": 0
     },
     "BRM-240": {
       "report_id": "4386042",
@@ -9964,6 +9965,38 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 48231758"
+    },
+    {
+      "at": "2026-12-29T10:40:13.376Z",
+      "id": "BRM-231",
+      "action": "reporter comment",
+      "ok": true,
+      "detail": "skipped: Hacker API cannot comment"
+    },
+    {
+      "at": "2026-12-29T10:40:13.376Z",
+      "id": "BRM-197",
+      "action": "team state → resolved",
+      "ok": true
+    },
+    {
+      "at": "2026-12-29T10:40:13.376Z",
+      "id": "BRM-230",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-29T10:40:13.376Z",
+      "id": "BRM-230",
+      "action": "team severity → critical",
+      "ok": true
+    },
+    {
+      "at": "2026-12-29T10:40:13.376Z",
+      "id": "BRM-239",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48232506"
     }
   ],
   "last_arrival_at": "2026-12-29T10:13:13.035Z",
