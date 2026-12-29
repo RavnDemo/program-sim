@@ -50,9 +50,19 @@
       "speed": 1,
       "lag": 1,
       "as": "demo",
-      "next_step": 2,
-      "last_at": "2026-12-27T23:29:38.804Z",
-      "failures": 0
+      "next_step": 3,
+      "last_at": "2026-12-28T23:29:38.804Z",
+      "failures": 0,
+      "done": true
+    },
+    "SDK-006": {
+      "report_id": "GHSA-qp9p-xwj7-px3q",
+      "filed_at": "2026-12-29T02:30:49.472Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "demo",
+      "next_step": 0,
+      "last_at": "2026-12-29T02:30:49.472Z"
     }
   },
   "log": [
@@ -163,7 +173,21 @@
       "action": "team state → resolved",
       "ok": true,
       "detail": "state unchanged on GitHub"
+    },
+    {
+      "at": "2026-12-29T04:22:53.940Z",
+      "id": "SDK-006",
+      "action": "file",
+      "ok": true,
+      "detail": "#GHSA-qp9p-xwj7-px3q as demo (dup-filer)"
+    },
+    {
+      "at": "2026-12-29T04:22:53.940Z",
+      "id": "SDK-005",
+      "action": "team state → resolved",
+      "ok": true,
+      "detail": "state unchanged on GitHub"
     }
   ],
-  "last_arrival_at": "2026-12-27T15:19:38.804Z"
+  "last_arrival_at": "2026-12-29T02:30:49.472Z"
 }
