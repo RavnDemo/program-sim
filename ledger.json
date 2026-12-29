@@ -2464,8 +2464,9 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 0,
-      "last_at": "2026-12-29T17:01:27.379Z"
+      "next_step": 1,
+      "last_at": "2026-12-29T20:01:27.379Z",
+      "failures": 0
     }
   },
   "log": [
@@ -10065,6 +10066,12 @@
       "action": "team bounty $150",
       "ok": true,
       "detail": "skipped: bounties disabled in config/cadence.yml ($150)"
+    },
+    {
+      "at": "2026-12-29T20:08:40.577Z",
+      "id": "BRM-245",
+      "action": "team state → needs-more-info",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-29T17:01:27.379Z",
