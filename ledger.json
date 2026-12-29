@@ -2111,8 +2111,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 4,
-      "last_at": "2026-12-27T21:01:46.609Z",
+      "next_step": 5,
+      "last_at": "2026-12-29T01:49:46.609Z",
       "failures": 0
     },
     "BRM-212": {
@@ -2370,8 +2370,9 @@
       "speed": 1,
       "lag": 0.3,
       "as": "slopstorm",
-      "next_step": 0,
-      "last_at": "2026-12-28T18:38:46.607Z"
+      "next_step": 1,
+      "last_at": "2026-12-29T01:50:46.607Z",
+      "failures": 0
     },
     "BRM-238": {
       "report_id": "4384312",
@@ -9711,6 +9712,20 @@
       "id": "BRM-236",
       "action": "team state → duplicate",
       "ok": true
+    },
+    {
+      "at": "2026-12-29T02:01:28.129Z",
+      "id": "BRM-211",
+      "action": "reporter comment",
+      "ok": true,
+      "detail": "skipped: Hacker API cannot comment"
+    },
+    {
+      "at": "2026-12-29T02:01:28.129Z",
+      "id": "BRM-237",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48211872"
     }
   ],
   "last_arrival_at": "2026-12-28T23:42:17.743Z",
