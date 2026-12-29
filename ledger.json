@@ -2199,8 +2199,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 4,
-      "last_at": "2026-12-28T03:21:57.964Z",
+      "next_step": 5,
+      "last_at": "2026-12-29T22:33:57.964Z",
       "failures": 0
     },
     "BRM-220": {
@@ -2474,8 +2474,9 @@
       "speed": 1,
       "lag": 1,
       "as": "slopstorm",
-      "next_step": 0,
-      "last_at": "2026-12-29T20:27:15.803Z"
+      "next_step": 1,
+      "last_at": "2026-12-29T22:27:15.803Z",
+      "failures": 0
     }
   },
   "log": [
@@ -10088,6 +10089,20 @@
       "action": "file",
       "ok": true,
       "detail": "#4391774 as slopstorm (slop2)"
+    },
+    {
+      "at": "2026-12-29T22:39:11.027Z",
+      "id": "BRM-246",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48268996"
+    },
+    {
+      "at": "2026-12-29T22:39:11.027Z",
+      "id": "BRM-219",
+      "action": "reporter comment",
+      "ok": true,
+      "detail": "skipped: Hacker API cannot comment"
     }
   ],
   "last_arrival_at": "2026-12-29T20:27:15.803Z",
