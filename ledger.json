@@ -1808,9 +1808,10 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 5,
-      "last_at": "2026-12-29T05:52:43.332Z",
-      "failures": 0
+      "next_step": 6,
+      "last_at": "2026-12-29T06:52:43.332Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-183": {
       "report_id": "4360438",
@@ -2343,8 +2344,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 2,
-      "last_at": "2026-12-28T23:37:08.729Z",
+      "next_step": 5,
+      "last_at": "2026-12-29T07:01:08.729Z",
       "failures": 0
     },
     "BRM-235": {
@@ -9841,6 +9842,32 @@
       "action": "file",
       "ok": true,
       "detail": "#4387163 as quillfeather (dup-filer)"
+    },
+    {
+      "at": "2026-12-29T07:03:01.285Z",
+      "id": "BRM-234",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48221404"
+    },
+    {
+      "at": "2026-12-29T07:03:01.285Z",
+      "id": "BRM-182",
+      "action": "team bounty $150",
+      "ok": true,
+      "detail": "skipped: bounties disabled in config/cadence.yml ($150)"
+    },
+    {
+      "at": "2026-12-29T07:03:01.285Z",
+      "id": "BRM-234",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-29T07:03:01.285Z",
+      "id": "BRM-234",
+      "action": "team severity → critical",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-29T06:41:47.103Z",
