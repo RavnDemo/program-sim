@@ -2403,8 +2403,9 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-28T23:42:17.743Z"
+      "next_step": 1,
+      "last_at": "2026-12-29T05:42:17.743Z",
+      "failures": 0
     },
     "BRM-241": {
       "report_id": "4386385",
@@ -9804,6 +9805,12 @@
       "at": "2026-12-29T05:02:25.583Z",
       "id": "BRM-233",
       "action": "team state → duplicate",
+      "ok": true
+    },
+    {
+      "at": "2026-12-29T05:47:36.064Z",
+      "id": "BRM-240",
+      "action": "team state → needs-more-info",
       "ok": true
     }
   ],
