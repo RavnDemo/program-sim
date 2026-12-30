@@ -66,6 +66,15 @@
       "last_at": "2026-12-29T08:30:49.472Z",
       "failures": 0,
       "done": true
+    },
+    "SDK-007": {
+      "report_id": "GHSA-wgcj-q6cm-xfr7",
+      "filed_at": "2026-12-30T13:35:15.130Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "demo",
+      "next_step": 0,
+      "last_at": "2026-12-30T13:35:15.130Z"
     }
   },
   "log": [
@@ -204,7 +213,14 @@
       "action": "team state → resolved",
       "ok": true,
       "detail": "state unchanged on GitHub"
+    },
+    {
+      "at": "2026-12-30T19:51:44.986Z",
+      "id": "SDK-007",
+      "action": "file",
+      "ok": true,
+      "detail": "#GHSA-wgcj-q6cm-xfr7 as demo (beginner)"
     }
   ],
-  "last_arrival_at": "2026-12-29T02:30:49.472Z"
+  "last_arrival_at": "2026-12-30T13:35:15.130Z"
 }
