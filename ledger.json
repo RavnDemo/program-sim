@@ -2543,6 +2543,15 @@
       "as": "quillfeather",
       "next_step": 0,
       "last_at": "2026-12-30T17:14:30.642Z"
+    },
+    "BRM-253": {
+      "report_id": "4399515",
+      "filed_at": "2026-12-30T20:45:57.166Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "slopstorm",
+      "next_step": 0,
+      "last_at": "2026-12-30T20:45:57.166Z"
     }
   },
   "log": [
@@ -10395,9 +10404,16 @@
       "action": "reporter comment",
       "ok": true,
       "detail": "skipped: Hacker API cannot comment"
+    },
+    {
+      "at": "2026-12-30T20:57:54.079Z",
+      "id": "BRM-253",
+      "action": "file",
+      "ok": true,
+      "detail": "#4399515 as slopstorm (slop2)"
     }
   ],
-  "last_arrival_at": "2026-12-30T17:14:30.642Z",
+  "last_arrival_at": "2026-12-30T20:45:57.166Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
