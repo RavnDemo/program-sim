@@ -2307,8 +2307,9 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-28T10:37:55.627Z"
+      "next_step": 1,
+      "last_at": "2026-12-30T10:37:55.627Z",
+      "failures": 0
     },
     "BRM-230": {
       "report_id": "4383082",
@@ -10295,6 +10296,13 @@
       "action": "team bounty $150",
       "ok": true,
       "detail": "skipped: bounties disabled in config/cadence.yml ($150)"
+    },
+    {
+      "at": "2026-12-30T10:46:23.500Z",
+      "id": "BRM-229",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48294499"
     }
   ],
   "last_arrival_at": "2026-12-30T10:08:15.089Z",
