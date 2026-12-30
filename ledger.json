@@ -2307,8 +2307,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 4,
-      "last_at": "2026-12-30T16:47:55.627Z",
+      "next_step": 5,
+      "last_at": "2026-12-30T17:02:55.627Z",
       "failures": 0
     },
     "BRM-230": {
@@ -10365,6 +10365,13 @@
       "id": "BRM-229",
       "action": "team severity → low",
       "ok": true
+    },
+    {
+      "at": "2026-12-30T17:05:34.958Z",
+      "id": "BRM-229",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48310830"
     }
   ],
   "last_arrival_at": "2026-12-30T13:41:56.616Z",
