@@ -2475,8 +2475,8 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 1,
-      "last_at": "2026-12-29T20:01:27.379Z",
+      "next_step": 2,
+      "last_at": "2026-12-30T20:01:27.379Z",
       "failures": 0
     },
     "BRM-246": {
@@ -10388,6 +10388,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4397793 as quillfeather (beginner)"
+    },
+    {
+      "at": "2026-12-30T20:42:49.959Z",
+      "id": "BRM-245",
+      "action": "reporter comment",
+      "ok": true,
+      "detail": "skipped: Hacker API cannot comment"
     }
   ],
   "last_arrival_at": "2026-12-30T17:14:30.642Z",
