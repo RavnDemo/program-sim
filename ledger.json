@@ -2323,8 +2323,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 6,
-      "last_at": "2026-12-29T10:29:53.362Z",
+      "next_step": 7,
+      "last_at": "2026-12-30T00:53:53.362Z",
       "failures": 0
     },
     "BRM-232": {
@@ -10133,6 +10133,12 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 48272960"
+    },
+    {
+      "at": "2026-12-30T00:56:45.961Z",
+      "id": "BRM-231",
+      "action": "team state → resolved",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-29T23:54:11.729Z",
