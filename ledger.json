@@ -2220,8 +2220,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-29T03:58:09.499Z",
+      "next_step": 2,
+      "last_at": "2026-12-30T03:58:09.499Z",
       "failures": 0
     },
     "BRM-222": {
@@ -10169,6 +10169,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4393750 as slopstorm"
+    },
+    {
+      "at": "2026-12-30T04:12:28.594Z",
+      "id": "BRM-221",
+      "action": "reporter comment",
+      "ok": true,
+      "detail": "skipped: Hacker API cannot comment"
     }
   ],
   "last_arrival_at": "2026-12-30T03:13:15.144Z",
