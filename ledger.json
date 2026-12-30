@@ -2169,9 +2169,10 @@
       "speed": 1,
       "lag": 0.3,
       "as": "slopstorm",
-      "next_step": 1,
-      "last_at": "2026-12-28T06:58:38.692Z",
-      "failures": 0
+      "next_step": 2,
+      "last_at": "2026-12-30T02:10:38.692Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-217": {
       "report_id": "4379255",
@@ -10146,6 +10147,12 @@
       "action": "reporter comment",
       "ok": true,
       "detail": "skipped: Hacker API cannot comment"
+    },
+    {
+      "at": "2026-12-30T02:12:00.002Z",
+      "id": "BRM-216",
+      "action": "team state → informative",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-29T23:54:11.729Z",
