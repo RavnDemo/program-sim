@@ -2199,8 +2199,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 5,
-      "last_at": "2026-12-29T22:33:57.964Z",
+      "next_step": 6,
+      "last_at": "2026-12-30T00:03:57.964Z",
       "failures": 0
     },
     "BRM-220": {
@@ -10126,6 +10126,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4392743 as quillfeather (dup-filer)"
+    },
+    {
+      "at": "2026-12-30T00:11:37.827Z",
+      "id": "BRM-219",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48272960"
     }
   ],
   "last_arrival_at": "2026-12-29T23:54:11.729Z",
