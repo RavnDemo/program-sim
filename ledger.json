@@ -2307,8 +2307,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 2,
-      "last_at": "2026-12-30T12:37:55.627Z",
+      "next_step": 4,
+      "last_at": "2026-12-30T16:47:55.627Z",
       "failures": 0
     },
     "BRM-230": {
@@ -10352,6 +10352,18 @@
       "at": "2026-12-30T14:04:37.638Z",
       "id": "BRM-244",
       "action": "team state → needs-more-info",
+      "ok": true
+    },
+    {
+      "at": "2026-12-30T16:50:26.117Z",
+      "id": "BRM-229",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-30T16:50:26.117Z",
+      "id": "BRM-229",
+      "action": "team severity → low",
       "ok": true
     }
   ],
