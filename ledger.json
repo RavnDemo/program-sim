@@ -2224,8 +2224,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 4,
-      "last_at": "2026-12-31T04:28:09.499Z",
+      "next_step": 5,
+      "last_at": "2026-12-31T04:38:09.499Z",
       "failures": 0
     },
     "BRM-222": {
@@ -10511,6 +10511,12 @@
       "at": "2026-12-31T04:29:41.211Z",
       "id": "BRM-221",
       "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-31T04:44:46.959Z",
+      "id": "BRM-221",
+      "action": "team severity → medium",
       "ok": true
     }
   ],
