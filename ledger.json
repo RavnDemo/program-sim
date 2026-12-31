@@ -2517,8 +2517,10 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-30T06:33:26.060Z"
+      "next_step": 1,
+      "last_at": "2026-12-31T06:33:26.060Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-250": {
       "report_id": "4395358",
@@ -10523,6 +10525,12 @@
       "at": "2026-12-31T05:59:58.474Z",
       "id": "BRM-230",
       "action": "team state → resolved",
+      "ok": true
+    },
+    {
+      "at": "2026-12-31T06:45:08.128Z",
+      "id": "BRM-249",
+      "action": "team state → not-applicable",
       "ok": true
     }
   ],
