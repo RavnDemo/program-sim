@@ -2482,8 +2482,8 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 4,
-      "last_at": "2026-12-31T20:31:27.379Z",
+      "next_step": 5,
+      "last_at": "2026-12-31T20:41:27.379Z",
       "failures": 0
     },
     "BRM-246": {
@@ -2622,8 +2622,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 2,
-      "last_at": "2026-12-31T20:00:58.777Z",
+      "next_step": 3,
+      "last_at": "2026-12-31T21:00:58.777Z",
       "failures": 0
     },
     "BRM-260": {
@@ -10814,6 +10814,18 @@
     {
       "at": "2026-12-31T20:52:56.997Z",
       "id": "BRM-245",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-31T21:08:24.772Z",
+      "id": "BRM-245",
+      "action": "team severity → medium",
+      "ok": true
+    },
+    {
+      "at": "2026-12-31T21:08:24.772Z",
+      "id": "BRM-259",
       "action": "team state → triaged",
       "ok": true
     }
