@@ -1854,8 +1854,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 6,
-      "last_at": "2026-12-28T15:28:44.276Z",
+      "next_step": 7,
+      "last_at": "2026-12-31T15:28:44.276Z",
       "failures": 0
     },
     "BRM-187": {
@@ -10673,6 +10673,13 @@
       "id": "BRM-255",
       "action": "team severity → critical",
       "ok": true
+    },
+    {
+      "at": "2026-12-31T15:40:23.167Z",
+      "id": "BRM-186",
+      "action": "reporter comment",
+      "ok": true,
+      "detail": "skipped: Hacker API cannot comment"
     }
   ],
   "last_arrival_at": "2026-12-31T14:06:17.263Z",
