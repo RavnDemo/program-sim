@@ -2026,9 +2026,10 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 6,
-      "last_at": "2026-12-31T11:18:30.515Z",
-      "failures": 0
+      "next_step": 7,
+      "last_at": "2026-12-31T18:30:30.515Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-203": {
       "report_id": "4376392",
@@ -2036,8 +2037,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "slopstorm",
-      "next_step": 2,
-      "last_at": "2026-12-28T04:34:53.834Z",
+      "next_step": 3,
+      "last_at": "2026-12-31T18:58:53.834Z",
       "failures": 0
     },
     "BRM-204": {
@@ -2481,8 +2482,8 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 2,
-      "last_at": "2026-12-30T20:01:27.379Z",
+      "next_step": 4,
+      "last_at": "2026-12-31T20:31:27.379Z",
       "failures": 0
     },
     "BRM-246": {
@@ -2601,8 +2602,8 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 2,
-      "last_at": "2026-12-31T17:25:28.247Z",
+      "next_step": 4,
+      "last_at": "2026-12-31T17:55:28.247Z",
       "failures": 0
     },
     "BRM-258": {
@@ -2621,8 +2622,18 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
+      "next_step": 2,
+      "last_at": "2026-12-31T20:00:58.777Z",
+      "failures": 0
+    },
+    "BRM-260": {
+      "report_id": "4406084",
+      "filed_at": "2026-12-31T20:36:33.356Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "quillfeather",
       "next_step": 0,
-      "last_at": "2026-12-31T17:30:58.777Z"
+      "last_at": "2026-12-31T20:36:33.356Z"
     }
   },
   "log": [
@@ -10745,9 +10756,69 @@
       "id": "BRM-186",
       "action": "team state → triaged",
       "ok": true
+    },
+    {
+      "at": "2026-12-31T20:52:56.997Z",
+      "id": "BRM-260",
+      "action": "file",
+      "ok": true,
+      "detail": "#4406084 as quillfeather (beginner)"
+    },
+    {
+      "at": "2026-12-31T20:52:56.997Z",
+      "id": "BRM-257",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2026-12-31T20:52:56.997Z",
+      "id": "BRM-257",
+      "action": "team severity → critical",
+      "ok": true
+    },
+    {
+      "at": "2026-12-31T20:52:56.997Z",
+      "id": "BRM-202",
+      "action": "team bounty $150",
+      "ok": true,
+      "detail": "skipped: bounties disabled in config/cadence.yml ($150)"
+    },
+    {
+      "at": "2026-12-31T20:52:56.997Z",
+      "id": "BRM-203",
+      "action": "reporter comment",
+      "ok": true,
+      "detail": "skipped: Hacker API cannot comment"
+    },
+    {
+      "at": "2026-12-31T20:52:56.997Z",
+      "id": "BRM-259",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48376362"
+    },
+    {
+      "at": "2026-12-31T20:52:56.997Z",
+      "id": "BRM-259",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48376365"
+    },
+    {
+      "at": "2026-12-31T20:52:56.997Z",
+      "id": "BRM-245",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48376371"
+    },
+    {
+      "at": "2026-12-31T20:52:56.997Z",
+      "id": "BRM-245",
+      "action": "team state → triaged",
+      "ok": true
     }
   ],
-  "last_arrival_at": "2026-12-31T17:30:58.777Z",
+  "last_arrival_at": "2026-12-31T20:36:33.356Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
