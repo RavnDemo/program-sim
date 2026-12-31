@@ -2133,9 +2133,10 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 5,
-      "last_at": "2026-12-31T14:02:48.021Z",
-      "failures": 0
+      "next_step": 6,
+      "last_at": "2026-12-31T21:14:48.021Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-213": {
       "report_id": "4378442",
@@ -2553,9 +2554,10 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-31T17:14:30.642Z",
-      "failures": 0
+      "next_step": 2,
+      "last_at": "2026-12-31T21:14:30.642Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-253": {
       "report_id": "4399515",
@@ -2622,8 +2624,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 3,
-      "last_at": "2026-12-31T21:00:58.777Z",
+      "next_step": 4,
+      "last_at": "2026-12-31T21:10:58.777Z",
       "failures": 0
     },
     "BRM-260": {
@@ -10828,6 +10830,25 @@
       "id": "BRM-259",
       "action": "team state → triaged",
       "ok": true
+    },
+    {
+      "at": "2026-12-31T21:23:33.921Z",
+      "id": "BRM-259",
+      "action": "team severity → high",
+      "ok": true
+    },
+    {
+      "at": "2026-12-31T21:23:33.921Z",
+      "id": "BRM-252",
+      "action": "team state → informative",
+      "ok": true
+    },
+    {
+      "at": "2026-12-31T21:23:33.921Z",
+      "id": "BRM-212",
+      "action": "team bounty $150",
+      "ok": true,
+      "detail": "skipped: bounties disabled in config/cadence.yml ($150)"
     }
   ],
   "last_arrival_at": "2026-12-31T20:36:33.356Z",
