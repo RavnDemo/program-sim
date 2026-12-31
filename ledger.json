@@ -2579,8 +2579,8 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-31T08:45:27.710Z",
+      "next_step": 2,
+      "last_at": "2026-12-31T14:45:27.710Z",
       "failures": 0
     },
     "BRM-256": {
@@ -10654,6 +10654,13 @@
       "id": "BRM-212",
       "action": "team state → resolved",
       "ok": true
+    },
+    {
+      "at": "2026-12-31T14:55:03.560Z",
+      "id": "BRM-255",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48362833"
     }
   ],
   "last_arrival_at": "2026-12-31T14:06:17.263Z",
