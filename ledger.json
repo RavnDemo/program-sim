@@ -2552,8 +2552,9 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-30T17:14:30.642Z"
+      "next_step": 1,
+      "last_at": "2026-12-31T17:14:30.642Z",
+      "failures": 0
     },
     "BRM-253": {
       "report_id": "4399515",
@@ -2600,8 +2601,8 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 1,
-      "last_at": "2026-12-31T11:25:28.247Z",
+      "next_step": 2,
+      "last_at": "2026-12-31T17:25:28.247Z",
       "failures": 0
     },
     "BRM-258": {
@@ -10708,6 +10709,20 @@
       "action": "team bounty $1500",
       "ok": true,
       "detail": "skipped: bounties disabled in config/cadence.yml ($1500)"
+    },
+    {
+      "at": "2026-12-31T17:25:45.406Z",
+      "id": "BRM-252",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48368880"
+    },
+    {
+      "at": "2026-12-31T17:25:45.406Z",
+      "id": "BRM-257",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48368885"
     }
   ],
   "last_arrival_at": "2026-12-31T14:06:17.263Z",
