@@ -2037,8 +2037,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "slopstorm",
-      "next_step": 3,
-      "last_at": "2026-12-31T18:58:53.834Z",
+      "next_step": 5,
+      "last_at": "2027-01-01T02:13:53.834Z",
       "failures": 0
     },
     "BRM-204": {
@@ -10870,6 +10870,18 @@
       "at": "2027-01-01T00:54:05.685Z",
       "id": "BRM-218",
       "action": "team state → resolved",
+      "ok": true
+    },
+    {
+      "at": "2027-01-01T02:24:20.010Z",
+      "id": "BRM-203",
+      "action": "team state → triaged",
+      "ok": true
+    },
+    {
+      "at": "2027-01-01T02:24:20.010Z",
+      "id": "BRM-203",
+      "action": "team severity → low",
       "ok": true
     }
   ],
