@@ -2157,9 +2157,10 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 5,
-      "last_at": "2027-01-01T06:04:28.353Z",
-      "failures": 0
+      "next_step": 6,
+      "last_at": "2027-01-01T06:22:28.353Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-215": {
       "report_id": "4378839",
@@ -10937,6 +10938,13 @@
       "id": "BRM-214",
       "action": "team state → resolved",
       "ok": true
+    },
+    {
+      "at": "2027-01-01T06:24:19.366Z",
+      "id": "BRM-214",
+      "action": "team bounty $1500",
+      "ok": true,
+      "detail": "skipped: bounties disabled in config/cadence.yml ($1500)"
     }
   ],
   "last_arrival_at": "2027-01-01T05:51:02.088Z",
