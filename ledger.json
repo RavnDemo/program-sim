@@ -2157,8 +2157,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 4,
-      "last_at": "2026-12-28T15:40:28.353Z",
+      "next_step": 5,
+      "last_at": "2027-01-01T06:04:28.353Z",
       "failures": 0
     },
     "BRM-215": {
@@ -10931,6 +10931,12 @@
       "action": "file",
       "ok": true,
       "detail": "#4408207 as quillfeather (beginner)"
+    },
+    {
+      "at": "2027-01-01T06:09:13.711Z",
+      "id": "BRM-214",
+      "action": "team state → resolved",
+      "ok": true
     }
   ],
   "last_arrival_at": "2027-01-01T05:51:02.088Z",
