@@ -2104,9 +2104,10 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 4,
-      "last_at": "2026-12-30T11:27:51.280Z",
-      "failures": 0
+      "next_step": 5,
+      "last_at": "2027-01-01T13:51:51.280Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-210": {
       "report_id": "4377890",
@@ -11025,6 +11026,12 @@
     {
       "at": "2027-01-01T12:37:48.722Z",
       "id": "BRM-146",
+      "action": "team state → resolved",
+      "ok": true
+    },
+    {
+      "at": "2027-01-01T13:53:28.262Z",
+      "id": "BRM-209",
       "action": "team state → resolved",
       "ok": true
     }
