@@ -2198,8 +2198,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 6,
-      "last_at": "2026-12-28T10:28:49.037Z",
+      "next_step": 7,
+      "last_at": "2027-01-01T00:52:49.037Z",
       "failures": 0
     },
     "BRM-219": {
@@ -10865,6 +10865,12 @@
       "action": "file",
       "ok": true,
       "detail": "#4406904 as slopstorm"
+    },
+    {
+      "at": "2027-01-01T00:54:05.685Z",
+      "id": "BRM-218",
+      "action": "team state → resolved",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-31T23:43:15.436Z",
