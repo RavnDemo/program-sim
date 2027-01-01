@@ -84,8 +84,9 @@
       "speed": 1,
       "lag": 1,
       "as": "demo",
-      "next_step": 0,
-      "last_at": "2026-12-31T23:38:55.700Z"
+      "next_step": 2,
+      "last_at": "2027-01-01T07:48:55.700Z",
+      "failures": 0
     }
   },
   "log": [
@@ -259,6 +260,19 @@
       "action": "file",
       "ok": true,
       "detail": "#GHSA-p8gr-mxp3-j2vm as demo (pro)"
+    },
+    {
+      "at": "2027-01-01T16:53:22.473Z",
+      "id": "SDK-008",
+      "action": "team state → triaged",
+      "ok": true,
+      "detail": "draft"
+    },
+    {
+      "at": "2027-01-01T16:53:22.473Z",
+      "id": "SDK-008",
+      "action": "team severity → high",
+      "ok": true
     }
   ],
   "last_arrival_at": "2026-12-31T23:38:55.700Z"
