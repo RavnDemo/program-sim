@@ -1445,9 +1445,10 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 5,
-      "last_at": "2027-01-01T11:22:17.246Z",
-      "failures": 0
+      "next_step": 6,
+      "last_at": "2027-01-01T14:22:17.246Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-147": {
       "report_id": "4329495",
@@ -2690,8 +2691,9 @@
       "speed": 1,
       "lag": 1,
       "as": "slopstorm",
-      "next_step": 0,
-      "last_at": "2027-01-01T12:12:18.760Z"
+      "next_step": 1,
+      "last_at": "2027-01-01T14:12:18.760Z",
+      "failures": 0
     }
   },
   "log": [
@@ -11034,6 +11036,20 @@
       "id": "BRM-209",
       "action": "team state → resolved",
       "ok": true
+    },
+    {
+      "at": "2027-01-01T14:23:36.217Z",
+      "id": "BRM-265",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48406641"
+    },
+    {
+      "at": "2027-01-01T14:23:36.217Z",
+      "id": "BRM-146",
+      "action": "team bounty $1500",
+      "ok": true,
+      "detail": "skipped: bounties disabled in config/cadence.yml ($1500)"
     }
   ],
   "last_arrival_at": "2027-01-01T12:12:18.760Z",
