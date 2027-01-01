@@ -1445,8 +1445,8 @@
       "speed": 1,
       "lag": 3,
       "as": "quillfeather",
-      "next_step": 4,
-      "last_at": "2026-12-20T11:22:17.246Z",
+      "next_step": 5,
+      "last_at": "2027-01-01T11:22:17.246Z",
       "failures": 0
     },
     "BRM-147": {
@@ -2382,8 +2382,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 4,
-      "last_at": "2026-12-28T19:16:48.852Z",
+      "next_step": 5,
+      "last_at": "2027-01-01T09:40:48.852Z",
       "failures": 0
     },
     "BRM-236": {
@@ -2540,8 +2540,10 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2026-12-30T10:08:15.089Z"
+      "next_step": 2,
+      "last_at": "2027-01-01T10:23:15.089Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-251": {
       "report_id": "4396469",
@@ -2600,9 +2602,10 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 1,
-      "last_at": "2026-12-31T09:13:31.729Z",
-      "failures": 0
+      "next_step": 2,
+      "last_at": "2027-01-01T09:13:31.729Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-257": {
       "report_id": "4403650",
@@ -2669,6 +2672,25 @@
       "as": "quillfeather",
       "next_step": 0,
       "last_at": "2027-01-01T05:51:02.088Z"
+    },
+    "BRM-264": {
+      "report_id": "4409803",
+      "filed_at": "2027-01-01T09:01:06.673Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "nightjar",
+      "next_step": 1,
+      "last_at": "2027-01-01T11:01:06.673Z",
+      "failures": 0
+    },
+    "BRM-265": {
+      "report_id": "4409804",
+      "filed_at": "2027-01-01T12:12:18.760Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "slopstorm",
+      "next_step": 0,
+      "last_at": "2027-01-01T12:12:18.760Z"
     }
   },
   "log": [
@@ -10953,9 +10975,61 @@
       "action": "team bounty $1500",
       "ok": true,
       "detail": "skipped: bounties disabled in config/cadence.yml ($1500)"
+    },
+    {
+      "at": "2027-01-01T12:37:48.722Z",
+      "id": "BRM-264",
+      "action": "file",
+      "ok": true,
+      "detail": "#4409803 as nightjar"
+    },
+    {
+      "at": "2027-01-01T12:37:48.722Z",
+      "id": "BRM-265",
+      "action": "file",
+      "ok": true,
+      "detail": "#4409804 as slopstorm"
+    },
+    {
+      "at": "2027-01-01T12:37:48.722Z",
+      "id": "BRM-256",
+      "action": "team state → informative",
+      "ok": true
+    },
+    {
+      "at": "2027-01-01T12:37:48.722Z",
+      "id": "BRM-235",
+      "action": "team state → resolved",
+      "ok": true
+    },
+    {
+      "at": "2027-01-01T12:37:48.722Z",
+      "id": "BRM-250",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48402851"
+    },
+    {
+      "at": "2027-01-01T12:37:48.722Z",
+      "id": "BRM-250",
+      "action": "team state → duplicate",
+      "ok": true
+    },
+    {
+      "at": "2027-01-01T12:37:48.722Z",
+      "id": "BRM-264",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48402859"
+    },
+    {
+      "at": "2027-01-01T12:37:48.722Z",
+      "id": "BRM-146",
+      "action": "team state → resolved",
+      "ok": true
     }
   ],
-  "last_arrival_at": "2027-01-01T05:51:02.088Z",
+  "last_arrival_at": "2027-01-01T12:12:18.760Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
