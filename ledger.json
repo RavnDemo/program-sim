@@ -2288,8 +2288,8 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 4,
-      "last_at": "2026-12-28T19:22:49.557Z",
+      "next_step": 5,
+      "last_at": "2027-01-01T19:22:49.557Z",
       "failures": 0
     },
     "BRM-227": {
@@ -2577,8 +2577,10 @@
       "speed": 1,
       "lag": 1,
       "as": "slopstorm",
-      "next_step": 0,
-      "last_at": "2026-12-30T20:45:57.166Z"
+      "next_step": 1,
+      "last_at": "2027-01-01T20:45:57.166Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-254": {
       "report_id": "4400618",
@@ -2683,8 +2685,8 @@
       "speed": 1,
       "lag": 1,
       "as": "nightjar",
-      "next_step": 3,
-      "last_at": "2027-01-01T18:01:06.673Z",
+      "next_step": 4,
+      "last_at": "2027-01-01T18:11:06.673Z",
       "failures": 0
     },
     "BRM-265": {
@@ -2705,6 +2707,15 @@
       "as": "nightjar",
       "next_step": 0,
       "last_at": "2027-01-01T15:20:08.342Z"
+    },
+    "BRM-267": {
+      "report_id": "4412477",
+      "filed_at": "2027-01-01T18:29:05.426Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2027-01-01T18:29:05.426Z"
     }
   },
   "log": [
@@ -11108,9 +11119,35 @@
       "action": "team bounty $1500",
       "ok": true,
       "detail": "skipped: bounties disabled in config/cadence.yml ($1500)"
+    },
+    {
+      "at": "2027-01-01T21:15:53.593Z",
+      "id": "BRM-267",
+      "action": "file",
+      "ok": true,
+      "detail": "#4412477 as quillfeather (beginner)"
+    },
+    {
+      "at": "2027-01-01T21:15:53.593Z",
+      "id": "BRM-264",
+      "action": "team severity → medium",
+      "ok": true
+    },
+    {
+      "at": "2027-01-01T21:15:53.593Z",
+      "id": "BRM-226",
+      "action": "reporter comment",
+      "ok": true,
+      "detail": "skipped: Hacker API cannot comment"
+    },
+    {
+      "at": "2027-01-01T21:15:53.593Z",
+      "id": "BRM-253",
+      "action": "team state → not-applicable",
+      "ok": true
     }
   ],
-  "last_arrival_at": "2027-01-01T15:20:08.342Z",
+  "last_arrival_at": "2027-01-01T18:29:05.426Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
