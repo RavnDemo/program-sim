@@ -2442,8 +2442,10 @@
       "speed": 1,
       "lag": 1,
       "as": "slopstorm",
-      "next_step": 0,
-      "last_at": "2026-12-29T03:11:28.672Z"
+      "next_step": 1,
+      "last_at": "2027-01-01T03:11:28.672Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-242": {
       "report_id": "4387163",
@@ -10899,6 +10901,12 @@
       "action": "file",
       "ok": true,
       "detail": "#4407637 as slopstorm"
+    },
+    {
+      "at": "2027-01-01T03:23:38.192Z",
+      "id": "BRM-241",
+      "action": "team state → informative",
+      "ok": true
     }
   ],
   "last_arrival_at": "2027-01-01T02:46:35.011Z",
