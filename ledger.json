@@ -2714,8 +2714,10 @@
       "speed": 1,
       "lag": 1,
       "as": "quillfeather",
-      "next_step": 0,
-      "last_at": "2027-01-01T18:29:05.426Z"
+      "next_step": 1,
+      "last_at": "2027-01-01T21:29:05.426Z",
+      "failures": 0,
+      "done": true
     }
   },
   "log": [
@@ -11143,6 +11145,12 @@
     {
       "at": "2027-01-01T21:15:53.593Z",
       "id": "BRM-253",
+      "action": "team state → not-applicable",
+      "ok": true
+    },
+    {
+      "at": "2027-01-01T21:31:24.736Z",
+      "id": "BRM-267",
       "action": "team state → not-applicable",
       "ok": true
     }
