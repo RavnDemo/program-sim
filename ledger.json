@@ -2849,6 +2849,15 @@
       "last_at": "2027-01-02T10:41:44.482Z",
       "failures": 0,
       "done": true
+    },
+    "BRM-281": {
+      "report_id": "4416130",
+      "filed_at": "2027-01-02T10:57:27.973Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2027-01-02T10:57:27.973Z"
     }
   },
   "log": [
@@ -11470,9 +11479,16 @@
       "id": "BRM-277",
       "action": "team state → informative",
       "ok": true
+    },
+    {
+      "at": "2027-01-02T11:34:06.880Z",
+      "id": "BRM-281",
+      "action": "file",
+      "ok": true,
+      "detail": "#4416130 as quillfeather (dup-filer)"
     }
   ],
-  "last_arrival_at": "2027-01-02T10:01:14.482Z",
+  "last_arrival_at": "2027-01-02T10:57:27.973Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
