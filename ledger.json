@@ -2216,9 +2216,10 @@
       "speed": 1,
       "lag": 0.3,
       "as": "nightjar",
-      "next_step": 7,
-      "last_at": "2027-01-02T14:27:57.964Z",
-      "failures": 0
+      "next_step": 8,
+      "last_at": "2027-01-02T14:45:57.964Z",
+      "failures": 0,
+      "done": true
     },
     "BRM-220": {
       "report_id": "4379859",
@@ -2856,8 +2857,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 5,
-      "last_at": "2027-01-02T13:55:57.973Z",
+      "next_step": 6,
+      "last_at": "2027-01-02T14:49:57.973Z",
       "failures": 0
     },
     "BRM-282": {
@@ -11582,6 +11583,20 @@
       "id": "BRM-219",
       "action": "team state → resolved",
       "ok": true
+    },
+    {
+      "at": "2027-01-02T14:50:52.119Z",
+      "id": "BRM-219",
+      "action": "team bounty $500",
+      "ok": true,
+      "detail": "skipped: bounties disabled in config/cadence.yml ($500)"
+    },
+    {
+      "at": "2027-01-02T14:50:52.119Z",
+      "id": "BRM-281",
+      "action": "reporter comment",
+      "ok": true,
+      "detail": "skipped: Hacker API cannot comment"
     }
   ],
   "last_arrival_at": "2027-01-02T13:52:53.456Z",
