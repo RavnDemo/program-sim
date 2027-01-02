@@ -87,6 +87,17 @@
       "next_step": 2,
       "last_at": "2027-01-01T07:48:55.700Z",
       "failures": 0
+    },
+    "SDK-009": {
+      "report_id": "GHSA-qqcv-f2c5-vxv9",
+      "filed_at": "2027-01-02T09:35:51.261Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "demo",
+      "next_step": 1,
+      "last_at": "2027-01-02T13:35:51.261Z",
+      "failures": 0,
+      "done": true
     }
   },
   "log": [
@@ -273,7 +284,21 @@
       "id": "SDK-008",
       "action": "team severity → high",
       "ok": true
+    },
+    {
+      "at": "2027-01-02T15:44:18.656Z",
+      "id": "SDK-009",
+      "action": "file",
+      "ok": true,
+      "detail": "#GHSA-qqcv-f2c5-vxv9 as demo (slop)"
+    },
+    {
+      "at": "2027-01-02T15:44:18.656Z",
+      "id": "SDK-009",
+      "action": "team state → not-applicable",
+      "ok": true,
+      "detail": "closed"
     }
   ],
-  "last_arrival_at": "2026-12-31T23:38:55.700Z"
+  "last_arrival_at": "2027-01-02T09:35:51.261Z"
 }
