@@ -2793,8 +2793,9 @@
       "speed": 1,
       "lag": 1,
       "as": "slopstorm",
-      "next_step": 0,
-      "last_at": "2027-01-02T05:41:31.926Z"
+      "next_step": 1,
+      "last_at": "2027-01-02T07:41:31.926Z",
+      "failures": 0
     },
     "BRM-276": {
       "report_id": "4414729",
@@ -11356,6 +11357,13 @@
       "action": "file",
       "ok": true,
       "detail": "#4414871 as quillfeather"
+    },
+    {
+      "at": "2027-01-02T07:50:27.398Z",
+      "id": "BRM-275",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48440029"
     }
   ],
   "last_arrival_at": "2027-01-02T07:12:35.193Z",
