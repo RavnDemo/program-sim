@@ -2814,6 +2814,15 @@
       "as": "quillfeather",
       "next_step": 0,
       "last_at": "2027-01-02T07:12:35.193Z"
+    },
+    "BRM-278": {
+      "report_id": "4415161",
+      "filed_at": "2027-01-02T08:09:55.594Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "slopstorm",
+      "next_step": 0,
+      "last_at": "2027-01-02T08:09:55.594Z"
     }
   },
   "log": [
@@ -11364,9 +11373,16 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 48440029"
+    },
+    {
+      "at": "2027-01-02T08:20:34.026Z",
+      "id": "BRM-278",
+      "action": "file",
+      "ok": true,
+      "detail": "#4415161 as slopstorm (slop2)"
     }
   ],
-  "last_arrival_at": "2027-01-02T07:12:35.193Z",
+  "last_arrival_at": "2027-01-02T08:09:55.594Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
