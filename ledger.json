@@ -2875,8 +2875,10 @@
       "speed": 1,
       "lag": 0.3,
       "as": "slopstorm",
-      "next_step": 0,
-      "last_at": "2027-01-02T12:53:17.460Z"
+      "next_step": 1,
+      "last_at": "2027-01-02T13:11:17.460Z",
+      "failures": 0,
+      "done": true
     }
   },
   "log": [
@@ -11533,6 +11535,12 @@
       "action": "file",
       "ok": true,
       "detail": "#4416573 as slopstorm"
+    },
+    {
+      "at": "2027-01-02T13:20:05.747Z",
+      "id": "BRM-283",
+      "action": "team state → spam",
+      "ok": true
     }
   ],
   "last_arrival_at": "2027-01-02T12:53:17.460Z",
