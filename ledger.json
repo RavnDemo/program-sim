@@ -2856,8 +2856,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 2,
-      "last_at": "2027-01-02T12:36:27.973Z",
+      "next_step": 3,
+      "last_at": "2027-01-02T13:48:27.973Z",
       "failures": 0
     },
     "BRM-282": {
@@ -11540,6 +11540,12 @@
       "at": "2027-01-02T13:20:05.747Z",
       "id": "BRM-283",
       "action": "team state → spam",
+      "ok": true
+    },
+    {
+      "at": "2027-01-02T13:50:16.158Z",
+      "id": "BRM-281",
+      "action": "team state → triaged",
       "ok": true
     }
   ],
