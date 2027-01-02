@@ -2774,6 +2774,15 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2027-01-02T04:14:58.665Z"
+    },
+    "BRM-274": {
+      "report_id": "4414404",
+      "filed_at": "2027-01-02T04:58:49.046Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2027-01-02T04:58:49.046Z"
     }
   },
   "log": [
@@ -11270,9 +11279,16 @@
       "action": "file",
       "ok": true,
       "detail": "#4414260 as slopstorm (slop2)"
+    },
+    {
+      "at": "2027-01-02T05:04:03.628Z",
+      "id": "BRM-274",
+      "action": "file",
+      "ok": true,
+      "detail": "#4414404 as quillfeather"
     }
   ],
-  "last_arrival_at": "2027-01-02T04:14:58.665Z",
+  "last_arrival_at": "2027-01-02T04:58:49.046Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
