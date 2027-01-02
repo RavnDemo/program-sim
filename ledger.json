@@ -2856,8 +2856,8 @@
       "speed": 1,
       "lag": 0.3,
       "as": "quillfeather",
-      "next_step": 3,
-      "last_at": "2027-01-02T13:48:27.973Z",
+      "next_step": 5,
+      "last_at": "2027-01-02T13:55:57.973Z",
       "failures": 0
     },
     "BRM-282": {
@@ -2879,6 +2879,15 @@
       "last_at": "2027-01-02T13:11:17.460Z",
       "failures": 0,
       "done": true
+    },
+    "BRM-284": {
+      "report_id": "4416919",
+      "filed_at": "2027-01-02T13:52:53.456Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "slopstorm",
+      "next_step": 0,
+      "last_at": "2027-01-02T13:52:53.456Z"
     }
   },
   "log": [
@@ -11547,9 +11556,29 @@
       "id": "BRM-281",
       "action": "team state → triaged",
       "ok": true
+    },
+    {
+      "at": "2027-01-02T14:05:22.131Z",
+      "id": "BRM-284",
+      "action": "file",
+      "ok": true,
+      "detail": "#4416919 as slopstorm"
+    },
+    {
+      "at": "2027-01-02T14:05:22.131Z",
+      "id": "BRM-281",
+      "action": "team severity → medium",
+      "ok": true
+    },
+    {
+      "at": "2027-01-02T14:05:22.131Z",
+      "id": "BRM-281",
+      "action": "team comment",
+      "ok": true,
+      "detail": "activity 48454124"
     }
   ],
-  "last_arrival_at": "2027-01-02T12:53:17.460Z",
+  "last_arrival_at": "2027-01-02T13:52:53.456Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
