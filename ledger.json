@@ -2899,6 +2899,15 @@
       "as": "nightjar",
       "next_step": 0,
       "last_at": "2027-01-02T14:53:36.953Z"
+    },
+    "BRM-286": {
+      "report_id": "4417589",
+      "filed_at": "2027-01-02T15:55:27.952Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "quillfeather",
+      "next_step": 0,
+      "last_at": "2027-01-02T15:55:27.952Z"
     }
   },
   "log": [
@@ -11621,9 +11630,16 @@
       "action": "team comment",
       "ok": true,
       "detail": "activity 48456961"
+    },
+    {
+      "at": "2027-01-02T16:06:26.530Z",
+      "id": "BRM-286",
+      "action": "file",
+      "ok": true,
+      "detail": "#4417589 as quillfeather (dup-filer)"
     }
   ],
-  "last_arrival_at": "2027-01-02T14:53:36.953Z",
+  "last_arrival_at": "2027-01-02T15:55:27.952Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
