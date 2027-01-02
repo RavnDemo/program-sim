@@ -2737,6 +2737,15 @@
       "as": "nightjar",
       "next_step": 0,
       "last_at": "2027-01-02T00:59:22.111Z"
+    },
+    "BRM-270": {
+      "report_id": "4413749",
+      "filed_at": "2027-01-02T01:47:42.499Z",
+      "speed": 1,
+      "lag": 1,
+      "as": "slopstorm",
+      "next_step": 0,
+      "last_at": "2027-01-02T01:47:42.499Z"
     }
   },
   "log": [
@@ -11199,9 +11208,16 @@
       "action": "file",
       "ok": true,
       "detail": "#4413531 as nightjar (pro)"
+    },
+    {
+      "at": "2027-01-02T02:02:40.192Z",
+      "id": "BRM-270",
+      "action": "file",
+      "ok": true,
+      "detail": "#4413749 as slopstorm"
     }
   ],
-  "last_arrival_at": "2027-01-02T00:59:22.111Z",
+  "last_arrival_at": "2027-01-02T01:47:42.499Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
