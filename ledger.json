@@ -2889,6 +2889,15 @@
       "as": "slopstorm",
       "next_step": 0,
       "last_at": "2027-01-02T13:52:53.456Z"
+    },
+    "BRM-285": {
+      "report_id": "4417256",
+      "filed_at": "2027-01-02T14:53:36.953Z",
+      "speed": 1,
+      "lag": 0.3,
+      "as": "nightjar",
+      "next_step": 0,
+      "last_at": "2027-01-02T14:53:36.953Z"
     }
   },
   "log": [
@@ -11597,9 +11606,16 @@
       "action": "reporter comment",
       "ok": true,
       "detail": "skipped: Hacker API cannot comment"
+    },
+    {
+      "at": "2027-01-02T15:05:57.952Z",
+      "id": "BRM-285",
+      "action": "file",
+      "ok": true,
+      "detail": "#4417256 as nightjar (pro)"
     }
   ],
-  "last_arrival_at": "2027-01-02T13:52:53.456Z",
+  "last_arrival_at": "2027-01-02T14:53:36.953Z",
   "agent": {
     "e580a077-c551-4834-9ede-1870e8e7bec1": {
       "stage": "classify",
